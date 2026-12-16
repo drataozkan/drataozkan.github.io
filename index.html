@@ -150,7 +150,6 @@ html{scroll-padding-top:126px}
 <nav class="links" aria-label="Ana menü">
 <a href="#bio-tr">Hakkımda</a>
 <a href="gecmis-deneyimlerim.html?lang=tr">Deneyimler</a>
-<a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar">Sertifikalar</a>
 </nav>
 <div class="tools"><button class="theme" id="toggle-theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><button id="btn-tr" type="button" aria-label="Türkçe" aria-pressed="true" onclick="switchLang('tr')">TR</button><button id="btn-en" type="button" aria-label="English" aria-pressed="false" onclick="switchLang('en')">EN</button></div>
 <a class="reach" href="#contact-tr"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -303,13 +302,11 @@ html{scroll-padding-top:126px}
       const tr = lang === 'tr';
       document.documentElement.lang = lang;
       showCardFace(lang);
-      const [about, experience, certificates] = document.querySelectorAll('header nav a');
+      const [about, experience] = document.querySelectorAll('header nav a');
       const contact=document.querySelector('header .reach');
       document.querySelector('header nav').setAttribute('aria-label',tr?'Ana menü':'Main navigation');
       experience.href='gecmis-deneyimlerim.html?lang='+lang;
       experience.textContent=tr?'Deneyimler':'Experience';
-      certificates.href=experience.href+(tr?'#sertifikalar':'#certificates');
-      certificates.textContent=tr?'Sertifikalar':'Certificates';
       about.href = '#bio-' + lang;
       about.textContent = tr ? 'Hakkımda' : 'About';
       contact.href = tr ? '#contact-tr' : '#contact';
