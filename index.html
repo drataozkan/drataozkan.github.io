@@ -29,25 +29,6 @@
     .slide-in {
       animation: slideIn 1.5s ease-out forwards;
     }
-    /* Menü animasyonlu underline */
-    .nav-link {
-      position: relative;
-      transition: color 0.2s;
-    }
-    .nav-link::after {
-      content: "";
-      display: block;
-      width: 0;
-      height: 2px;
-      background: #2563eb;
-      transition: width .3s;
-      position: absolute;
-      bottom: -4px;
-      left: 0;
-    }
-    .nav-link:hover::after {
-      width: 100%;
-    }
     .bio {max-width: 70ch; margin: 2rem auto; text-align: start; font: 1.125rem/1.72 Georgia, "Times New Roman", serif; color: #233d49; overflow-wrap: anywhere}
     .bio h2 {font: 700 1.35rem/1.4 system-ui,sans-serif; color:#173c4a; border-bottom: 1px solid #83abae; padding-bottom:.65rem; margin-bottom:1rem}
     .bio p + p {margin-top:1em}
@@ -120,30 +101,60 @@ html:has(#ibm-dialog[open]){overflow:hidden}
 </style>
 <style>
 .feature h2{font:400 clamp(1.55rem,3vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-.03em;margin-bottom:.8rem}
+</style><style>
+html{scroll-padding-top:100px}
+.sitebar{position:sticky;top:0;z-index:60;color:#f7fbff;background:linear-gradient(105deg,#081d33 0%,#102e47 60%,#0b293d 100%);box-shadow:0 4px 18px #031f3519;font:500 15px/1.3 system-ui,sans-serif}
+.sitebar:after{content:"";display:block;height:1px;background:linear-gradient(90deg,#448aae33,#76e9e7aa,#448aae33)}
+.sitebar-inner,.sitebar .identity,.sitebar .links,.sitebar .tools,.sitebar .langs,.sitebar .reach{display:flex;align-items:center}
+.sitebar-inner{width:min(1100px,92%);margin:auto;min-height:78px;justify-content:space-between;gap:20px}
+.sitebar a,.sitebar button{margin:0;border:0;text-decoration:none;cursor:pointer;color:inherit;background:none;white-space:nowrap;transition:color .18s,background-color .18s}
+.sitebar .identity{gap:11px;font:400 26px/1 Georgia,serif;letter-spacing:-.04em}
+.sitebar .identity img{width:49px;height:49px;display:block;mix-blend-mode:screen}
+.sitebar .links{width:auto;gap:clamp(20px,3vw,38px);padding:0;margin:0;justify-content:center}
+.sitebar .links a{margin:0;border:0;position:relative;display:flex;align-items:center;min-height:44px;font-size:14px;letter-spacing:.005em;font-weight:500;color:#e3edf6}
+.sitebar .links a:hover,.sitebar .links a[aria-current]{color:#97f2e7}
+.sitebar .links a[aria-current]:after{content:"";position:absolute;bottom:1px;left:0;right:0;height:2px;background:#74dbd1}
+.sitebar .tools{gap:14px}
+.sitebar .langs{gap:2px;padding:3px;border:1px solid #b6d9eb38;border-radius:30px;background:#0315284d}
+.sitebar .langs>*{display:grid;place-items:center;min-width:35px;height:29px;font:600 12px/1 system-ui,sans-serif;letter-spacing:.035em;border-radius:24px;color:#c8dbe7;padding:0}
+.sitebar .langs [aria-pressed=true],.sitebar .langs [aria-current]{color:#fff;background:#36576e}
+.sitebar .reach{font-weight:600;font-size:14px;gap:10px;padding:0 17px;min-height:40px;border-radius:30px;color:#082d3b;background:#a1eee5}
+.sitebar .reach:hover{background:#c2fff6}
+.sitebar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.sitebar .theme{width:36px;height:40px;display:grid;place-items:center;padding:0;border-radius:24px}
+.sitebar .theme:hover,.sitebar .langs :hover{background-color:#ffffff1a}
+.sitebar .theme svg{width:20px;height:20px}
+.sitebar .sun,.dark .sitebar .moon{display:none}.dark .sitebar .sun{display:block}
+.sitebar :focus-visible{outline:2px solid #9bf2ef;outline-offset:3px}
+@media(max-width:940px){
+html{scroll-padding-top:126px}
+.sitebar-inner{flex-wrap:wrap;gap:0;width:94%;padding-top:6px}
+.sitebar .identity{font-size:22px;gap:6px;min-height:49px}
+.sitebar .identity img{width:41px;height:41px}
+.sitebar .links{order:3;width:100%;border-top:1px solid #b9d9ea24;margin-top:5px;gap:clamp(16px,6vw,44px)}
+.sitebar .links a{font-size:13px;min-height:41px}
+.sitebar .tools{gap:8px}.sitebar .reach{min-height:35px;font-size:13px;padding:0 13px;gap:5px}
+.sitebar .langs>*{min-width:31px;height:26px}
+}
+@media(max-width:490px){
+.sitebar .identity{font-size:20px;gap:4px}.sitebar .identity img{width:36px;height:36px}
+.sitebar .tools{gap:5px}.sitebar .theme{width:30px}
+.sitebar .reach{padding:0 11px;font-size:12px}.sitebar .reach svg{display:none}
+.sitebar .langs>*{min-width:28px;font-size:11px}
+}
+@media(max-width:360px){.sitebar .identity img{display:none}.sitebar .links{gap:14px}}
 </style></head>
 <body class="bg-white dark:bg-blue-950 dark:text-gray-100 text-gray-900 font-sans">
-  <header class="bg-sky-200 dark:bg-sky-500 shadow p-6 sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto flex justify-between items-center">
-      <!-- Logo ve isim -->
-      <a href="#" class="flex items-center group select-none">
-        <span class="inline-block w-10 h-10 rounded-full bg-white/80 dark:bg-blue-900/80 shadow mr-3 flex items-center justify-center border border-blue-200 dark:border-blue-800 transition-transform group-hover:scale-105 duration-300 overflow-hidden">
-          <img src="/apple-touch-icon.png" alt="AO Logo" class="w-10 h-10 object-contain" />
-        </span>
-        <span class="text-lg font-bold tracking-wide text-blue-900 dark:text-blue-50 transition-colors">Ata Özkan</span>
-      </a>
-      <!-- Menü -->
-      <nav class="hidden md:flex gap-6 text-sm font-medium">
-        <a href="#bio-tr" class="nav-link hover:text-blue-700 dark:hover:text-blue-200 transition-colors duration-200">Hakkımda</a>
-        <a href="#contact-tr" class="nav-link hover:text-blue-700 dark:hover:text-blue-200 transition-colors duration-200">İletişim</a>
-      </nav>
-      <!-- Sağdaki butonlar -->
-      <div class="flex gap-4 items-center">
-        <button id="toggle-theme" onclick="toggleTheme()">🌌</button>
-        <button aria-label="Türkçe" id="btn-tr" onclick="switchLang('tr')">🇹🇷</button>
-        <button aria-label="English" id="btn-en" onclick="switchLang('en')">🇺🇸</button>
-      </div>
-    </div>
-  </header>
+  <header class="sitebar"><div class="sitebar-inner">
+<a class="identity" href="#"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
+<nav class="links" aria-label="Ana menü">
+<a href="#bio-tr">Hakkımda</a>
+<a href="gecmis-deneyimlerim.html?lang=tr">Deneyimler</a>
+<a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar">Sertifikalar</a>
+</nav>
+<div class="tools"><button class="theme" id="toggle-theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><button id="btn-tr" type="button" aria-label="Türkçe" aria-pressed="true" onclick="switchLang('tr')">TR</button><button id="btn-en" type="button" aria-label="English" aria-pressed="false" onclick="switchLang('en')">EN</button></div>
+<a class="reach" href="#contact-tr"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+</div></header>
 
   <main class="max-w-5xl mx-auto p-6">
     <p class="text-center text-lg text-blue-800 dark:text-blue-300 font-semibold mb-6 animate-pulse slide-in" id="animated-message">
@@ -294,11 +305,17 @@ html:has(#ibm-dialog[open]){overflow:hidden}
       const tr = lang === 'tr';
       document.documentElement.lang = lang;
       showCardFace(lang);
-      const [about, contact] = document.querySelectorAll('header nav a');
+      const [about, experience, certificates] = document.querySelectorAll('header nav a');
+      const contact=document.querySelector('header .reach');
+      document.querySelector('header nav').setAttribute('aria-label',tr?'Ana menü':'Main navigation');
+      experience.href='gecmis-deneyimlerim.html?lang='+lang;
+      experience.textContent=tr?'Deneyimler':'Experience';
+      certificates.href=experience.href+(tr?'#sertifikalar':'#certificates');
+      certificates.textContent=tr?'Sertifikalar':'Certificates';
       about.href = '#bio-' + lang;
       about.textContent = tr ? 'Hakkımda' : 'About';
       contact.href = tr ? '#contact-tr' : '#contact';
-      contact.textContent = tr ? 'İletişim' : 'Contact';
+      contact.querySelector("span").textContent = tr ? 'İletişim' : 'Contact';
       document.getElementById('toggle-theme').ariaLabel = tr ? 'Temayı değiştir' : 'Switch theme';
       document.getElementById('en-content').classList.add('hidden');
       document.getElementById('tr-content').classList.add('hidden');
@@ -306,50 +323,30 @@ html:has(#ibm-dialog[open]){overflow:hidden}
       const btnTr = document.getElementById('btn-tr');
       const btnEn = document.getElementById('btn-en');
 
-      btnTr.classList.remove('underline', 'font-bold');
-      btnEn.classList.remove('underline', 'font-bold');
-
+      btnTr.setAttribute('aria-pressed',String(tr));
+      btnEn.setAttribute('aria-pressed',String(!tr));
       if (lang === 'tr') {
         document.getElementById('tr-content').classList.remove('hidden');
         if (animatedMessage) animatedMessage.textContent = 'Beni Türk Hekimlerine Emanet Ediniz - Mustafa Kemal ATATÜRK';
-        btnTr.classList.add('underline', 'font-bold');
+
       } else {
         document.getElementById('en-content').classList.remove('hidden');
         if (animatedMessage) animatedMessage.textContent = 'Entrust me to Turkish doctors - Mustafa Kemal ATATÜRK';
-        btnEn.classList.add('underline', 'font-bold');
+
       }
 
-      setTimeout(() => AOS.refresh(), 50);
+      setTimeout(() => window.AOS?.refresh(), 50);
     }
 
-    switchLang('tr');
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      document.documentElement.classList.add('dark');
+    const initialLang=new URLSearchParams(location.search).get('lang')==='en'?'en':'tr';
+    switchLang(initialLang);
+    if(location.hash==='#bio-'+initialLang)document.getElementById('bio-'+initialLang).open=true;
+    function toggleTheme(){
+      const dark=document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme',dark?'dark':'light');
     }
-
-    function toggleTheme() {
-      const html = document.documentElement;
-      const btn = document.getElementById('toggle-theme');
-      html.classList.toggle('dark');
-      const isDark = html.classList.contains('dark');
-      btn.textContent = isDark ? '🌅' : '🌌';
-      localStorage.setItem('theme', isDark ? 'dark' : 'light');
-    }
-
-    const storedTheme = localStorage.getItem('theme');
-    if (storedTheme === 'dark') {
-      document.documentElement.classList.add('dark');
-      window.addEventListener('DOMContentLoaded', () => {
-        const btn = document.getElementById('toggle-theme');
-        if (btn) btn.textContent = '🌅';
-      });
-    } else {
-      window.addEventListener('DOMContentLoaded', () => {
-        const btn = document.getElementById('toggle-theme');
-        if (btn) btn.textContent = '🌌';
-      });
-    }
-
+    const storedTheme=localStorage.getItem('theme');
+    document.documentElement.classList.toggle('dark',storedTheme==='dark'||(!storedTheme&&matchMedia('(prefers-color-scheme: dark)').matches));
     if(window.AOS) AOS.init();else document.querySelectorAll('[data-aos]').forEach(el=>el.removeAttribute('data-aos'));
   </script>
 <dialog id="ibm-dialog" aria-labelledby="ibm-title">
