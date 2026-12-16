@@ -158,7 +158,7 @@ html{scroll-padding-top:126px}
 <a href="gecmis-deneyimlerim.html?lang=tr#uyelikler">Üyelikler</a>
 </nav>
 <div class="tools"><button class="theme" id="toggle-theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><button id="btn-tr" type="button" aria-label="Türkçe" aria-pressed="true" onclick="switchLang('tr')">TR</button><button id="btn-en" type="button" aria-label="English" aria-pressed="false" onclick="switchLang('en')">EN</button></div>
-<a class="reach" href="#contact-tr"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+<a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </div></header>
 
   <main class="max-w-5xl mx-auto p-6">
@@ -319,7 +319,7 @@ html{scroll-padding-top:126px}
       memberships.textContent=tr?'Üyelikler':'Memberships';
       about.href = '#bio-' + lang;
       about.textContent = tr ? 'Hakkımda' : 'About';
-      contact.href = tr ? '#contact-tr' : '#contact';
+
       contact.querySelector("span").textContent = tr ? 'İletişim' : 'Contact';
       document.getElementById('toggle-theme').ariaLabel = tr ? 'Temayı değiştir' : 'Switch theme';
       document.getElementById('en-content').classList.add('hidden');
