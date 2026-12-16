@@ -118,7 +118,12 @@ html:has(#ibm-dialog[open]){overflow:hidden}
 @media(max-width:355px){.cv-link small{display:none}.cv-link svg:last-child{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.profile-actions a,.experience-link svg{transition:none}.profile-actions a:hover,.experience-link:hover svg{transform:none}}
 </style>
-</head>
+<style>
+.feature h2{font:400 clamp(1.55rem,3vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-.03em;margin-bottom:.8rem}
+.feature .motto{display:flex;align-items:center;gap:.75rem;margin:1.1rem 0 .25rem;color:#00676a;font:italic 1.25rem/1.4 Georgia,serif;letter-spacing:.045em}
+.feature .motto:before{content:"";width:2rem;height:1px;background:currentColor}
+.dark .feature .motto{color:#98ebdf}
+</style></head>
 <body class="bg-white dark:bg-blue-950 dark:text-gray-100 text-gray-900 font-sans">
   <header class="bg-sky-200 dark:bg-sky-500 shadow p-6 sticky top-0 z-50">
     <div class="max-w-5xl mx-auto flex justify-between items-center">
@@ -186,8 +191,9 @@ html:has(#ibm-dialog[open]){overflow:hidden}
           <figure><img src="/atakan-aziz-sancar.jpg" width="2048" height="1536" alt="Atakan Özkan and Prof. Aziz Sancar">
             <figcaption>With Prof. Aziz Sancar<br><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/DfMrHHlNxes/">Watch our video, viewed 8 million times across social media ↗</a></figcaption>
           </figure>
-          <div><h2>AI and emerging technologies in medicine</h2>
-          <p>I follow the latest research on AI in medical imaging and personalised therapies. In our ProtoCAR project, we developed a model that considers multiple objectives in designing patient-specific CAR-T cells.</p>
+          <div><h2>On the shoulders of giants</h2>
+          <p>If I can see farther today, I owe it to my teachers and the scientists who came before me. I hope that one day, those who stand on my shoulders will see farther than I can.</p>
+          <p class="motto" lang="la">Semper Vigilans</p>
           <a href="gecmis-deneyimlerim.html?lang=en">Experience →</a></div>
         </section>
         <div class="mt-8"><a href="mailto:ataozkan.md@gmail.com?subject=collaboration" class="bg-green-700 hover:bg-green-800 text-white font-bold py-2 px-6 rounded shadow">🤝 Collaborate</a></div>
@@ -242,8 +248,9 @@ html:has(#ibm-dialog[open]){overflow:hidden}
           <figure><img src="/atakan-aziz-sancar.jpg" width="2048" height="1536" alt="Atakan Özkan ve Prof. Dr. Aziz Sancar">
             <figcaption>Prof. Dr. Aziz Sancar ile<br><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/DfMrHHlNxes/">Sosyal medyada toplam 8 milyon kez izlenen videomuzu izleyin ↗</a></figcaption>
           </figure>
-          <div><h2>Tıpta yapay zekâ ve yeni teknolojiler</h2>
-          <p>Tıbbi görüntü işleme ve kişiselleştirilmiş tedavilerde yapay zekâ üzerine yayımlanan yeni araştırmaları takip ediyorum. ProtoCAR projemizde, hastaya özel CAR-T hücre tasarımında birden fazla hedefi birlikte değerlendiren bir model geliştirdik.</p>
+          <div><h2>Devlerin omuzlarında</h2>
+          <p>Bugün daha uzağı görebiliyorsam bunu hocalarıma ve benden önce yol açan bilim insanlarına borçluyum. Dileğim, bir gün benim omuzlarımda yükselenlerin benden daha uzağı görebilmesi.</p>
+          <p class="motto" lang="la">Semper Vigilans</p>
           <a href="gecmis-deneyimlerim.html">Deneyimler →</a></div>
         </section>
         <div class="mt-8"><a href="mailto:ataozkan.md@gmail.com?subject=iş%20birliği" class="bg-green-700 hover:bg-green-800 text-white font-bold py-2 px-6 rounded shadow">🤝 İş Birliği</a></div>
