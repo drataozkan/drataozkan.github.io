@@ -88,6 +88,18 @@
 .business-card img[hidden]{display:none!important}
 .business-card button{min-height:44px;margin-top:10px;font-weight:600;color:#0369a1;text-decoration:underline;text-underline-offset:4px}
 .dark .business-card button{color:#bae6fd}
+</style><style>
+.bio .ibm-preview{color:#036487;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1.3px;cursor:zoom-in}
+.dark .bio .ibm-preview{color:#91ddff}
+#ibm-dialog{margin:auto;padding:0;width:min(96vw,1120px);max-width:96vw;max-height:96dvh;border:none;border-radius:12px;background:#fff;color:#102e46;box-shadow:0 20px 80px #00132466}
+#ibm-dialog::backdrop{background:rgba(3,17,36,.8)}
+#ibm-dialog .ibm-bar{display:flex;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid #d7e2ec;font:600 15px/1.25 system-ui}
+#ibm-dialog button{min-height:44px;min-width:44px;color:#075e72;cursor:pointer}
+#ibm-zoom{margin-left:auto}
+#ibm-view{max-height:calc(96dvh - 76px);overflow:auto;overscroll-behavior:contain}
+#ibm-view img{display:block;margin:auto;width:100%;height:auto;max-height:calc(96dvh - 76px);object-fit:contain}
+#ibm-view.large img{width:1801px;max-width:none;max-height:none}
+html:has(#ibm-dialog[open]){overflow:hidden}
 </style></head>
 <body class="bg-white dark:bg-blue-950 dark:text-gray-100 text-gray-900 font-sans">
   <header class="bg-sky-200 dark:bg-sky-500 shadow p-6 sticky top-0 z-50">
@@ -143,7 +155,7 @@
           <summary>About</summary>
           <p>Atakan Özkan is a Turkish medical intern who combines his medical training with research in artificial intelligence. He was born on 1 May 2003. A graduate of Isparta Science High School, Özkan has been studying at Dokuz Eylül University Faculty of Medicine since 2022.</p>
           <p>In high school, he took on leadership roles in the school’s popular science team and in astronomical observation activities. He led his team in the TEKNOFEST Low Altitude Rocket Competition.</p>
-          <p>An IBM-certified AI developer, Özkan leads an image processing project supported by TÜBİTAK’s 2209-A programme. He and his team are developing project proposals for submission to TÜSEB. He follows international developments in medical AI and provides medical consulting services to AI companies.</p>
+          <p>An <a class="ibm-preview" href="ibm-ai-developer.svg" aria-haspopup="dialog" aria-controls="ibm-dialog">IBM-certified AI developer</a>, Özkan leads an image processing project supported by TÜBİTAK’s 2209-A programme. He and his team are developing project proposals for submission to TÜSEB. He follows international developments in medical AI and provides medical consulting services to AI companies.</p>
           <p>He completed an internship at the Center for Targeted Therapy Technologies at Boğaziçi University’s Deep Technology Hub. He also observed research at the İzmir Biomedicine and Genome Center (İBG).</p>
           <p>Özkan serves as Vice President of the Türkiye AI in Medicine Platform and as a Board Member of the Emergency Health for All Association (HİASD). Most of the platform’s more than 700 members have strong academic backgrounds. He follows TÜYZE’s work closely and attends its working meetings.</p>
           <p>He serves on the board of Herkes İçin Acil Sağlık Derneği and is a member of TÜSEB Genç Bilim İnsanları ve Üreten Sağlık Portalı. He also holds memberships in the Society of Physician Entrepreneurs, the Turkish Thoracic Society and Medipreneurs. His professional network spans medicine and artificial intelligence.</p>
@@ -199,7 +211,7 @@
           <summary>Hakkımda</summary>
           <p>Atakan Özkan, tıp eğitimiyle yapay zeka araştırmalarını bir arada yürüten çağdaş bir Türk hekimidir. 1 Mayıs 2003’te doğmuştur. Isparta Fen Lisesinden mezun olan Özkan, 2022’den bu yana Dokuz Eylül Üniversitesi Tıp Fakültesinde öğrenimini sürdürmektedir.</p>
           <p>Lise yıllarında okulunun popüler bilim ekibinde ve astronomik gözlem etkinliklerinde liderlik görevleri üstlenmiştir. Takım lideri olarak ekibiyle birlikte TEKNOFEST Alçak İrtifa Roket Yarışması’na katılmıştır.</p>
-          <p>IBM sertifikalı yapay zeka geliştiricisi olan Özkan, TÜBİTAK tarafından desteklenen 2209-A görüntü işleme projesini yürütmektedir. Ekibiyle birlikte TÜSEB’e sunmak üzere projeler geliştirmektedir. Tıpta yapay zeka alanında dünyadaki gelişmeleri yakından takip eden Özkan, yapay zeka firmalarına medikal danışmanlık yapmaktadır.</p>
+          <p><a class="ibm-preview" href="ibm-ai-developer.svg" aria-haspopup="dialog" aria-controls="ibm-dialog">IBM sertifikalı yapay zeka geliştiricisi</a> olan Özkan, TÜBİTAK tarafından desteklenen 2209-A görüntü işleme projesini yürütmektedir. Ekibiyle birlikte TÜSEB’e sunmak üzere projeler geliştirmektedir. Tıpta yapay zeka alanında dünyadaki gelişmeleri yakından takip eden Özkan, yapay zeka firmalarına medikal danışmanlık yapmaktadır.</p>
           <p>Boğaziçi Üniversitesi Derin Teknoloji Üssü bünyesindeki Hedefli Tedavi Teknolojileri Merkezinde staj yapmıştır. Ayrıca İzmir Uluslararası Biyotıp ve Genom Merkezinde (İBG) araştırmaları gözlemci olarak takip etmiştir.</p>
           <p>Özkan, Türkiye Tıpta Yapay Zekâ Platformunda yönetici başkan yardımcısı, Herkes İçin Acil Sağlık Derneğinde (HİASD) ise yönetim kurulu üyesi olarak görev yapmaktadır. Platformun 700’ü aşkın üyesinin büyük çoğunluğu akademik olarak güçlü isimlerden oluşmaktadır. Özkan, TÜYZE’nin çalışmalarını yakından takip etmekte ve çalışma toplantılarına katılmaktadır.</p>
           <p>Herkes İçin Acil Sağlık Derneği Yönetim Kurulu üyesidir. Ayrıca TÜSEB Genç Bilim İnsanları ve Üreten Sağlık Portalı üyesidir. Society of Physician Entrepreneurs, Türk Toraks Derneği ve Medipreneurs üyelikleri de bulunmaktadır. Tıp ve yapay zeka alanında geniş bir profesyonel iletişim ağına sahiptir.</p>
@@ -320,5 +332,34 @@
 
     if(window.AOS) AOS.init();else document.querySelectorAll('[data-aos]').forEach(el=>el.removeAttribute('data-aos'));
   </script>
+<dialog id="ibm-dialog" aria-labelledby="ibm-title">
+  <div class="ibm-bar"><h2 id="ibm-title">IBM AI Developer</h2>
+    <button type="button" id="ibm-zoom" aria-pressed="false">Büyüt</button>
+    <form method="dialog"><button id="ibm-close" autofocus>Kapat</button></form>
+  </div>
+  <div id="ibm-view" tabindex="0"><img width="1801" height="1391" alt="IBM AI Developer · Atakan Özkan · Coursera · 12.07.2025"></div>
+</dialog>
+<script>
+(() => {
+  const modal=document.getElementById('ibm-dialog'), view=document.getElementById('ibm-view'), zoom=document.getElementById('ibm-zoom');
+  const tr=()=>document.documentElement.lang==='tr';
+  function resize(large){
+    view.classList.toggle('large',large);
+    zoom.setAttribute('aria-pressed',String(large));
+    zoom.textContent=large?(tr()?'Sığdır':'Fit'):(tr()?'Büyüt':'Zoom in');
+    view.scrollTo(0,0);
+  }
+  document.querySelectorAll('.ibm-preview').forEach(link=>link.addEventListener('click',event=>{
+    if(!modal.showModal||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    document.getElementById('ibm-close').textContent=tr()?'Kapat':'Close';
+    view.querySelector('img').src=link.href;
+    modal.showModal();
+    resize(false);
+  }));
+  zoom.addEventListener('click',()=>resize(!view.classList.contains('large')));
+  modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+})();
+</script>
 </body>
 </html>
