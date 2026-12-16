@@ -48,6 +48,11 @@
     .nav-link:hover::after {
       width: 100%;
     }
+    .bio {max-width: 70ch; margin: 2rem auto; text-align: start; font: 1.125rem/1.72 Georgia, "Times New Roman", serif; color: #233d49; overflow-wrap: anywhere}
+    .bio h2 {font: 700 1.35rem/1.4 system-ui,sans-serif; color:#173c4a; border-bottom: 1px solid #83abae; padding-bottom:.65rem; margin-bottom:1rem}
+    .bio p + p {margin-top:1em}
+    .dark .bio, .dark .bio h2 {color:#e3f1fa}
+    @media(max-width:600px){.bio{font-size:1.0625rem;line-height:1.6}}
   </style>
   <link rel="stylesheet" href="/academic-cover.css">
 </head>
@@ -89,34 +94,24 @@
   class="w-44 h-44 mx-auto rounded-full object-cover shadow-xl ring-4 ring-white dark:ring-blue-950 relative z-10 transition duration-300 hover:scale-[1.02]">        </div>
         <h1 class="text-3xl font-bold mt-6">Atakan Özkan</h1>
         <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200">Medical Intern · AI Researcher in Medicine</p>
-        <p class="max-w-2xl mx-auto my-4 leading-7">I have been studying medicine at Dokuz Eylül University since 2022. Alongside my clinical training, I research image processing and the use of artificial intelligence in medicine.</p>
         <a class="underline underline-offset-4" href="https://orcid.org/0009-0003-6034-6345">ORCID 0009-0003-6034-6345</a>
         <div class="flex flex-wrap justify-center items-center gap-3 mt-6">
-          <a href="cv-atakan-ozkan.pdf" download class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-6 rounded">📄 Download My CV</a>
+          <a href="cv-atakan-ozkan.pdf?v=20261216" download="Atakan-Ozkan-CV.pdf" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-6 rounded">📄 Download My CV</a>
           <a href="gecmis-deneyimlerim.html" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded shadow">Past Experiences</a>
         </div>
-        <div class="max-w-2xl mx-auto text-left leading-7">
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Research and consulting</h2>
-            <p>As an IBM-certified AI developer, I lead an image processing project supported by TÜBİTAK’s 2209-A programme. My team and I are developing proposals for TÜSEB. I also advise AI companies on medical applications.</p>
-            <p>I completed an internship at the Center for Targeted Therapy Technologies at Boğaziçi University’s Deep Technology Hub. I also observed research at the İzmir Biomedicine and Genome Center (İBG).</p>
-          </section>
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Leadership and memberships</h2>
-            <p>I serve as vice president with executive responsibilities at Türkiye Tıpta Yapay Zeka Platformu, a network of over 700 members that brings together academics and professionals from different disciplines. I also follow TÜYZE’s work and participate in its working meetings.</p>
-            <ul class="list-disc pl-5 space-y-2"><li>Herkes İçin Acil Sağlık Derneği (HİASD) — Board member</li><li>TÜSEB Genç Bilim İnsanları ve Üreten Sağlık Portalı — Member</li><li>Turkish Thoracic Society (TTD) — Member</li><li>Society of Physician Entrepreneurs (SoPE) — Member</li><li>Medipreneurs — Member</li></ul>
-          </section>
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Conferences and science communication</h2>
-            <p>I have attended scientific conferences in several countries, presented papers and helped organise congresses. Türkiye’s Ministry of Health formally invited me to the 12th Turkish Medical World Congress.</p>
-            <p>I taught a three-hour workshop on the ethical use of generative AI for members of the Nursing Informatics Association. I have discussed AI in medicine in interviews, written science articles for Evrim Ağacı and coached students preparing for university entrance exams.</p>
-          </section>
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Background and interests</h2>
-            <p>I was born in 2003 and graduated from Isparta Science High School, where I took on leadership roles in the popular science group and astronomy observation events. I also led my team in the TEKNOFEST Low Altitude Rocket Competition.</p>
-            <p>I live in İzmir and enjoy swimming, amateur astronomy, popular science and chess. I support Karşıyaka and Fenerbahçe. Guided by the ideals of Mustafa Kemal Atatürk, I hope to contribute to a better world through my work.</p>
-          </section>
-        </div>
+        <article class="bio" aria-labelledby="bio-en">
+          <h2 id="bio-en">About</h2>
+          <p>Atakan Özkan is a Turkish medical intern who combines his medical training with research in artificial intelligence. He was born on 1 May 2003. A graduate of Isparta Science High School, Özkan has been studying at Dokuz Eylül University Faculty of Medicine since 2022.</p>
+          <p>In high school, he took on leadership roles in the school’s popular science team and in astronomical observation activities. He led his team in the TEKNOFEST Low Altitude Rocket Competition.</p>
+          <p>An IBM-certified AI developer, Özkan leads an image processing project supported by TÜBİTAK’s 2209-A programme. He and his team are developing project proposals for submission to TÜSEB. He follows international developments in medical AI and provides medical consulting services to AI companies.</p>
+          <p>He completed an internship at the Center for Targeted Therapy Technologies at Boğaziçi University’s Deep Technology Hub. He also observed research at the İzmir Biomedicine and Genome Center (İBG).</p>
+          <p>Özkan serves as vice president with executive responsibilities at Türkiye Tıpta Yapay Zeka Platformu. Most of the platform’s more than 700 members have strong academic backgrounds. He follows TÜYZE’s work closely and attends its working meetings.</p>
+          <p>He serves on the board of Herkes İçin Acil Sağlık Derneği and is a member of TÜSEB Genç Bilim İnsanları ve Üreten Sağlık Portalı. He also holds memberships in the Society of Physician Entrepreneurs, the Turkish Thoracic Society and Medipreneurs. His professional network spans medicine and artificial intelligence.</p>
+          <p>Özkan has attended numerous conferences around the world, helped organise scientific meetings and presented research papers. Türkiye’s Ministry of Health formally invited him to the 12th Turkish Medical World Congress.</p>
+          <p>Committed to sharing his knowledge of medical AI, Özkan delivered a three-hour training session on the ethical use of generative AI for members of the Nursing Informatics Association. He has discussed applications of AI in medicine in interviews, written science articles for Evrim Ağacı and coached students preparing for the university entrance examination.</p>
+          <p>Özkan lives alone in the Narlıdere district of İzmir. His interests include swimming, amateur astronomy, popular science and chess. He continues his work with the aim of contributing to a better world.</p>
+          <p>Atakan Özkan supports Karşıyaka and Fenerbahçe. As a young Turkish citizen, he follows the example of Gazi Mustafa Kemal Atatürk.</p>
+        </article>
         <div class="mt-8"><a href="mailto:ataozkan.md@gmail.com?subject=collaboration" class="bg-green-700 hover:bg-green-800 text-white font-bold py-2 px-6 rounded shadow">🤝 Collaborate</a></div>
       </section>
       <section id="contact" class="my-10 text-center" data-aos="fade-up">
@@ -155,36 +150,26 @@
           <div class="academic-cover"><div class="cover-mark" role="img" aria-label="Dokuz Eylül Üniversitesi · Tıpta Yapay Zeka Platformu"></div></div>
 <img loading="lazy" src="/IMG_3071.jpg" alt="Atakan Özkan"
   class="w-44 h-44 mx-auto rounded-full object-cover shadow-xl ring-4 ring-white dark:ring-blue-950 relative z-10 transition duration-300 hover:scale-[1.02]">        </div>
-        <h1 class="text-3xl font-bold mt-6">İnt. Dr. Atakan Özkan</h1>
-        <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200">Tıpta Yapay Zekâ Araştırmacısı</p>
-        <p class="max-w-2xl mx-auto my-4 leading-7">2022’den beri Dokuz Eylül Üniversitesi Tıp Fakültesinde öğrenim görüyorum. Klinik eğitimimin yanı sıra görüntü işleme ve yapay zekânın tıpta kullanımı üzerine çalışıyorum.</p>
+        <h1 class="text-3xl font-bold mt-6">Int. Dr. Atakan Özkan</h1>
+        <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200">Tıpta Yapay Zeka Araştırmacısı</p>
         <a class="underline underline-offset-4" href="https://orcid.org/0009-0003-6034-6345">ORCID 0009-0003-6034-6345</a>
         <div class="flex flex-wrap justify-center items-center gap-3 mt-6">
-          <a href="cv-atakan-ozkan.pdf" download class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-6 rounded">📄 CV İndir</a>
+          <a href="cv-atakan-ozkan.pdf?v=20261216" download="Atakan-Ozkan-CV.pdf" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-6 rounded">📄 CV İndir</a>
           <a href="gecmis-deneyimlerim.html" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded shadow">Geçmiş Deneyimlerim</a>
         </div>
-        <div class="max-w-2xl mx-auto text-left leading-7">
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Araştırma ve danışmanlık</h2>
-            <p>IBM sertifikalı bir yapay zekâ geliştiricisi olarak TÜBİTAK 2209-A desteğiyle bir görüntü işleme projesi yürütüyorum. Ekibimle birlikte TÜSEB’e sunmak üzere yeni projeler geliştiriyor, yapay zekâ şirketlerine tıbbi danışmanlık veriyorum.</p>
-            <p>Boğaziçi Üniversitesi Derin Teknoloji Üssü bünyesindeki Hedefli Tedavi Teknolojileri Merkezinde staj yaptım. İzmir Uluslararası Biyotıp ve Genom Merkezinde (İBG) yürütülen araştırmaları gözlemci olarak takip ettim.</p>
-          </section>
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Görevler ve üyelikler</h2>
-            <p>700’ü aşkın üyesiyle akademisyenleri ve farklı disiplinlerden uzmanları bir araya getiren Türkiye Tıpta Yapay Zeka Platformunda Yönetici Başkan Yardımcısı olarak görev yapıyorum. TÜYZE’nin çalışmalarını takip ediyor ve çalışma toplantılarına katılıyorum.</p>
-            <ul class="list-disc pl-5 space-y-2"><li>Herkes İçin Acil Sağlık Derneği (HİASD) — Yönetim Kurulu Üyesi</li><li>TÜSEB Genç Bilim İnsanları ve Üreten Sağlık Portalı — Üye</li><li>Türk Toraks Derneği (TTD) — Üye</li><li>Society of Physician Entrepreneurs (SoPE) — Üye</li><li>Medipreneurs — Üye</li></ul>
-          </section>
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Kongreler ve bilim iletişimi</h2>
-            <p>Farklı ülkelerde bilimsel kongrelere katıldım, bildiriler sundum ve kongrelerin düzenlenmesinde görev aldım. T.C. Sağlık Bakanlığı beni 12. Türk Tıp Dünyası Kurultayı’na resmen davet etti.</p>
-            <p>Hemşirelikte Bilişim Derneği üyelerine üretken yapay zekânın etik kullanımı üzerine üç saatlik bir eğitim verdim. Röportajlarda yapay zekânın tıpta kullanımını anlattım. Evrim Ağacı’nda bilim yazıları yazdım ve üniversite sınavına hazırlanan öğrencilere bireysel koçluk yaptım.</p>
-          </section>
-          <section class="mt-8 border-t border-sky-200 dark:border-blue-800 pt-6 space-y-3">
-            <h2 class="text-xl font-semibold text-blue-900 dark:text-sky-200">Eğitim ve kişisel ilgi alanları</h2>
-            <p>2003 doğumluyum. Isparta Fen Lisesinde popüler bilim ekibinde ve astronomi gözlemlerinde liderlik görevleri üstlendim. Takım kaptanı olarak ekibimle TEKNOFEST Alçak İrtifa Roket Yarışması’na katıldım.</p>
-            <p>İzmir’de yaşıyorum. Yüzmeyi, amatör astronomiyi, popüler bilimi ve satrancı seviyorum. Karşıyaka ve Fenerbahçe taraftarıyım. Gazi Mustafa Kemal Atatürk’ün yolunda, çalışmalarımla daha iyi bir dünyaya katkıda bulunmayı hedefliyorum.</p>
-          </section>
-        </div>
+        <article class="bio" aria-labelledby="bio-tr">
+          <h2 id="bio-tr">Hakkımda</h2>
+          <p>Atakan Özkan, tıp eğitimiyle yapay zeka araştırmalarını bir arada yürüten çağdaş bir Türk hekimidir. 1 Mayıs 2003’te doğmuştur. Isparta Fen Lisesinden mezun olan Özkan, 2022’den bu yana Dokuz Eylül Üniversitesi Tıp Fakültesinde öğrenimini sürdürmektedir.</p>
+          <p>Lise yıllarında okulunun popüler bilim ekibinde ve astronomik gözlem etkinliklerinde liderlik görevleri üstlenmiştir. Takım lideri olarak ekibiyle birlikte TEKNOFEST Alçak İrtifa Roket Yarışması’na katılmıştır.</p>
+          <p>IBM sertifikalı yapay zeka geliştiricisi olan Özkan, TÜBİTAK tarafından desteklenen 2209-A görüntü işleme projesini yürütmektedir. Ekibiyle birlikte TÜSEB’e sunmak üzere projeler geliştirmektedir. Tıpta yapay zeka alanında dünyadaki gelişmeleri yakından takip eden Özkan, yapay zeka firmalarına medikal danışmanlık yapmaktadır.</p>
+          <p>Boğaziçi Üniversitesi Derin Teknoloji Üssü bünyesindeki Hedefli Tedavi Teknolojileri Merkezinde staj yapmıştır. Ayrıca İzmir Uluslararası Biyotıp ve Genom Merkezinde (İBG) araştırmaları gözlemci olarak takip etmiştir.</p>
+          <p>Türkiye Tıpta Yapay Zeka Platformunda Yönetici Başkan Yardımcısı olarak görev yapmaktadır. Platformun 700’ü aşkın üyesinin büyük çoğunluğu akademik olarak güçlü isimlerden oluşmaktadır. Özkan, TÜYZE’nin çalışmalarını yakından takip etmekte ve çalışma toplantılarına katılmaktadır.</p>
+          <p>Herkes İçin Acil Sağlık Derneği Yönetim Kurulu üyesidir. Ayrıca TÜSEB Genç Bilim İnsanları ve Üreten Sağlık Portalı üyesidir. Society of Physician Entrepreneurs, Türk Toraks Derneği ve Medipreneurs üyelikleri de bulunmaktadır. Tıp ve yapay zeka alanında geniş bir profesyonel iletişim ağına sahiptir.</p>
+          <p>Özkan, bugüne dek dünyanın farklı ülkelerinde düzenlenen çok sayıda kongreye katılmış, çeşitli kongrelerin organizasyonunda görev almış ve bilimsel bildiriler sunmuştur. T.C. Sağlık Bakanlığı tarafından 12. Türk Tıp Dünyası Kurultayı’na resmen davet edilmiştir.</p>
+          <p>Tıpta yapay zeka alanındaki birikimini paylaşmaya önem veren Özkan, Hemşirelikte Bilişim Derneği üyelerine üretken yapay zekanın etik kullanımı üzerine üç saatlik bir eğitim vermiştir. Kendisiyle yapılan röportajlarda yapay zekanın tıptaki kullanımını ele almıştır. Evrim Ağacı platformunda bilimsel yazılar yazmış ve üniversiteye giriş sınavına hazırlanan öğrencilere bireysel koçluk yapmıştır.</p>
+          <p>İzmir’in Narlıdere ilçesindeki evinde yalnız yaşayan Özkan, yüzme, amatör astronomi, popüler bilim ve satrançla ilgilenmektedir. Daha güzel bir dünyaya katkıda bulunma hedefiyle çalışmalarını sürdürmektedir.</p>
+          <p>Dr. Atakan Özkan, Karşıyaka Spor Kulübü ve Fenerbahçe Spor Kulübü taraftarıdır. Gazi Mustafa Kemal Atatürk’ün yolunda ilerleyen bir Türk gencidir.</p>
+        </article>
         <div class="mt-8"><a href="mailto:ataozkan.md@gmail.com?subject=iş%20birliği" class="bg-green-700 hover:bg-green-800 text-white font-bold py-2 px-6 rounded shadow">🤝 İş Birliği</a></div>
       </section>
       <section id="contact-tr" class="my-10 text-center" data-aos="fade-up">
