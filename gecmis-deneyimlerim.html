@@ -1,198 +1,149 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Geçmiş Deneyimlerim - Atakan Özkan</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    .fade-in-slide {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: all 0.8s ease-in-out;
-    }
-    .fade-in-slide.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .meetings{border-left:4px solid #3b82f6;padding-left:1rem;list-style:none}
-    .meetings li+li{margin-top:1.25rem}
-    .meetings time{display:block;font-size:.875rem;color:#bae6fd;font-weight:600}
-    .meetings h3{font-size:1.05rem;font-weight:650;margin:.2rem 0}
-    .meetings p{color:#dbeafe;margin-bottom:.2rem}
-    .meetings a{font-size:.875rem;color:#7dd3fc;text-decoration:underline;text-underline-offset:3px;margin-right:1rem}
-    .meetings a:hover{color:white}
-  </style>
-  <script>
-    tailwind.config = { darkMode: 'class' }
-    document.addEventListener("DOMContentLoaded", () => {
-      const items = document.querySelectorAll(".fade-in-slide");
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-          }
-        });
-      }, { threshold: 0.1 });
-      items.forEach(el => observer.observe(el));
-    });
-  </script>
-</head>
-<body class="bg-blue-950 text-gray-100 font-sans">
-  <header class="bg-sky-500 shadow p-6 sticky top-0 z-50">
-  <div class="max-w-5xl mx-auto flex justify-between items-center">
-    <!-- Logo ve isim -->
-    <a href="index.html" class="flex items-center group select-none">
-      <span class="inline-block w-10 h-10 rounded-full bg-white/80 shadow mr-3 flex items-center justify-center border border-blue-200 transition-transform group-hover:scale-105 duration-300 overflow-hidden">
-        <img src="/apple-touch-icon.png" alt="AO Logo" class="w-10 h-10 object-contain" />
-      </span>
-      <span
-        class="text-lg font-bold tracking-wide text-blue-900 transition-colors"
-        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Inter', sans-serif;"
-      >
-        Atakan Özkan
-      </span>
-    </a>
-    <!-- Sağdaki dil butonları -->
-    <div class="flex gap-4 items-center">
-      <button id="btn-tr" onclick="switchLang('tr')">🇹🇷</button>
-      <button id="btn-en" onclick="switchLang('en')">🇺🇸</button>
-    </div>
-  </div>
-</header>
-
-  <main class="max-w-4xl mx-auto px-6 py-10">
-    <!-- Turkish Content -->
-    <div id="tr-content">
-      <!-- LinkedIn Notice TR -->
-<div class="mb-8 text-center fade-in-slide">
-  <a href="https://www.linkedin.com/in/drataozkan/" target="_blank" rel="noopener noreferrer"
-     class="text-sm font-semibold text-sky-300 hover:text-white transition duration-300">
-    LinkedIn’deki paylaşımlarım ↗
-  </a>
-</div>
-      <h1 class="text-3xl font-bold mb-2 fade-in-slide mb-4">Geçmiş Deneyimlerim</h1>
-      <h2 class="text-lg font-semibold mb-6 fade-in-slide">Önemli Bilimsel Etkinlikler</h2>
-
-      <div class="space-y-8">
-        <section class="fade-in-slide">
-          <h2 class="text-xl font-semibold mb-3">2026 · Kongreler ve kurultaylar</h2>
-          <ul class="meetings">
-<li><time>5 Aralık 2026</time><h3>10. Uluslararası Akdeniz Bilimsel Araştırmalar Kongresi</h3><p>Duygu Selen Yılmazcan ile kişiselleştirilmiş CAR-T tasarımı üzerine çevrim içi sözlü bildiri sunduk.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534908769080856576/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>29–31 Ekim 2026</time><h3>12. Türk Tıp Dünyası Kurultayı</h3><p>T.C. Sağlık Bakanlığının davetiyle kurultaya katıldım.</p><a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-1-g%C3%BCnden-activity-7523351529639182336-BTSJ" target="_blank" rel="noopener noreferrer">1. gün ↗</a><a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-2-g%C3%BCnden-activity-7523385055017320448-uVIJ" target="_blank" rel="noopener noreferrer">2. gün ↗</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523472250168139776/" target="_blank" rel="noopener noreferrer">3. gün ↗</a></li>
-<li><time>1 Ekim 2026</time><h3>Tüm Hukuki Boyutlarıyla Aile Şirketleri Kongresi</h3><p>İzmir Ticaret Odası · Katılımcı</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511379161844879360/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>15 Ağustos 2026</time><h3>7. Uluslararası WriteTec Yapay Zekâ Çağında Sosyal Bilimler ve Sağlık Bilimleri Kongresi</h3><p>Duygu Selen Yılmazcan ile hazırladığımız ProtoCAR bildirisi kongrede sunuldu ve bildiri kitabında yayımlandı.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7499453702823456768/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>9–10 Mayıs 2026</time><h3>Uluslararası Vita Cordis Öğrenci Kongresi</h3><p>Dokuz Eylül Üniversitesi · Katılımcı</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7459576991147601920/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>5 Nisan 2026</time><h3>MedFuture Tıpta Dijital Dönüşüm ve Yapay Zekâ Kongresi</h3><p>Gazi Üniversitesi, Ankara · Katılımcı</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7446783444568694784/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-</ul>
-        </section>
-        <!-- 2025 -->
-        <div class="fade-in-slide">
-          <h2 class="text-xl font-semibold mb-2">🕒 2025</h2>
-          <ul class="meetings mb-4"><li><time>10–11 Aralık 2025</time><h3>1. Uluslararası Sağlık Bilimlerinde Üretken Yapay Zekâ Kongresi</h3><p>İstanbul Medipol Üniversitesi · Katılımcı</p><a href="https://www.linkedin.com/posts/drataozkan_attended-the-1st-international-congress-activity-7404862255860809728-_WNg" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li></ul>
-          <div class="border-l-4 border-blue-500 pl-4 space-y-4">
-            <div><p><span class="font-bold">📍 22–23 Mayıs:</span> Tıp Bilişimi Kongresi – Ankara</p></div>
-            <div><p><span class="font-bold">🤖 15 Mayıs:</span> Yapay Zeka Zirvesi – İzmir</p></div>
-            <div><p><span class="font-bold">🧬 12 Nisan:</span> Gelişen Tıp Teknolojileri Semineri – Online</p></div>
-            <div><p><span class="font-bold">🧪 9–11 Nisan:</span> in vitro Diyagnostik Sempozyumu – DEÜ</p></div>
-            <div><p><span class="font-bold">🧠 6 Nisan:</span> Tıpta Yapay Zeka Kursu – Online</p></div>
-            <div><p><span class="font-bold">🚑 22 Mart:</span> Acilin Nabzı Sempozyumu – DEÜ</p></div>
-            <div><p><span class="font-bold">👁 21–23 Şubat:</span> Oftalmoloji Kongresi – Bursa</p></div>
-          </div>
-        </div>
-
-        <!-- 2024 ve öncesi -->
-        <div class="fade-in-slide">
-          <h2 class="text-xl font-semibold mb-2">🕒 2024 ve Öncesi</h2>
-          <div class="border-l-4 border-blue-500 pl-4 space-y-4">
-            <div><p><span class="font-bold">🏥 Klinik:</span> Gaziemir D.H. ve Behçet Uz D.H. – Acil Servis ve Staj</p></div>
-            <div><p><span class="font-bold">🌍 Uluslararası:</span> Society of Physician Entrepreneurs (SoPE) – Uluslararası girişimcilik ve sağlık teknolojileri ağına katılım</p></div>
-            <div><p><span class="font-bold">🚀 2019–2020:</span> Roket Takımı Liderliği – SDÜ</p></div>
-          </div>
-        </div>
-
-        <!-- Memberships Outside Timeline -->
-        <div class="fade-in-slide">
-          <h2 class="text-xl font-semibold mt-10">🤝 Dernek Üyelikleri</h2>
-          <p class="pl-2">SoPE (Society of Physician Entrepreneurs) ve Türk Toraks Derneği (TTD) üyesiyim. Her iki organizasyonun etkinliklerine aktif olarak katılıyorum.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- English Content -->
-    <div id="en-content" class="hidden">
-      <!-- LinkedIn Notice EN -->
-<div class="mb-8 text-center fade-in-slide">
-  <a href="https://www.linkedin.com/in/drataozkan/" target="_blank" rel="noopener noreferrer"
-     class="text-sm font-semibold text-sky-300 hover:text-white transition duration-300">
-    My posts on LinkedIn ↗
-  </a>
-</div>
-      <h1 class="text-3xl font-bold mb-2 fade-in-slide mb-4">Past Experiences</h1>
-      <h2 class="text-lg font-semibold mb-6 fade-in-slide">Notable Scientific Activities</h2>
-
-      <div class="space-y-8">
-        <section class="fade-in-slide">
-          <h2 class="text-xl font-semibold mb-3">2026 · Congresses and conventions</h2>
-          <ul class="meetings">
-<li><time>5 December 2026</time><h3>10th International Mediterranean Scientific Research Congress</h3><p>Duygu Selen Yılmazcan and I gave an online oral presentation on personalised CAR-T design.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534908769080856576/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>29–31 October 2026</time><h3>12th Turkish Medical World Congress</h3><p>I attended at the invitation of Türkiye’s Ministry of Health.</p><a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-1-g%C3%BCnden-activity-7523351529639182336-BTSJ" target="_blank" rel="noopener noreferrer">Day 1 ↗</a><a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-2-g%C3%BCnden-activity-7523385055017320448-uVIJ" target="_blank" rel="noopener noreferrer">Day 2 ↗</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523472250168139776/" target="_blank" rel="noopener noreferrer">Day 3 ↗</a></li>
-<li><time>1 October 2026</time><h3>Family Businesses in All Legal Dimensions Congress</h3><p>İzmir Chamber of Commerce · Attendee</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511379161844879360/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>15 August 2026</time><h3>7th International WriteTec Congress on Social Sciences and Health Sciences in the Age of Artificial Intelligence</h3><p>Our joint paper on ProtoCAR, co-authored with Duygu Selen Yılmazcan, was presented at the congress and published in the proceedings.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7499453702823456768/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>9–10 May 2026</time><h3>International Vita Cordis Student Congress</h3><p>Dokuz Eylül University · Attendee</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7459576991147601920/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-<li><time>5 April 2026</time><h3>MedFuture Congress on Digital Transformation and AI in Medicine</h3><p>Gazi University, Ankara · Attendee</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7446783444568694784/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-</ul>
-        </section>
-        <!-- 2025 -->
-        <div class="fade-in-slide">
-          <h2 class="text-xl font-semibold mb-2">🕒 2025</h2>
-          <ul class="meetings mb-4"><li><time>10–11 December 2025</time><h3>1st International Congress on Generative AI in Health Sciences</h3><p>Istanbul Medipol University · Attendee</p><a href="https://www.linkedin.com/posts/drataozkan_attended-the-1st-international-congress-activity-7404862255860809728-_WNg" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li></ul>
-          <div class="border-l-4 border-blue-500 pl-4 space-y-4">
-            <div><p><span class="font-bold">📍 May 22–23:</span> Medical Informatics Congress – Ankara</p></div>
-            <div><p><span class="font-bold">🤖 May 15:</span> AI Summit – Izmir</p></div>
-            <div><p><span class="font-bold">🧬 April 12:</span> Emerging Medical Technologies – Online</p></div>
-            <div><p><span class="font-bold">🧪 April 9–11:</span> in vitro Diagnostics Symposium – DEU</p></div>
-            <div><p><span class="font-bold">🧠 April 6:</span> AI in Medicine Course – Online</p></div>
-            <div><p><span class="font-bold">🚑 March 22:</span> Pulse of Emergency Symposium – DEU</p></div>
-            <div><p><span class="font-bold">👁 Feb 21–23:</span> Ophthalmology Congress – Bursa</p></div>
-          </div>
-        </div>
-
-        <!-- 2024 and before -->
-        <div class="fade-in-slide">
-          <h2 class="text-xl font-semibold mb-2">🕒 2024 and Before</h2>
-          <div class="border-l-4 border-blue-500 pl-4 space-y-4">
-            <div><p><span class="font-bold">🏥 Clinical:</span> Gaziemir State and Behçet Uz Hospitals – ED Observerships</p></div>
-            <div><p><span class="font-bold">🌍 International:</span> Society of Physician Entrepreneurs (SoPE) – Participation in an international network on entrepreneurship and health technologies</p></div>
-            <div><p><span class="font-bold">🚀 2019–2020:</span> Rocket Team Leadership – SDU</p></div>
-          </div>
-        </div>
-
-        <!-- Memberships Outside Timeline -->
-        <div class="fade-in-slide">
-          <h2 class="text-xl font-semibold mt-10">🤝 Memberships</h2>
-          <p class="pl-2">I am a member of SoPE (Society of Physician Entrepreneurs) and the Turkish Thoracic Society (TTD). I actively participate in events organized by both.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="mt-10 fade-in-slide">
-      <a href="index.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded">Anasayfaya Dön</a>
-    </div>
-  </main>
-
-  <footer class="bg-sky-900 p-4 text-center text-sm text-gray-400">
-    &copy; 2025 Dr. Atakan Özkan. Tüm hakları saklıdır.
-  </footer>
-
-  <script>
-    function switchLang(lang) {
-      document.documentElement.lang=lang;
-      document.getElementById('tr-content').classList.add('hidden');
-      document.getElementById('en-content').classList.add('hidden');
-      document.getElementById(lang + '-content').classList.remove('hidden');
-    }
-    if(new URLSearchParams(location.search).get('lang')==='en') switchLang('en');
-  </script>
-</body>
-</html>
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Deneyimler · Atakan Özkan</title><link rel="icon" href="favicon.ico"><style>*{box-sizing:border-box}body{margin:0;background:#f6f9fb;color:#102e46;font:16px/1.55 system-ui,sans-serif}header,footer{background:#0a253e;color:#fff}nav,main,footer div{width:min(1040px,90%);margin:auto}nav,footer div{display:flex;align-items:center;gap:18px;padding:21px 0}nav a:first-child,footer a:first-child{margin-right:auto;font-weight:650}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}nav a[aria-current]{color:#82dfdb;border-bottom:2px solid}section{margin:50px 0}aside{display:grid;grid-template-columns:1fr 30%;gap:7%;align-items:center;padding:44px 0 36px;border-bottom:1px solid #c7d6df}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.12}h1{font-size:clamp(44px,7vw,82px);margin:14px 0 23px}h2{font-size:clamp(29px,4vw,41px);margin:0 0 22px}small,time,.source,summary{color:#006c70;font-weight:650}small{letter-spacing:.12em;font-size:12px}aside p{max-width:48ch;font-size:18px}figure{margin:0}img{display:block;width:100%;height:auto;border-radius:14px}figcaption{font:italic 16px/1.5 Georgia;text-align:center;margin-top:8px}aside a{display:inline-block;background:#0c4057;color:white;border-radius:8px;padding:11px 16px;margin:8px 10px 0 0;font-weight:600;font-size:14px}ul{padding:0;list-style:none;margin:0}li{border-top:1px solid #d2dfe6;display:grid;grid-template-columns:155px 1fr auto;gap:18px;padding:19px 0;align-items:baseline}time,.source{font-size:14px}h3,p{margin:0}h3{font-size:17px;line-height:1.38;letter-spacing:-.015em}p{color:#476072;margin:6px 0 10px}.key{background:#0c304b;color:white;padding:clamp(20px,4vw,40px);border-radius:18px;margin-top:32px}.key li{border-color:#34536a}.key p{color:#d8e5ed}.key time,.key a{color:#8de2dd}.key h3{font-size:19px}summary{cursor:pointer;padding:15px 0;font-size:20px}details{border-top:1px solid #ccdae4;padding-bottom:10px}li:target{background:#d9f5f2;color:#102e46}.key li:target{background:#184b63;color:white}footer{font-size:14px}footer div{flex-wrap:wrap}section a:not(.source){text-decoration:underline} @media(max-width:700px){aside{grid-template-columns:1fr;gap:24px;padding:28px 0}figure{width:min(100%,320px);margin:auto}li{grid-template-columns:1fr auto;gap:6px}li div{grid-area:2/1/3/3}.source{grid-area:1/2}section{margin:32px 0}aside p{font-size:16px}.key{padding:22px}h1{font-size:48px}}html[lang=tr] .en,html[lang=en] .tr{display:none}</style><script>if(new URLSearchParams(location.search).get("lang")==="en"){document.documentElement.lang="en";document.title="Experience · Atakan Özkan"}</script></head><body><div class="tr" lang="tr"><header><nav><a href="index.html">← Atakan Özkan</a><a href="?lang=tr" aria-current="page">TR</a><a href="?lang=en" >EN</a></nav></header>
+<main><aside><div><small>DOKUZ EYLÜL ÜNİVERSİTESİ · İZMİR</small><h1>Deneyimler</h1><p>Tıp eğitimim boyunca klinikte karşılaştığım soruları araştırmalarıma taşıyorum. Tıpta yapay zekâ üzerine öğrendiklerimi eğitimlerde, kongrelerde ve meslektaşlarımla yaptığım çalışmalarda paylaşıyorum.</p><a href="#talks-tr">Eğitim ve sunumlar ↓</a><a href="#events-tr">Etkinlikler ↓</a></div><figure><img src="atakan-hastane.jpg" width="630" height="840" alt="Atakan Özkan hastanede, mavi klinik formasıyla"><figcaption>Günlerim hastanede geçiyor.</figcaption></figure></aside>
+<section class="key" id="talks-tr"><h2>Eğitim, konuşma ve sunumlar</h2><ul><li><time>12 Aralık 2026</time><div><h3>HİASD IX. Olağan Genel Kurulu</h3><p>Kapanış konuşması · İzmir Tabip Odası</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7537528829947502592/">LinkedIn ↗</a></span></li>
+<li><time>5 Aralık 2026</time><div><h3>10. Uluslararası Akdeniz Bilimsel Araştırmalar Kongresi</h3><p>Sözlü bildiri · Duygu Selen Yılmazcan ile B hücreli akut lenfoblastik lösemide CD19/CD22 antijen profiline dayalı kişiselleştirilmiş CAR-T tasarımını sunduk.</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534908769080856576/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>25 Ağustos 2026</time><div><h3>Üretken Yapay Zekâ Araçları ve Ekosistemi</h3><p>Eğitmen · HEMBİLDER Üye Gelişim Programı kapsamında hemşire ve ebelere üç saatlik eğitim verdim.</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7498111648449323008/">LinkedIn ↗</a></span></li>
+<li><time>15 Ağustos 2026</time><div><h3>7. Uluslararası WriteTec Yapay Zekâ Çağında Sosyal Bilimler ve Sağlık Bilimleri Kongresi</h3><p>Bildiri sunumu · Duygu Selen Yılmazcan ile kişiselleştirilmiş CAR-T hücre tedavisi için geliştirdiğimiz ProtoCAR çalışmasını sunduk. Bildirimiz kongre kitabında yayımlandı (s. 57–70).</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7499453702823456768/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>Haziran 2026</time><div><h3>Healthcare Innovation Webinar</h3><p>Konuşmacı</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7476363421047959552/">LinkedIn ↗</a></span></li>
+<li><time>Ekim 2025</time><div><h3>Tıp öğrencilerinin yapay zekâya hazırlığı</h3><p>Poster sunumu</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7381733521964486656/">LinkedIn ↗</a></span></li></ul></section>
+<section id="events-tr"><h2>Kongreler ve etkinlikler</h2><ul><li><time>16 Aralık 2026</time><div><h3>2. İzmir Ar-Ge Ekosistemi Zirvesi</h3><p>Sağlık ve Yaşam Teknolojilerinde Yerlileştirme · DEÜ Rektörlüğü</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7538992260001083392/">LinkedIn ↗</a></span></li>
+<li><time>14 Aralık 2026</time><div><h3>Göğüs Hastalıklarında Yapay Zekâ</h3><p>Tanıdan Tedaviye Güncel Uygulamalar · Türk Toraks Derneği</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7538307038607544320/">LinkedIn ↗</a></span></li>
+<li><time>12 Aralık 2026</time><div><h3>Tıpta yapay zekâ ve sağlık hizmetlerinin geleceği</h3><p>Çalışma toplantısı · İzmir</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7537766301939691520/">LinkedIn ↗</a></span></li>
+<li><time>6 Aralık 2026</time><div><h3>HİASD Genel Kurulu hazırlık toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7535405884072595456/">LinkedIn ↗</a></span></li>
+<li><time>3–6 Aralık 2026</time><div><h3>18. Avrupa Bütünleyici Tıp Kongresi ve 4. Uluslararası Geleneksel ve Tamamlayıcı Tıp Kongresi</h3><p>Gelenekten Geleceğe oturumu · Antalya</p></div><span class="source"></span></li>
+<li><time>3–4 Aralık 2026</time><div><h3>17. Ulusal Tıp Bilişimi Kongresi</h3><p>Akdeniz Üniversitesi · Antalya</p></div><span class="source"></span></li>
+<li><time>30 Kasım 2026</time><div><h3>Tıpta Yapay Zekâ Platformu II. Yönetim Kurulu Toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7533814766608314370/">LinkedIn ↗</a></span></li>
+<li><time>26 Kasım 2026</time><div><h3>DEÜ II. Girişimsel Olmayan Araştırmalar Etik Kurulu Sempozyumu</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7532421479708368896/">LinkedIn ↗</a></span></li>
+<li><time>24 Kasım 2026</time><div><h3>Dr. Taner Onay ile DEPARK buluşması</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7530918186888892417/">LinkedIn ↗</a></span></li>
+<li><time>21 Kasım 2026</time><div><h3>Tıpta yapay zekâ üzerine söyleşi · DEÜ Hastanesi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7529924942700916736/">LinkedIn ↗</a></span></li>
+<li><time>17 Kasım 2026</time><div><h3>Sağlık Bilimleri Araştırmalarında Sorumlu Yapay Zekâ Kullanım Sempozyumu</h3><p>Marmara Üniversitesi</p></div><span class="source"></span></li>
+<li><time>14 Kasım 2026</time><div><h3>3. Dijital Patoloji ve Yapay Zekâ Buluşması</h3><p>Çevrim içi katılım · Memorial Bahçelievler Hastanesi</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7527348339940618240/">LinkedIn ↗</a></span></li>
+<li><time>29–31 Ekim 2026</time><div><h3>12. Türk Tıp Dünyası Kurultayı</h3><p>Sağlık Bakanlığının davetiyle katıldım. Prof. Dr. Aziz Sancar, Prof. Dr. Özlem Türeci ve Prof. Dr. Uğur Şahin ile tanıştım.</p></div><span class="source"><a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-1-g%C3%BCnden-activity-7523351529639182336-BTSJ" target="_blank" rel="noopener noreferrer">1. gün ↗</a> <a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-2-g%C3%BCnden-activity-7523385055017320448-uVIJ" target="_blank" rel="noopener noreferrer">2. gün ↗</a> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7523472250168139776/" target="_blank" rel="noopener noreferrer">3. gün ↗</a></span></li>
+<li><time>28 Ekim 2026</time><div><h3>Tıpta Yapay Zekâ Platformu’nun dijital lansmanı</h3></div><span class="source"></span></li>
+<li><time>27 Ekim 2026</time><div><h3>Sara Göze ve Dr. Gürkan Ersoy ile toplantı · İzmir</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7520914538456829952/">LinkedIn ↗</a></span></li>
+<li><time>26 Ekim 2026</time><div><h3>Platform lansmanı hazırlık toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7520524544667824128/">LinkedIn ↗</a></span></li>
+<li><time>2–3 Ekim 2026</time><div><h3>Trace Olympics · Grand Hyatt İzmir</h3><p>Elektrofizyoloji ve EKG değerlendirmesi</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7512120754625228800/">LinkedIn ↗</a></span></li>
+<li><time>1 Ekim 2026</time><div><h3>Tüm Hukuki Boyutlarıyla Aile Şirketleri Kongresi</h3><p>İzmir Ticaret Odası</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511379161844879360/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>16 Eylül 2026</time><div><h3>DEÜ RİTİM Merkezi ziyareti</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7505908873405534209/">LinkedIn ↗</a></span></li>
+<li><time>12 Eylül 2026</time><div><h3>Jinekolojik Onkoloji Sempozyumu · DEÜ</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7504544551878057984/">LinkedIn ↗</a></span></li>
+<li><time>10 Eylül 2026</time><div><h3>Sağlıkta Yapay Zekâ ve Veri Bilimi Stratejik Çalışma Toplantısı</h3><p>TÜYZE · İzmir Ekonomi Üniversitesi</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7503746373469761537/">LinkedIn ↗</a></span></li>
+<li><time>Eylül 2026</time><div><h3>İzmir Amerikan Hastanesi ziyareti</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7500895661056307200/">LinkedIn ↗</a></span></li>
+<li><time>16 Temmuz 2026</time><div><h3>NMI Sağlıkta Yapay Zekâ MasterClass · Açılış toplantısı</h3><p>Organizasyon ekibi</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7480333700866494464/">LinkedIn ↗</a></span></li>
+<li><time>Temmuz 2026</time><div><h3>Yapay zekânın geleceği · Ufuk Tarhan ve Perçin İmrek</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7481246988550807552/">LinkedIn ↗</a></span></li>
+<li><time>22 Haziran 2026</time><div><h3>TÜYZE – Ege Üniversitesi Çalışma Toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7474843493153030144/">LinkedIn ↗</a></span></li>
+<li><time>Haziran 2026</time><div><h3>CTO & CHIP İzmir Bölge Toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7474345673874722817/">LinkedIn ↗</a></span></li>
+<li><time>Haziran 2026</time><div><h3>WORLDEF İstanbul 2026</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7471807828316483584/">LinkedIn ↗</a></span></li>
+<li><time>Haziran 2026</time><div><h3>Sağlıkta yapay zekâ, inovasyon ve dijital dönüşüm zirvesi · Digiverse Rotary Kulübü</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7471501340842852352/">LinkedIn ↗</a></span></li>
+<li><time>11 Haziran 2026</time><div><h3>Boğaziçi CT³ · 7. Açık Etkinlik</h3><p>Ev sahibi ekip · Metin Kurtoğlu ile biyoteknoloji ve girişimcilik</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7470994156115578880/">LinkedIn ↗</a></span></li>
+<li><time>11 Haziran 2026</time><div><h3>Boğaziçi CT³ · 6. Açık Etkinlik</h3><p>Ev sahibi ekip · Özge Can ile translasyonel biyoteknoloji</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7470991621275389952/">LinkedIn ↗</a></span></li>
+<li><time>6–7 Haziran 2026</time><div><h3>Sinirbilim ve Nörodejeneratif Hastalıklar Konferansı · İYTE</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7469694836481114112/">LinkedIn ↗</a></span></li>
+<li><time>Mayıs 2026</time><div><h3>MediUp · Doç. Dr. Yeliz Doğan Merih ile söyleşi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7462931042383900672/">LinkedIn ↗</a></span></li>
+<li><time>9–10 Mayıs 2026</time><div><h3>Uluslararası Vita Cordis Öğrenci Kongresi</h3><p>Dokuz Eylül Üniversitesi</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7459576991147601920/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>Mayıs 2026</time><div><h3>Tıpta yapay zekâ entegrasyonu · İzmir Atatürk Eğitim ve Araştırma Hastanesi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7458527727973949440/">LinkedIn ↗</a></span></li>
+<li><time>Nisan 2026</time><div><h3>Hyperwise AI · Yapay zekâ atölyesi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7455720817302306816/">LinkedIn ↗</a></span></li>
+<li><time>Nisan 2026</time><div><h3>Boğaziçi CT³ Hekim Topluluğu · İkinci buluşma</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7455325833470259201/">LinkedIn ↗</a></span></li>
+<li><time>Nisan 2026</time><div><h3>Seeing Through Algorithms · Oftalmolojide yapay zekâ</h3><p>Çevrim içi oturumun düzenleyicisi</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7454999290273406977/">LinkedIn ↗</a></span></li>
+<li><time>Nisan 2026</time><div><h3>Kurumsal Yapay Zekâ Strateji ve Karar Zirvesi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7454919453584154624/">LinkedIn ↗</a></span></li>
+<li><time>18 Nisan 2026</time><div><h3>Expomed Eurasia · Boğaziçi CT³</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7451033441669746688/">LinkedIn ↗</a></span></li>
+<li><time>15 Nisan 2026</time><div><h3>Biyomimetik Nanomalzeme Seminerleri · Prof. Nicholas Kotov</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7450283860665257984/">LinkedIn ↗</a></span></li>
+<li><time>11 Nisan 2026</time><div><h3>MEDTRUST · Karar Veren Makineler Çağı ve Etik Forumu</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7449556460948217856/">LinkedIn ↗</a></span></li>
+<li><time>5 Nisan 2026</time><div><h3>MedFuture Tıpta Dijital Dönüşüm ve Yapay Zekâ Kongresi</h3><p>Gazi Üniversitesi · Ankara</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7446783444568694784/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>Mart 2026</time><div><h3>Evrim Ağacı buluşması</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7433891848378568704/">LinkedIn ↗</a></span></li>
+<li><time>Şubat 2026</time><div><h3>Nadir ve Tanısız Hastalıklar Hackathonu · İBG</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7433538497669419009/">LinkedIn ↗</a></span></li>
+<li><time>Şubat 2026</time><div><h3>Yaşar Üniversitesi · Yapay zekâ etkinliği</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7432877042766913536/">LinkedIn ↗</a></span></li>
+<li><time>Şubat 2026</time><div><h3>Boğaziçi CT³ Hekim Topluluğu · İlk buluşma</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7426652862723772417/">LinkedIn ↗</a></span></li></ul></section>
+<section><h2>2025</h2><ul><li><time>Aralık 2025</time><div><h3>Türk Toraks Derneği İzmir Şubesi Aralık Bilimsel Toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7406830238522847233/">LinkedIn ↗</a></span></li>
+<li><time>10–11 Aralık 2025</time><div><h3>1. Uluslararası Sağlık Bilimlerinde Üretken Yapay Zekâ Kongresi</h3><p>İstanbul Medipol Üniversitesi</p></div><span class="source"><a href="https://www.linkedin.com/posts/drataozkan_attended-the-1st-international-congress-activity-7404862255860809728-_WNg" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>Kasım 2025</time><div><h3>6. Health 5.0 Eurasia Zirvesi · İzmir</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7400249498263953410/">LinkedIn ↗</a></span></li>
+<li><time>Kasım 2025</time><div><h3>DEHB semineri · Dr. Cenan Hepdurgun</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7397644844124413953/">LinkedIn ↗</a></span></li>
+<li><time>Kasım 2025</time><div><h3>İzmir Meets Teknoloji ve İnovasyon Zirvesi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7397011156420341760/">LinkedIn ↗</a></span></li>
+<li><time>Kasım 2025</time><div><h3>17. ICORD Yıllık Toplantısı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7396456968842006528/">LinkedIn ↗</a></span></li>
+<li><time>Ekim 2025</time><div><h3>6. Future Healthcare İstanbul Uluslararası Konferansı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7388590528864456704/">LinkedIn ↗</a></span></li>
+<li><time>Ekim 2025</time><div><h3>Tıp öğrencilerinde tükenmişlik çalıştayı · İzmir Ekonomi Üniversitesi</h3><p>Fakülte temsilcisi</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7385642548855394304/">LinkedIn ↗</a></span></li>
+<li><time>Ekim 2025</time><div><h3>DEPARK Bambu Girişimcilik Ofisi · Demo Day</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7385020071267524608/">LinkedIn ↗</a></span></li>
+<li><time>Ekim 2025</time><div><h3>IV. ESİAD Yatırım Zirvesi · İzmir</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7381390572357595136/">LinkedIn ↗</a></span></li>
+<li><time>Eylül 2025</time><div><h3>Sporcu Beslenmesi Zirvesi</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7377736308317655040/">LinkedIn ↗</a></span></li>
+<li><time>Temmuz 2025</time><div><h3>Türk Toraks Derneği · TTD25 Yaz Kampı</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7347895182240968705/">LinkedIn ↗</a></span></li>
+<li><time>22–23 Mayıs 2025</time><div><h3>Tıp Bilişimi Kongresi · Ankara</h3></div><span class="source"></span></li>
+<li><time>15 Mayıs 2025</time><div><h3>Yapay Zekâ Zirvesi · İzmir</h3></div><span class="source"></span></li>
+<li><time>12 Nisan 2025</time><div><h3>Gelişen Tıp Teknolojileri Semineri · Çevrim içi</h3></div><span class="source"></span></li>
+<li><time>9–11 Nisan 2025</time><div><h3>İn Vitro Diyagnostik Sempozyumu · DEÜ</h3></div><span class="source"></span></li>
+<li><time>6 Nisan 2025</time><div><h3>Tıpta Yapay Zekâ Kursu · Çevrim içi</h3></div><span class="source"></span></li>
+<li><time>22 Mart 2025</time><div><h3>Acilin Nabzı Sempozyumu · DEÜ</h3></div><span class="source"></span></li>
+<li><time>21–23 Şubat 2025</time><div><h3>Oftalmoloji Kongresi · Bursa</h3></div><span class="source"></span></li></ul></section>
+<section><h2>2024 ve öncesi</h2><p>Gaziemir Devlet Hastanesi ve Dr. Behçet Uz Çocuk Hastanesinde acil servis ve staj deneyimi edindim. Society of Physician Entrepreneurs (SoPE) ağına katıldım. 2019–2020 döneminde SDÜ roket takımına liderlik ettim.</p><h3>Üyelikler</h3><p>SoPE · Türk Toraks Derneği · Herkes İçin Acil Sağlık Derneği (HİASD)</p></section>
+<section><details><summary>Duyurular ve planlanan etkinlikler</summary><p>İstanbul Medipol Üniversitesi SEM · İnsan, Yapay Zekâ ve Robot İş Birliği ile Sağlıkta Dönüşüm</p><p>Aralık 2026 · 19 Aralık İzmir Atatürk EAH buluşması, 21 Aralık webinarı, 22 Aralık TÜYZE–İZTÜ Çalışma Toplantısı, 23 Aralık İzmir Şehir Hastanesi sempozyumu, 24 Aralık HİASD ve 28 Aralık Tıpta Yapay Zekâ Platformu yönetim kurulu toplantıları.</p><p>18–19 Mart 2027 · AI Healthcare Conference — From Intelligence to Impact · Stanford Faculty Club</p><p>Davet aldığım ancak klinik programım nedeniyle katılamadığım etkinlikler — GITEX AI Türkiye 2026, IFOS Start-Up Arena 2026, MEDAIGENCY — AI for Health Emergencies.</p></details></section></main><footer><div><a href="index.html">← Ana sayfa</a><a href="cv-atakan-ozkan.pdf">CV ↗</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn ↗</a></div></footer></div><div class="en" lang="en"><header><nav><a href="index.html">← Atakan Özkan</a><a href="?lang=tr" >TR</a><a href="?lang=en" aria-current="page">EN</a></nav></header>
+<main><aside><div><small>DOKUZ EYLÜL UNIVERSITY · İZMİR</small><h1>Experience</h1><p>Questions from my clinical training shape my research. I share what I learn about AI in medicine through teaching, conference presentations and collaborations.</p><a href="#talks-en">Teaching and presentations ↓</a><a href="#events-en">Events ↓</a></div><figure><img src="atakan-hastane.jpg" width="630" height="840" alt="Atakan Özkan in blue scrubs at the hospital"><figcaption>I spend my days at the hospital.</figcaption></figure></aside>
+<section class="key" id="talks-en"><h2>Teaching, talks and presentations</h2><ul><li><time>12 December 2026</time><div><h3>HİASD 9th General Assembly</h3><p>Closing address · İzmir Medical Chamber</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7537528829947502592/">LinkedIn ↗</a></span></li>
+<li><time>5 December 2026</time><div><h3>10th International Mediterranean Scientific Research Congress</h3><p>Oral presentation · Duygu Selen Yılmazcan and I presented a personalized CAR-T design based on CD19/CD22 antigen profiles in B-cell acute lymphoblastic leukemia.</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534908769080856576/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>25 August 2026</time><div><h3>Generative AI Tools and Ecosystem</h3><p>Instructor · I taught a three-hour course for nurses and midwives as part of HEMBİLDER’s Member Development Program.</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7498111648449323008/">LinkedIn ↗</a></span></li>
+<li><time>15 August 2026</time><div><h3>7th International WriteTec Congress on Social Sciences and Health Sciences in the Age of Artificial Intelligence</h3><p>Paper presentation · Duygu Selen Yılmazcan and I presented ProtoCAR, our framework for personalized CAR-T cell therapy. The paper appeared in the proceedings (pp. 57–70).</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7499453702823456768/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>June 2026</time><div><h3>Healthcare Innovation Webinar</h3><p>Speaker</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7476363421047959552/">LinkedIn ↗</a></span></li>
+<li><time>October 2025</time><div><h3>Medical students’ readiness for AI</h3><p>Poster presentation</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7381733521964486656/">LinkedIn ↗</a></span></li></ul></section>
+<section id="events-en"><h2>Conferences and events</h2><ul><li><time>16 December 2026</time><div><h3>2nd İzmir R&D Ecosystem Summit</h3><p>Local production in health and life sciences · DEU Rectorate</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7538992260001083392/">LinkedIn ↗</a></span></li>
+<li><time>14 December 2026</time><div><h3>Artificial Intelligence in Pulmonary Medicine</h3><p>Current Applications from Diagnosis to Treatment · Turkish Thoracic Society</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7538307038607544320/">LinkedIn ↗</a></span></li>
+<li><time>12 December 2026</time><div><h3>Medical AI and the future of healthcare</h3><p>Working meeting · İzmir</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7537766301939691520/">LinkedIn ↗</a></span></li>
+<li><time>6 December 2026</time><div><h3>HİASD General Assembly planning meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7535405884072595456/">LinkedIn ↗</a></span></li>
+<li><time>3–6 December 2026</time><div><h3>18th European Congress of Integrative Medicine and 4th International Traditional and Complementary Medicine Congress</h3><p>From Tradition to the Future session · Antalya</p></div><span class="source"></span></li>
+<li><time>3–4 December 2026</time><div><h3>17th National Medical Informatics Congress</h3><p>Akdeniz University · Antalya</p></div><span class="source"></span></li>
+<li><time>30 November 2026</time><div><h3>AI in Medicine Platform · Second Board Meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7533814766608314370/">LinkedIn ↗</a></span></li>
+<li><time>26 November 2026</time><div><h3>DEU Second Non-Interventional Research Ethics Committee Symposium</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7532421479708368896/">LinkedIn ↗</a></span></li>
+<li><time>24 November 2026</time><div><h3>Meeting with Dr. Taner Onay at DEPARK</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7530918186888892417/">LinkedIn ↗</a></span></li>
+<li><time>21 November 2026</time><div><h3>Interview on medical AI · DEU Hospital</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7529924942700916736/">LinkedIn ↗</a></span></li>
+<li><time>17 November 2026</time><div><h3>Symposium on Responsible AI in Health Sciences Research</h3><p>Marmara University</p></div><span class="source"></span></li>
+<li><time>14 November 2026</time><div><h3>3rd Digital Pathology and Artificial Intelligence Meeting</h3><p>Online participation · Memorial Bahçelievler Hospital</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7527348339940618240/">LinkedIn ↗</a></span></li>
+<li><time>29–31 October 2026</time><div><h3>12th Turkish Medical World Congress</h3><p>I attended at the invitation of the Ministry of Health and met Prof. Aziz Sancar, Prof. Özlem Türeci and Prof. Uğur Şahin.</p></div><span class="source"><a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-1-g%C3%BCnden-activity-7523351529639182336-BTSJ" target="_blank" rel="noopener noreferrer">Day 1 ↗</a> <a href="https://tr.linkedin.com/posts/drataozkan_12-t%C3%BCrk-t%C4%B1p-d%C3%BCnyas%C4%B1-kurultay%C4%B1-2-g%C3%BCnden-activity-7523385055017320448-uVIJ" target="_blank" rel="noopener noreferrer">Day 2 ↗</a> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7523472250168139776/" target="_blank" rel="noopener noreferrer">Day 3 ↗</a></span></li>
+<li><time>28 October 2026</time><div><h3>AI in Medicine Platform digital launch</h3></div><span class="source"></span></li>
+<li><time>27 October 2026</time><div><h3>Meeting with Sara Göze and Dr. Gürkan Ersoy · İzmir</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7520914538456829952/">LinkedIn ↗</a></span></li>
+<li><time>26 October 2026</time><div><h3>Platform launch planning meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7520524544667824128/">LinkedIn ↗</a></span></li>
+<li><time>2–3 October 2026</time><div><h3>Trace Olympics · Grand Hyatt İzmir</h3><p>Electrophysiology and ECG interpretation</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7512120754625228800/">LinkedIn ↗</a></span></li>
+<li><time>1 October 2026</time><div><h3>Family Businesses in All Legal Dimensions Congress</h3><p>İzmir Chamber of Commerce</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511379161844879360/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>16 September 2026</time><div><h3>Visit to the DEU RİTİM Center</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7505908873405534209/">LinkedIn ↗</a></span></li>
+<li><time>12 September 2026</time><div><h3>Gynecologic Oncology Symposium · DEU</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7504544551878057984/">LinkedIn ↗</a></span></li>
+<li><time>10 September 2026</time><div><h3>Strategic Working Meeting on AI and Data Science in Healthcare</h3><p>TÜYZE · İzmir University of Economics</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7503746373469761537/">LinkedIn ↗</a></span></li>
+<li><time>September 2026</time><div><h3>Visit to İzmir American Hospital</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7500895661056307200/">LinkedIn ↗</a></span></li>
+<li><time>16 July 2026</time><div><h3>NMI Healthcare AI Masterclass · Opening session</h3><p>Organizing team</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7480333700866494464/">LinkedIn ↗</a></span></li>
+<li><time>July 2026</time><div><h3>The future of AI · Ufuk Tarhan and Perçin İmrek</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7481246988550807552/">LinkedIn ↗</a></span></li>
+<li><time>22 June 2026</time><div><h3>TÜYZE – Ege University Working Meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7474843493153030144/">LinkedIn ↗</a></span></li>
+<li><time>June 2026</time><div><h3>CTO & CHIP İzmir Regional Meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7474345673874722817/">LinkedIn ↗</a></span></li>
+<li><time>June 2026</time><div><h3>WORLDEF Istanbul 2026</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7471807828316483584/">LinkedIn ↗</a></span></li>
+<li><time>June 2026</time><div><h3>AI, innovation and digital transformation in healthcare summit · Digiverse Rotary Club</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7471501340842852352/">LinkedIn ↗</a></span></li>
+<li><time>11 June 2026</time><div><h3>Boğaziçi CT³ · 7th Open Event</h3><p>Host team · Biotechnology and entrepreneurship with Metin Kurtoğlu</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7470994156115578880/">LinkedIn ↗</a></span></li>
+<li><time>11 June 2026</time><div><h3>Boğaziçi CT³ · 6th Open Event</h3><p>Host team · Translational biotechnology with Özge Can</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7470991621275389952/">LinkedIn ↗</a></span></li>
+<li><time>6–7 June 2026</time><div><h3>Neuroscience & Neurodegenerative Diseases Conference · İYTE</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7469694836481114112/">LinkedIn ↗</a></span></li>
+<li><time>May 2026</time><div><h3>MediUp · Session with Assoc. Prof. Yeliz Doğan Merih</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7462931042383900672/">LinkedIn ↗</a></span></li>
+<li><time>9–10 May 2026</time><div><h3>International Vita Cordis Student Congress</h3><p>Dokuz Eylül University</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7459576991147601920/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>May 2026</time><div><h3>Integrating AI into medicine · İzmir Atatürk Training and Research Hospital</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7458527727973949440/">LinkedIn ↗</a></span></li>
+<li><time>April 2026</time><div><h3>Hyperwise AI workshop</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7455720817302306816/">LinkedIn ↗</a></span></li>
+<li><time>April 2026</time><div><h3>Boğaziçi CT³ MDs Community · Second meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7455325833470259201/">LinkedIn ↗</a></span></li>
+<li><time>April 2026</time><div><h3>Seeing Through Algorithms · AI in ophthalmology</h3><p>Online session host</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7454999290273406977/">LinkedIn ↗</a></span></li>
+<li><time>April 2026</time><div><h3>Corporate AI Strategy and Decision Summit</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7454919453584154624/">LinkedIn ↗</a></span></li>
+<li><time>18 April 2026</time><div><h3>Expomed Eurasia · Boğaziçi CT³</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7451033441669746688/">LinkedIn ↗</a></span></li>
+<li><time>15 April 2026</time><div><h3>Biomimetic Nanomaterial Seminars · Prof. Nicholas Kotov</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7450283860665257984/">LinkedIn ↗</a></span></li>
+<li><time>11 April 2026</time><div><h3>MEDTRUST · The Era of Decision-Making Machines and Ethics Forum</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7449556460948217856/">LinkedIn ↗</a></span></li>
+<li><time>5 April 2026</time><div><h3>MedFuture Congress on Digital Transformation and AI in Medicine</h3><p>Gazi University · Ankara</p></div><span class="source"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7446783444568694784/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>March 2026</time><div><h3>Evrim Ağacı event</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7433891848378568704/">LinkedIn ↗</a></span></li>
+<li><time>February 2026</time><div><h3>Rare & Undiagnosed Diseases Hackathon · İBG</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7433538497669419009/">LinkedIn ↗</a></span></li>
+<li><time>February 2026</time><div><h3>Yaşar University · AI event</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7432877042766913536/">LinkedIn ↗</a></span></li>
+<li><time>February 2026</time><div><h3>Boğaziçi CT³ MDs Community · First meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7426652862723772417/">LinkedIn ↗</a></span></li></ul></section>
+<section><h2>2025</h2><ul><li><time>December 2025</time><div><h3>Turkish Thoracic Society İzmir Branch December Scientific Meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7406830238522847233/">LinkedIn ↗</a></span></li>
+<li><time>10–11 December 2025</time><div><h3>1st International Congress on Generative AI in Health Sciences</h3><p>Istanbul Medipol University</p></div><span class="source"><a href="https://www.linkedin.com/posts/drataozkan_attended-the-1st-international-congress-activity-7404862255860809728-_WNg" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></li>
+<li><time>November 2025</time><div><h3>6th Health 5.0 Eurasia Summit · İzmir</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7400249498263953410/">LinkedIn ↗</a></span></li>
+<li><time>November 2025</time><div><h3>ADHD seminar · Dr. Cenan Hepdurgun</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7397644844124413953/">LinkedIn ↗</a></span></li>
+<li><time>November 2025</time><div><h3>İzmir Meets Technology and Innovation Summit</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7397011156420341760/">LinkedIn ↗</a></span></li>
+<li><time>November 2025</time><div><h3>17th Annual ICORD Meeting</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7396456968842006528/">LinkedIn ↗</a></span></li>
+<li><time>October 2025</time><div><h3>6th Future Healthcare Istanbul International Conference</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7388590528864456704/">LinkedIn ↗</a></span></li>
+<li><time>October 2025</time><div><h3>Workshop on burnout among medical students · İzmir University of Economics</h3><p>Faculty representative</p></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7385642548855394304/">LinkedIn ↗</a></span></li>
+<li><time>October 2025</time><div><h3>DEPARK Bambu Entrepreneurship Office · Demo Day</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7385020071267524608/">LinkedIn ↗</a></span></li>
+<li><time>October 2025</time><div><h3>4th ESİAD Investment Summit · İzmir</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7381390572357595136/">LinkedIn ↗</a></span></li>
+<li><time>September 2025</time><div><h3>Sports Nutrition Summit</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7377736308317655040/">LinkedIn ↗</a></span></li>
+<li><time>July 2025</time><div><h3>Turkish Thoracic Society · TTD25 Summer Camp</h3></div><span class="source"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:activity:7347895182240968705/">LinkedIn ↗</a></span></li>
+<li><time>22–23 May 2025</time><div><h3>Medical Informatics Congress · Ankara</h3></div><span class="source"></span></li>
+<li><time>15 May 2025</time><div><h3>AI Summit · İzmir</h3></div><span class="source"></span></li>
+<li><time>12 April 2025</time><div><h3>Emerging Medical Technologies Seminar · Online</h3></div><span class="source"></span></li>
+<li><time>9–11 April 2025</time><div><h3>In Vitro Diagnostics Symposium · DEU</h3></div><span class="source"></span></li>
+<li><time>6 April 2025</time><div><h3>AI in Medicine Course · Online</h3></div><span class="source"></span></li>
+<li><time>22 March 2025</time><div><h3>Acilin Nabzı Emergency Medicine Symposium · DEU</h3></div><span class="source"></span></li>
+<li><time>21–23 February 2025</time><div><h3>Ophthalmology Congress · Bursa</h3></div><span class="source"></span></li></ul></section>
+<section><h2>2024 and earlier</h2><p>I gained emergency department and internship experience at Gaziemir State Hospital and Dr. Behçet Uz Children’s Hospital. I joined the Society of Physician Entrepreneurs (SoPE) and led the SDÜ rocket team in 2019–2020.</p><h3>Memberships</h3><p>SoPE · Turkish Thoracic Society · Emergency Health for All Association (HİASD)</p></section>
+<section><details><summary>Announcements and planned events</summary><p>Istanbul Medipol University · Transforming healthcare through human, AI and robot collaboration</p><p>December 2026 · İzmir Atatürk Hospital meeting (19th), webinar (21st), TÜYZE–İZTÜ working meeting (22nd), İzmir City Hospital symposium (23rd), HİASD and AI in Medicine Platform board meetings (24th and 28th).</p><p>18–19 March 2027 · AI Healthcare Conference — From Intelligence to Impact · Stanford Faculty Club</p><p>Invitations I could not attend due to clinical duties — GITEX AI Türkiye 2026, IFOS Start-Up Arena 2026, MEDAIGENCY — AI for Health Emergencies.</p></details></section></main><footer><div><a href="index.html">← Home</a><a href="cv-atakan-ozkan.pdf">CV ↗</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn ↗</a></div></footer></div></body></html>
