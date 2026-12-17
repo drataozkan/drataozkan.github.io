@@ -177,6 +177,14 @@ main h1.text-3xl{font:400 clamp(39px,6vw,62px)/1.08 Georgia,serif;letter-spacing
 .portfolio h3{font-size:1.15rem;letter-spacing:-.02em;font-weight:650;line-height:1.35}.portfolio small{display:block;color:var(--sea);font:600 .82rem/1.5 system-ui;margin-top:6px}
 .portfolio p{color:var(--soft);line-height:1.65}.portfolio a{color:var(--sea);font-weight:600;font-size:.93rem}
 .portfolio a:hover,.metrics a:hover,.profiles a:hover{text-decoration:underline;text-underline-offset:4px}
+.gallery-fold{border-block:1px solid var(--rule)}
+.gallery-fold summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.gallery-fold summary::-webkit-details-marker{display:none}
+.gallery-fold summary h2{margin:0}
+.gallery-fold summary::after{content:"+";font:400 28px/1 system-ui;color:var(--sea)}
+.gallery-fold[open] summary::after{content:"−"}
+.gallery-fold[open]{padding-bottom:20px}
+.gallery-fold summary:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
 .photos{display:grid;grid-template-columns:repeat(6,1fr);gap:18px 14px;margin-bottom:20px}
 .photos a{grid-column:span 2}.photos a:nth-child(-n+2){grid-column:span 3}
 .photos img{width:100%;aspect-ratio:1.48;object-fit:cover;border-radius:13px;margin-bottom:8px;transition:transform .24s}
@@ -250,13 +258,13 @@ main h1.text-3xl{font:400 clamp(39px,6vw,62px)/1.08 Georgia,serif;letter-spacing
 <article><h3>ProtoCAR<small>Researcher · Conference presentation</small></h3><div><p>Our team developed a model that evaluates multiple targets together for personalised CAR-T cell design.</p><a href="gecmis-deneyimlerim.html?lang=en#talks-en">Presentations ↗</a></div></article>
 <article><h3>AI in medicine<small>Project team · In preparation</small></h3><div><p>My team and I are preparing medical AI research proposals for submission to TÜSEB.</p></div></article>
 <article><h3>Health technology<small>Medical adviser · Ongoing</small></h3><div><p>I advise AI companies on clinical needs in healthcare.</p><a href="https://drataozkan.com/">Explore the health platform ↗</a></div></article></section>
-<section id="gallery-en" class="portfolio"><h2>Gallery</h2><div class="photos">
+<section id="gallery-en" class="portfolio"><details class="gallery-fold"><summary><h2>Gallery</h2></summary><div class="photos">
 <a href="hiasd-izmir.jpg" aria-haspopup="dialog"><img loading="lazy" src="hiasd-izmir.jpg" alt="">HİASD closing address</a>
 <a href="atakan-aziz-sancar.jpg" aria-haspopup="dialog"><img loading="lazy" src="atakan-aziz-sancar.jpg" alt="">With Prof. Aziz Sancar</a>
 <a href="hiasd-kurul.jpg" aria-haspopup="dialog"><img loading="lazy" src="hiasd-kurul.jpg" alt="">HİASD 9th General Assembly</a>
 <a href="hembilder-training.jpg" aria-haspopup="dialog"><img loading="lazy" src="hembilder-training.jpg" alt="">HEMBİLDER training</a>
 <a href="write-tec.jpg" aria-haspopup="dialog"><img loading="lazy" src="write-tec.jpg" alt="">WriteTec presentation</a></div>
-<a href="https://www.linkedin.com/feed/update/urn:li:activity:7529924942700916736/" target="_blank" rel="noopener noreferrer">Medical AI interview at DEU Hospital ↗</a></section>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7529924942700916736/" target="_blank" rel="noopener noreferrer">Medical AI interview at DEU Hospital ↗</a></details></section>
         <section class="feature">
           <figure><img src="/atakan-aziz-sancar.jpg" width="2048" height="1536" alt="Atakan Özkan and Prof. Aziz Sancar">
             <figcaption>With Prof. Aziz Sancar<br><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/DfMrHHlNxes/">Watch our video, viewed 8 million times across social media ↗</a></figcaption>
@@ -324,13 +332,13 @@ main h1.text-3xl{font:400 clamp(39px,6vw,62px)/1.08 Georgia,serif;letter-spacing
 <article><h3>ProtoCAR<small>Araştırmacı · Kongre sunumu</small></h3><div><p>Ekibimizle, kişiselleştirilmiş CAR-T hücre tasarımında birden fazla hedefi birlikte değerlendiren bir model geliştirdik.</p><a href="gecmis-deneyimlerim.html?lang=tr#talks-tr">Sunumlar ↗</a></div></article>
 <article><h3>Tıpta yapay zekâ<small>Proje ekibi · Hazırlık aşamasında</small></h3><div><p>Ekibimle birlikte TÜSEB’e sunmak üzere tıpta yapay zekâ projeleri hazırlıyorum.</p></div></article>
 <article><h3>Sağlık teknolojileri<small>Medikal danışman · Devam ediyor</small></h3><div><p>Yapay zekâ geliştiren firmalara klinik ihtiyaçlar konusunda danışmanlık veriyorum.</p><a href="https://drataozkan.com/">Sağlık platformunu incele ↗</a></div></article></section>
-<section id="gallery-tr" class="portfolio"><h2>Galeri</h2><div class="photos">
+<section id="gallery-tr" class="portfolio"><details class="gallery-fold"><summary><h2>Galeri</h2></summary><div class="photos">
 <a href="hiasd-izmir.jpg" aria-haspopup="dialog"><img loading="lazy" src="hiasd-izmir.jpg" alt="">HİASD kapanış konuşması</a>
 <a href="atakan-aziz-sancar.jpg" aria-haspopup="dialog"><img loading="lazy" src="atakan-aziz-sancar.jpg" alt="">Prof. Dr. Aziz Sancar ile</a>
 <a href="hiasd-kurul.jpg" aria-haspopup="dialog"><img loading="lazy" src="hiasd-kurul.jpg" alt="">HİASD IX. Genel Kurulu</a>
 <a href="hembilder-training.jpg" aria-haspopup="dialog"><img loading="lazy" src="hembilder-training.jpg" alt="">HEMBİLDER eğitimi</a>
 <a href="write-tec.jpg" aria-haspopup="dialog"><img loading="lazy" src="write-tec.jpg" alt="">WriteTec kongre sunumu</a></div>
-<a href="https://www.linkedin.com/feed/update/urn:li:activity:7529924942700916736/" target="_blank" rel="noopener noreferrer">DEÜ Hastanesinde tıpta yapay zekâ söyleşisi ↗</a></section>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7529924942700916736/" target="_blank" rel="noopener noreferrer">DEÜ Hastanesinde tıpta yapay zekâ söyleşisi ↗</a></details></section>
         <section class="feature">
           <figure><img src="/atakan-aziz-sancar.jpg" width="2048" height="1536" alt="Atakan Özkan ve Prof. Dr. Aziz Sancar">
             <figcaption>Prof. Dr. Aziz Sancar ile<br><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/DfMrHHlNxes/">Sosyal medyada toplam 8 milyon kez izlenen videomuzu izleyin ↗</a></figcaption>
