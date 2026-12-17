@@ -72,8 +72,10 @@
     .feature a{display:inline-block;font-weight:600;color:#0369a1;margin-top:.75rem}
     .dark .domain,.dark .feature a,.dark .feature h2{color:#7dd3fc}
     details.bio{scroll-margin-top:7rem;margin:1rem auto}
-.org-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 42%,transparent);text-underline-offset:.2em;text-decoration-thickness:1px}
-.org-link:hover,.org-link:focus-visible{color:var(--sea);text-decoration-color:currentColor}
+.profile-roles .org-link{color:inherit;font:inherit;text-decoration:none}
+.profile-roles .org-link:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
+.bio .org-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 42%,transparent);text-underline-offset:.2em;text-decoration-thickness:1px}
+.bio .org-link:hover,.bio .org-link:focus-visible{color:var(--sea);text-decoration-color:currentColor}
 .platform-badge{position:absolute;top:9px;right:9%;width:34%;height:106px;z-index:1;border-radius:8px}
 .platform-badge:focus-visible,.bio summary:focus-visible{outline:3px solid #158db1;outline-offset:3px}
 .platform-badge:hover{background:#1171b00d}
