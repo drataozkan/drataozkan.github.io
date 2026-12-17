@@ -71,6 +71,9 @@
     .feature p{line-height:1.65}
     .feature a{display:inline-block;font-weight:600;color:#0369a1;margin-top:.75rem}
     .dark .domain,.dark .feature a,.dark .feature h2{color:#7dd3fc}
+    a.bio-link{color:inherit;font:inherit;text-decoration:none}
+    a.bio-link:focus-visible{outline:3px solid var(--sea);outline-offset:5px}
+    a.bio-portrait{display:block;position:relative;z-index:10;width:fit-content;margin-inline:auto;border-radius:50%}
     details.bio{scroll-margin-top:7rem;margin:1rem auto}
 .profile-roles .org-link{color:inherit;font:inherit;text-decoration:none}
 .profile-roles .org-link:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
@@ -235,10 +238,10 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       <section class="my-10 text-center">
         <div class="relative">
           <div class="academic-cover"><div class="cover-mark"><span role="img" aria-label="Dokuz Eylül University"></span><a class="platform-badge" href="https://www.tiptayapayzeka.com.tr" target="_blank" rel="noopener noreferrer" aria-label="Türkiye AI in Medicine Platform"></a></div></div>
-<img fetchpriority="high" src="/IMG_3071.jpg" alt="Atakan Özkan"
-  class="w-44 h-44 mx-auto rounded-full object-cover shadow-xl ring-4 ring-white dark:ring-blue-950 relative z-10 transition duration-300 hover:scale-[1.02]">        </div>
-        <h1 class="text-3xl font-bold mt-6">Atakan Özkan</h1>
-        <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200">AI Researcher in Medicine</p>
+<a class="bio-link bio-portrait" href="#bio-en" aria-controls="bio-en" aria-label="Who is Atakan Özkan?"><img fetchpriority="high" src="/IMG_3071.jpg" alt="Atakan Özkan"
+  class="w-44 h-44 mx-auto rounded-full object-cover shadow-xl ring-4 ring-white dark:ring-blue-950 relative z-10 transition duration-300 hover:scale-[1.02]"></a>        </div>
+        <h1 class="text-3xl font-bold mt-6"><a class="bio-link" href="#bio-en" aria-controls="bio-en">Atakan Özkan</a></h1>
+        <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200"><a class="bio-link" href="#bio-en" aria-controls="bio-en">AI Researcher in Medicine</a></p>
         <div class="profile-roles"><p><strong>Intern Doctor</strong><span class="role-dot"> · </span> Dokuz Eylül University Hospital</p><p><strong>Vice President</strong><span class="role-dot"> · </span> <a class="org-link" href="https://www.tiptayapayzeka.com.tr" target="_blank" rel="noopener noreferrer">Türkiye AI in Medicine Platform</a></p><p><strong>Board Member</strong><span class="role-dot"> · </span> <a class="org-link" href="https://www.hiasd.org" target="_blank" rel="noopener noreferrer">Emergency Health for All Association (HİASD)</a></p></div>
         <a class="domain" href="https://drataozkan.com/" target="_blank" rel="noopener noreferrer">drataozkan.com ↗</a>
 <div class="profiles" role="group" aria-label="Academic and technical profiles">
@@ -321,10 +324,10 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       <section class="my-10 text-center">
         <div class="relative">
           <div class="academic-cover"><div class="cover-mark"><span role="img" aria-label="Dokuz Eylül Üniversitesi"></span><a class="platform-badge" href="https://www.tiptayapayzeka.com.tr" target="_blank" rel="noopener noreferrer" aria-label="Türkiye Tıpta Yapay Zeka Platformu"></a></div></div>
-<img fetchpriority="high" src="/IMG_3071.jpg" alt="Atakan Özkan"
-  class="w-44 h-44 mx-auto rounded-full object-cover shadow-xl ring-4 ring-white dark:ring-blue-950 relative z-10 transition duration-300 hover:scale-[1.02]">        </div>
-        <h1 class="text-3xl font-bold mt-6">Atakan Özkan</h1>
-        <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200">Tıpta Yapay Zeka Araştırmacısı</p>
+<a class="bio-link bio-portrait" href="#bio-tr" aria-controls="bio-tr" aria-label="Atakan Özkan kimdir?"><img fetchpriority="high" src="/IMG_3071.jpg" alt="Atakan Özkan"
+  class="w-44 h-44 mx-auto rounded-full object-cover shadow-xl ring-4 ring-white dark:ring-blue-950 relative z-10 transition duration-300 hover:scale-[1.02]"></a>        </div>
+        <h1 class="text-3xl font-bold mt-6"><a class="bio-link" href="#bio-tr" aria-controls="bio-tr">Atakan Özkan</a></h1>
+        <p class="text-xl mt-2 font-medium text-blue-800 dark:text-blue-200"><a class="bio-link" href="#bio-tr" aria-controls="bio-tr">Tıpta Yapay Zeka Araştırmacısı</a></p>
         <div class="profile-roles"><p><strong>Stajyer Doktor</strong><span class="role-dot"> · </span> Dokuz Eylül Üniversitesi Hastanesi</p><p><strong>Yönetici Başkan Yardımcısı</strong><span class="role-dot"> · </span> <a class="org-link" href="https://www.tiptayapayzeka.com.tr" target="_blank" rel="noopener noreferrer">Türkiye Tıpta Yapay Zeka Platformu</a></p><p><strong>Yönetim Kurulu Üyesi</strong><span class="role-dot"> · </span> <a class="org-link" href="https://www.hiasd.org" target="_blank" rel="noopener noreferrer">Herkes İçin Acil Sağlık Derneği (HİASD)</a></p></div>
         <a class="domain" href="https://drataozkan.com/" target="_blank" rel="noopener noreferrer">drataozkan.com ↗</a>
 <div class="profiles" role="group" aria-label="Akademik ve teknik profiller">
@@ -416,8 +419,12 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
   </footer>
 
   <script>
-    document.querySelector('header nav a').addEventListener('click', function(){
-      document.querySelector(this.hash).open = true;
+    document.querySelectorAll('header nav a:first-child, a.bio-link').forEach(link => {
+      link.addEventListener('click', function(event) {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const bio = document.getElementById(this.hash.slice(1));
+        if (bio && bio.matches('details.bio')) bio.open = true;
+      });
     });
     function showCardFace(face) {
       const turkish = document.documentElement.lang === 'tr';
