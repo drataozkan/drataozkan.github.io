@@ -10,6 +10,19 @@
   <meta name="theme-color" content="#ffffff">
  <meta name="google-site-verification" content="dy7UIL2LeyNz63gSeral5y_S8KGcoOG33AW1rvUG4VY" />
   <meta charset="UTF-8" />
+  <script>
+    // An explicit recovery link refreshes only the cached home page.
+    if (location.search === '?yenile=1' && location.hostname === 'drataozkan.github.io') {
+      fetch('/', {cache: 'reload', mode: 'same-origin', redirect: 'error'})
+        .then(response => response.ok ? response.text() : '')
+        .then(html => {
+          if (html.includes('id="bio-tr"') && location.search === '?yenile=1') {
+            history.replaceState(history.state, '', '/' + location.hash);
+          }
+        })
+        .catch(() => { /* Keep the working page if the root is unavailable. */ });
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Atakan Özkan · Tıpta Yapay Zeka Araştırmacısı</title>
 <meta name="description" content="Dokuz Eylül Üniversitesi Hastanesinde stajyer doktor Atakan Özkan’ın tıpta yapay zeka araştırmaları, projeleri ve konuşmaları.">
