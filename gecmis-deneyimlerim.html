@@ -63,12 +63,15 @@ html{scroll-padding-top:126px}
 @media(max-width:640px){.sitebar .links{gap:clamp(28px,10vw,48px)}.sitebar .links :is(a,summary){letter-spacing:-.015em}}
 @media(max-width:500px){.sitebar .links :is(a,summary){min-height:38px}}
 @media(max-width:350px){.sitebar .links :is(a,summary){font-size:13px}}
-.sitebar .experience-menu{position:relative;padding:0;margin:0;border:0}
-.sitebar .experience-menu>summary{list-style:none;padding:0;cursor:pointer;gap:8px}
+.sitebar .experience-nav{display:flex;align-items:center;position:relative}
+.sitebar .experience-menu{position:static;padding:0;margin:0;border:0}
+.sitebar .experience-menu>summary{list-style:none;padding:0;cursor:pointer;justify-content:center;width:36px;border-radius:8px}
+@media(max-width:1020px){.sitebar .experience-menu>summary{width:42px;min-height:44px}}
+.sitebar .experience-menu>summary:hover,.sitebar .experience-menu[open]>summary{background:#ffffff10}
 .sitebar .experience-menu>summary::-webkit-details-marker{display:none}
 .sitebar .experience-menu>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 0}
 .sitebar .experience-menu[open]>summary::after{transform:rotate(225deg);margin-top:4px}
-.sitebar .experience-menu[open]>summary,.sitebar .experience-menu>summary:hover,.sitebar .experience-menu>summary[aria-current]{color:#97f2e7}
+.sitebar .experience-menu[open]>summary,.sitebar .experience-menu>summary:hover{color:#97f2e7}
 .sitebar .experience-links{position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);z-index:1;width:184px;padding:6px;border-radius:12px;background:#102e47;border:1px solid #b9d9ea38;box-shadow:0 12px 28px #03152840;max-height:calc(100dvh - 120px);overflow:auto}
 .sitebar .experience-links a{padding:0 12px;min-height:40px;font-size:13px;font-weight:500;letter-spacing:0;border-radius:7px;text-decoration:none}
 .sitebar .experience-links a:hover,.sitebar .experience-links a:focus-visible{background:#1c455e;color:#a1eee5}
@@ -164,8 +167,10 @@ main .leadership article .meeting-note,main .memberships .meeting-note{z-index:1
 <a class="identity" href="index.html?lang=tr"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Ana menü">
 <a href="index.html?lang=tr#bio-tr">Hakkımda</a>
+<div class="experience-nav">
+<a class="experience-top" href="#top" aria-current="page">Deneyimler</a>
 <details class="experience-menu">
-<summary aria-current="page">Deneyimler</summary>
+<summary aria-label="Deneyimler alt menüsü"></summary>
 <div class="experience-links">
 <a href="#">Güncel Yaşamım</a>
 <a href="#sertifikalar">Sertifikalar</a>
@@ -173,6 +178,7 @@ main .leadership article .meeting-note,main .memberships .meeting-note{z-index:1
 <a href="#ogrenim-gecmisi">Öğrenim Geçmişi</a>
 </div>
 </details>
+</div>
 </nav>
 <div class="tools"><button class="theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><a href="?lang=tr" aria-label="Türkçe" aria-current="page">TR</a><a href="?lang=en" aria-label="English">EN</a></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -316,8 +322,10 @@ main .leadership article .meeting-note,main .memberships .meeting-note{z-index:1
 <a class="identity" href="index.html?lang=en"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Main navigation">
 <a href="index.html?lang=en#bio-en">About</a>
+<div class="experience-nav">
+<a class="experience-top" href="#top" aria-current="page">Experience</a>
 <details class="experience-menu">
-<summary aria-current="page">Experience</summary>
+<summary aria-label="Experience submenu"></summary>
 <div class="experience-links">
 <a href="#">My Life Today</a>
 <a href="#certificates">Certificates</a>
@@ -325,6 +333,7 @@ main .leadership article .meeting-note,main .memberships .meeting-note{z-index:1
 <a href="#education">Education</a>
 </div>
 </details>
+</div>
 </nav>
 <div class="tools"><button class="theme" type="button" onclick="toggleTheme()" aria-label="Switch theme"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><a href="?lang=tr" aria-label="Türkçe">TR</a><a href="?lang=en" aria-label="English" aria-current="page">EN</a></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>Contact</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
