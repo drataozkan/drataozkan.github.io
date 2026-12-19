@@ -171,7 +171,7 @@ html{scroll-padding-top:100px}
 .sitebar .theme svg{width:20px;height:20px}
 .sitebar .sun,.dark .sitebar .moon{display:none}.dark .sitebar .sun{display:block}
 .sitebar :focus-visible{outline:2px solid #9bf2ef;outline-offset:3px}
-@media(max-width:940px){
+@media(max-width:1020px){
 html{scroll-padding-top:126px}
 .sitebar-inner{flex-wrap:wrap;gap:0;width:94%;padding-top:6px}
 .sitebar .identity{font-size:22px;gap:6px;min-height:49px}
@@ -189,9 +189,16 @@ html{scroll-padding-top:126px}
 }
 @media(max-width:360px){.sitebar .identity img{display:none}.sitebar .links{gap:14px}}
 </style><style>
-@media(min-width:941px) and (max-width:1080px){.sitebar .links{gap:18px}.sitebar-inner{gap:12px}}
-@media(max-width:540px){.sitebar .links{justify-content:space-between;gap:4px}.sitebar .links a{font-size:clamp(12px,3.4vw,14px);letter-spacing:-.015em}}
-@media(max-width:345px){.sitebar .links{display:grid;grid-template-columns:1fr 1fr;gap:0}.sitebar .links a{justify-content:center;font-size:13px;min-height:36px}html{scroll-padding-top:145px}}
+@media(min-width:1021px) and (max-width:1140px){.sitebar .links{gap:18px}.sitebar-inner{gap:12px}}
+@media(max-width:640px){.sitebar .links{justify-content:space-between;gap:4px}.sitebar .links a{font-size:13px;letter-spacing:-.015em}}
+@media(max-width:500px){
+  .sitebar .links{flex-wrap:wrap;justify-content:center;gap:0}
+  .sitebar .links a{justify-content:center;min-height:38px;flex:0 0 33.333%}
+  .sitebar .links a:nth-child(n+4){flex-basis:45%}
+  .sitebar .links a[aria-current]:after{left:12%;right:12%}
+  html{scroll-padding-top:148px}
+}
+@media(max-width:350px){.sitebar .links a{font-size:12px}}
 </style><style>
 :root{--sea:#00676a;--ink:#102e46;--rule:#94a3b857;--soft:#476072}
 :root.dark{--sea:#8de2dd;--ink:#f1f5f9;--soft:#cbdbea}
@@ -245,6 +252,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 <a href="gecmis-deneyimlerim.html?lang=tr">Deneyimler</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar">Sertifikalar</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#uyelikler">Üyelikler</a>
+<a href="gecmis-deneyimlerim.html?lang=tr#ogrenim-gecmisi">Öğrenim Geçmişi</a>
 </nav>
 <div class="tools"><button class="theme" id="toggle-theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><button id="btn-tr" type="button" aria-label="Türkçe" aria-pressed="true" onclick="switchLang('tr',true)">TR</button><button id="btn-en" type="button" aria-label="English" aria-pressed="false" onclick="switchLang('en',true)">EN</button></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -469,7 +477,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       const tr = lang === 'tr';
       document.documentElement.lang = lang;
       showCardFace(lang);
-      const [about, experience, certificates, memberships] = document.querySelectorAll('header nav a');
+      const [about, experience, certificates, memberships, educationLink] = document.querySelectorAll('header nav a');
       const contact=document.querySelector('header .reach');
       document.querySelector('header nav').setAttribute('aria-label',tr?'Ana menü':'Main navigation');
       experience.href='gecmis-deneyimlerim.html?lang='+lang;
@@ -478,6 +486,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       certificates.textContent=tr?'Sertifikalar':'Certificates';
       memberships.href=experience.href+(tr?'#uyelikler':'#memberships');
       memberships.textContent=tr?'Üyelikler':'Memberships';
+      educationLink.href=experience.href+(tr?'#ogrenim-gecmisi':'#education');
+      educationLink.textContent=tr?'Öğrenim Geçmişi':'Education';
       about.href = '#bio-' + lang;
       about.textContent = tr ? 'Hakkımda' : 'About';
 
