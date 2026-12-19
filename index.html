@@ -156,7 +156,7 @@ html{scroll-padding-top:100px}
 .sitebar .identity{gap:11px;font:400 26px/1 Georgia,serif;letter-spacing:-.04em}
 .sitebar .identity img{width:49px;height:49px;display:block;mix-blend-mode:screen}
 .sitebar .links{width:auto;gap:clamp(20px,3vw,38px);padding:0;margin:0;justify-content:center}
-.sitebar .links a{margin:0;border:0;position:relative;display:flex;align-items:center;min-height:44px;font-size:14px;letter-spacing:.005em;font-weight:500;color:#e3edf6}
+.sitebar .links :is(a,summary){margin:0;border:0;position:relative;display:flex;align-items:center;min-height:44px;font-size:14px;letter-spacing:.005em;font-weight:500;color:#e3edf6}
 .sitebar .links a:hover,.sitebar .links a[aria-current]{color:#97f2e7}
 .sitebar .links a[aria-current]:after{content:"";position:absolute;bottom:1px;left:0;right:0;height:2px;background:#74dbd1}
 .sitebar .tools{gap:14px}
@@ -177,7 +177,7 @@ html{scroll-padding-top:126px}
 .sitebar .identity{font-size:22px;gap:6px;min-height:49px}
 .sitebar .identity img{width:41px;height:41px}
 .sitebar .links{order:3;width:100%;border-top:1px solid #b9d9ea24;margin-top:5px;gap:clamp(16px,6vw,44px)}
-.sitebar .links a{font-size:13px;min-height:41px}
+.sitebar .links :is(a,summary){font-size:13px;min-height:41px}
 .sitebar .tools{gap:8px}.sitebar .reach{min-height:35px;font-size:13px;padding:0 13px;gap:5px}
 .sitebar .langs>*{min-width:31px;height:26px}
 }
@@ -190,15 +190,21 @@ html{scroll-padding-top:126px}
 @media(max-width:360px){.sitebar .identity img{display:none}.sitebar .links{gap:14px}}
 </style><style>
 @media(min-width:1021px) and (max-width:1140px){.sitebar .links{gap:18px}.sitebar-inner{gap:12px}}
-@media(max-width:640px){.sitebar .links{justify-content:space-between;gap:4px}.sitebar .links a{font-size:13px;letter-spacing:-.015em}}
-@media(max-width:500px){
-  .sitebar .links{flex-wrap:wrap;justify-content:center;gap:0}
-  .sitebar .links a{justify-content:center;min-height:38px;flex:0 0 33.333%}
-  .sitebar .links a:nth-child(n+4){flex-basis:45%}
-  .sitebar .links a[aria-current]:after{left:12%;right:12%}
-  html{scroll-padding-top:148px}
-}
-@media(max-width:350px){.sitebar .links a{font-size:12px}}
+@media(max-width:640px){.sitebar .links{gap:clamp(28px,10vw,48px)}.sitebar .links :is(a,summary){letter-spacing:-.015em}}
+@media(max-width:500px){.sitebar .links :is(a,summary){min-height:38px}}
+@media(max-width:350px){.sitebar .links :is(a,summary){font-size:12px}}
+.sitebar .experience-menu{position:relative;padding:0;margin:0;border:0}
+.sitebar .experience-menu>summary{list-style:none;padding:0;cursor:pointer;gap:8px}
+.sitebar .experience-menu>summary::-webkit-details-marker{display:none}
+.sitebar .experience-menu>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 0}
+.sitebar .experience-menu[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+.sitebar .experience-menu[open]>summary,.sitebar .experience-menu>summary:hover,.sitebar .experience-menu>summary[aria-current]{color:#97f2e7}
+.sitebar .experience-links{position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);z-index:1;width:184px;padding:6px;border-radius:12px;background:#102e47;border:1px solid #b9d9ea38;box-shadow:0 12px 28px #03152840;max-height:calc(100dvh - 120px);overflow:auto}
+.sitebar .experience-links a{padding:0 12px;min-height:40px;font-size:13px;font-weight:500;letter-spacing:0;border-radius:7px;text-decoration:none}
+.sitebar .experience-links a:hover,.sitebar .experience-links a:focus-visible{background:#1c455e;color:#a1eee5}
+.sitebar .experience-links a:first-child{color:#a1eee5}
+@media(max-width:1020px){.sitebar .experience-links a{font-size:12px;min-height:44px}}
+@media(max-width:350px){.sitebar .experience-links{left:auto;right:-14px;transform:none}.sitebar .experience-links a{font-size:11.5px}}
 </style><style>
 :root{--sea:#00676a;--ink:#102e46;--rule:#94a3b857;--soft:#476072}
 :root.dark{--sea:#8de2dd;--ink:#f1f5f9;--soft:#cbdbea}
@@ -249,10 +255,15 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 <a class="identity" href="#"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Ana menü">
 <a href="#bio-tr">Hakkımda</a>
-<a href="gecmis-deneyimlerim.html?lang=tr">Deneyimler</a>
+<details class="experience-menu">
+<summary>Deneyimler</summary>
+<div class="experience-links">
+<a href="gecmis-deneyimlerim.html?lang=tr">Tüm deneyimler</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar">Sertifikalar</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#uyelikler">Üyelikler</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#ogrenim-gecmisi">Öğrenim Geçmişi</a>
+</div>
+</details>
 </nav>
 <div class="tools"><button class="theme" id="toggle-theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><button id="btn-tr" type="button" aria-label="Türkçe" aria-pressed="true" onclick="switchLang('tr',true)">TR</button><button id="btn-en" type="button" aria-label="English" aria-pressed="false" onclick="switchLang('en',true)">EN</button></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -449,7 +460,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
   </footer>
 
   <script>
-    document.querySelectorAll('header nav a:first-child, a.bio-link').forEach(link => {
+    document.querySelectorAll('header nav > a:first-child, a.bio-link').forEach(link => {
       link.addEventListener('click', function(event) {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         const bio = document.getElementById(this.hash.slice(1));
@@ -481,7 +492,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       const contact=document.querySelector('header .reach');
       document.querySelector('header nav').setAttribute('aria-label',tr?'Ana menü':'Main navigation');
       experience.href='gecmis-deneyimlerim.html?lang='+lang;
-      experience.textContent=tr?'Deneyimler':'Experience';
+      document.querySelector('header nav .experience-menu > summary').textContent=tr?'Deneyimler':'Experience';
+      experience.textContent=tr?'Tüm deneyimler':'All experiences';
       certificates.href=experience.href+(tr?'#sertifikalar':'#certificates');
       certificates.textContent=tr?'Sertifikalar':'Certificates';
       memberships.href=experience.href+(tr?'#uyelikler':'#memberships');
@@ -584,5 +596,22 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
  dialog.onkeydown=e=>{if(group.length<2)return;if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()};
  dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 })();
+</script><script>
+document.querySelectorAll('.sitebar .experience-menu').forEach(menu => {
+  const trigger = menu.querySelector('summary');
+  document.addEventListener('click', event => {
+    if (menu.open && (!menu.contains(event.target) || event.target.closest('a'))) menu.open = false;
+  });
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      trigger.focus();
+    }
+  });
+  document.addEventListener('focusin', event => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+  window.addEventListener('pageshow', () => { menu.open = false; });
+});
 </script></body>
 </html>
