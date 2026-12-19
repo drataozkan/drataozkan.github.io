@@ -224,6 +224,15 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 .photos img{width:100%;aspect-ratio:1.48;object-fit:cover;border-radius:13px;margin-bottom:8px;transition:transform .24s}
 .photos a:first-child img{object-position:50% 37%}.photos a.portrait img{aspect-ratio:3/4;object-fit:cover;margin:0}.photos a:nth-child(n+4):not(.portrait) img{object-fit:contain;background:#102c46}.photos a:hover img{transform:translateY(-3px)}
 #gallery-view{margin:auto;background:#081d33;color:white;border-radius:16px;width:min(940px,95vw);max-height:94dvh;padding:12px}
+.bio .club-photo{color:inherit;text-decoration:underline;text-decoration-thickness:1.3px;text-underline-offset:.19em;text-decoration-color:var(--sea);cursor:zoom-in}
+.bio .club-photo:hover,.bio .club-photo:focus-visible{color:#036487}
+.dark .bio .club-photo:hover,.dark .bio .club-photo:focus-visible{color:#91ddff}
+#gallery-view.club-view{width:min(94vw,calc(44dvh + 24px));padding:10px}
+#gallery-view.club-view div:first-child{justify-content:flex-end}
+#gallery-view.club-view div:last-child{justify-content:center}
+#gallery-view.club-view [hidden]{display:none}
+#gallery-view.club-view img{height:min(75dvh,158vw);max-height:calc(94dvh - 112px);object-fit:contain}
+#gallery-view.club-view p{margin:8px 0;font-size:1rem}
 #gallery-view::backdrop{background:#030f21dc}#gallery-view img{width:100%;height:68dvh;object-fit:contain}
 #gallery-view div{display:flex;align-items:center;gap:10px;justify-content:space-between}#gallery-view button{min-width:44px;min-height:44px;font-size:24px}#gallery-view p{text-align:center}
 @media(max-width:580px){.portfolio article{grid-template-columns:1fr;gap:8px}.metrics a{font-size:12px}.photos{grid-template-columns:1fr 1fr}.photos a:nth-child(n){grid-column:span 1}.photos a:first-child{grid-column:span 2}.photos a:first-child img{aspect-ratio:1.35}.profiles{gap:6px 14px}.profile-roles strong{display:block}.role-dot{display:none}}
@@ -284,7 +293,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
           <p>Özkan has attended numerous conferences around the world, helped organise scientific meetings and presented research papers. Türkiye’s Ministry of Health formally invited him to the 12th Turkish Medical World Congress.</p>
           <p>Committed to sharing his knowledge of medical AI, Özkan delivered a three-hour training session on the ethical use of generative AI for members of the Nursing Informatics Association. He has discussed applications of AI in medicine in interviews, written science articles for Evrim Ağacı and coached students preparing for the university entrance examination.</p>
           <p>Özkan lives alone in the Narlıdere district of İzmir. His interests include swimming, amateur astronomy, popular science and chess. He continues his work with the aim of contributing to a better world.</p>
-          <p>Atakan Özkan supports Karşıyaka and Fenerbahçe.<br>As a young Turkish citizen, he follows the example of Gazi Mustafa Kemal Atatürk.</p>
+          <p>Atakan Özkan supports <a href="gallery/karsiyaka-8374.jpg" class="club-photo" aria-haspopup="dialog" aria-controls="gallery-view" data-alt="Karşıyaka supporters in the stands and players on the pitch" title="View photo">Karşıyaka</a> and <a href="gallery/fenerbahce-8375.jpg" class="club-photo" aria-haspopup="dialog" aria-controls="gallery-view" data-alt="Atakan Özkan wearing a Fenerbahçe jersey at the stadium" title="View photo">Fenerbahçe</a>.<br>As a young Turkish citizen, he follows the example of Gazi Mustafa Kemal Atatürk.</p>
         </details>
         <section class="feature">
           <figure><img src="/atakan-aziz-sancar.jpg" width="2048" height="1536" alt="Atakan Özkan and Prof. Aziz Sancar">
@@ -370,7 +379,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
           <p>Özkan, bugüne dek dünyanın farklı ülkelerinde düzenlenen çok sayıda kongreye katılmış, çeşitli kongrelerin organizasyonunda görev almış ve bilimsel bildiriler sunmuştur. T.C. Sağlık Bakanlığı tarafından 12. Türk Tıp Dünyası Kurultayı’na resmen davet edilmiştir.</p>
           <p>Tıpta yapay zeka alanındaki birikimini paylaşmaya önem veren Özkan, Hemşirelikte Bilişim Derneği üyelerine üretken yapay zekanın etik kullanımı üzerine üç saatlik bir eğitim vermiştir. Kendisiyle yapılan röportajlarda yapay zekanın tıptaki kullanımını ele almıştır. Evrim Ağacı platformunda bilimsel yazılar yazmış ve üniversiteye giriş sınavına hazırlanan öğrencilere bireysel koçluk yapmıştır.</p>
           <p>İzmir’in Narlıdere ilçesindeki evinde yalnız yaşayan Özkan, yüzme, amatör astronomi, popüler bilim ve satrançla ilgilenmektedir. Daha güzel bir dünyaya katkıda bulunma hedefiyle çalışmalarını sürdürmektedir.</p>
-          <p>Dr. Atakan Özkan, Karşıyaka Spor Kulübü ve Fenerbahçe Spor Kulübü taraftarıdır.<span style="display:block;text-wrap:balance">Gazi Mustafa Kemal Atatürk’ün yolunda ilerleyen bir Türk gencidir.</span></p>
+          <p>Dr. Atakan Özkan, <a href="gallery/karsiyaka-8374.jpg" class="club-photo" aria-haspopup="dialog" aria-controls="gallery-view" data-alt="Karşıyaka tribününde taraftarlar ve sahadaki futbolcular" title="Fotoğrafı göster">Karşıyaka Spor Kulübü</a> ve <a href="gallery/fenerbahce-8375.jpg" class="club-photo" aria-haspopup="dialog" aria-controls="gallery-view" data-alt="Fenerbahçe formasıyla stadyumda Atakan Özkan" title="Fotoğrafı göster">Fenerbahçe Spor Kulübü</a> taraftarıdır.<span style="display:block;text-wrap:balance">Gazi Mustafa Kemal Atatürk’ün yolunda ilerleyen bir Türk gencidir.</span></p>
         </details>
         <section class="feature">
           <figure><img src="/atakan-aziz-sancar.jpg" width="2048" height="1536" alt="Atakan Özkan ve Prof. Dr. Aziz Sancar">
@@ -544,20 +553,25 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
  const full=dialog.querySelector('.poster-full');
  full.hidden=!item.hasAttribute('data-poster');
  full.textContent=document.documentElement.lang==='tr'?'Tam boyutta aç':'Open full size';
- dialog.querySelector('img').src=item.href;
+ const photo=dialog.querySelector('img');
+ photo.alt=item.dataset.alt || '';
+ photo.src=item.href;
  dialog.querySelector('p').textContent=item.textContent.trim() || item.querySelector('img').alt;
  dialog.querySelector('span').textContent=(index+1)+' / '+group.length;
  }
- document.querySelectorAll('.photos a').forEach(item=>item.addEventListener('click',e=>{
+ document.querySelectorAll('.photos a, .bio .club-photo').forEach(item=>item.addEventListener('click',e=>{
  if(!dialog.showModal||e.ctrlKey||e.metaKey||e.shiftKey)return;
  e.preventDefault();
- group=Array.from(item.parentElement.children);
+ const club=item.classList.contains('club-photo');
+ group=club?[item]:Array.from(item.parentElement.children);
+ dialog.classList.toggle('club-view',club);
+ prev.hidden=next.hidden=dialog.querySelector('#counter').hidden=club;
  const tr=document.documentElement.lang==='tr';
  [close,prev,next].forEach((b,i)=>b.setAttribute('aria-label',(tr?['Kapat','Önceki','Sonraki']:['Close','Previous','Next'])[i]));
  show(group.indexOf(item));dialog.showModal();
  }));
  close.onclick=()=>dialog.close();prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
- dialog.onkeydown=e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()};
+ dialog.onkeydown=e=>{if(group.length<2)return;if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()};
  dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 })();
 </script></body>
