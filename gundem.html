@@ -164,10 +164,24 @@ main .leadership article .meeting-note,main .memberships .meeting-note{z-index:1
 </style><style>@media(max-width:640px){.sitebar .links{gap:clamp(6px,calc(15vw - 41px),26px)}.sitebar .links .experience-menu>summary{width:32px}}@media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}</style><style>
 main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 .news h1{font-size:clamp(36px,6vw,60px);letter-spacing:-.045em;margin:0 0 30px;line-height:1.1}
-.news article{border-top:1px solid #839eb766;padding:28px 0;display:block}
+.news article{display:block;padding:0;border-top:1px solid #839eb766}
+.news article:last-child{border-bottom:1px solid #839eb766}
+.news .entry{border:0;padding:0;margin:0}
+.news .entry>summary{position:relative;list-style:none;cursor:pointer;padding:22px 56px 22px 0}
+.news .entry>summary::-webkit-details-marker{display:none}
+.news .entry>summary:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:5px}
+.news .entry>summary::after{content:"";position:absolute;right:15px;top:50%;width:11px;height:11px;border:solid #007371;border-width:0 2px 2px 0;transform:translateY(-75%) rotate(45deg)}
+.dark .news .entry>summary::after{border-color:#97f2e7}
+.news .entry[open]>summary::after{transform:translateY(-20%) rotate(225deg)}
+.news .entry>summary:hover h2{color:#116961}
+.dark .news .entry>summary:hover h2{color:#97f2e7}
+.news .entry>summary time{display:block;line-height:1.5;letter-spacing:.015em}
+.news .entry-body{padding-bottom:26px}
+.news .entry-body p:first-child{margin-top:0}
+@media(max-width:520px){.news .entry>summary{padding:18px 36px 18px 0}.news .entry>summary::after{right:8px}}
 .news time,.news .source{font-size:14px;font-weight:600;color:#116961}
 .dark .news time,.dark .news .source{color:#97f2e7}
-.news h2{font-size:clamp(26px,4vw,38px);line-height:1.2;letter-spacing:-.03em;margin:12px 0 24px;border:0;padding:0}
+.news h2{font-size:clamp(20px,3.4vw,28px);line-height:1.25;letter-spacing:-.025em;margin:7px 0 0;border:0;padding:0;text-wrap:pretty}
 .news p{font-size:clamp(17px,2vw,19px);line-height:1.7;margin:1em 0}
 .news .paper{border-left:3px solid #43b9af;padding-left:20px;margin:32px 0 20px}
 .news .paper a{font-size:20px;line-height:1.4;font-weight:650;display:block;margin-bottom:6px}
@@ -196,8 +210,11 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </div></header>
 <main class="news"><h1>Gündem</h1>
-<article><time datetime="2026-12-20">20 Aralık 2026 · Pazar</time>
-<h2>Tek bir yüz fotoğrafından ölüm riski tahmin edilebilir mi?</h2>
+<article>
+<details class="entry">
+<summary><time datetime="2026-12-20">20 Aralık 2026 · Pazar</time>
+<h2>Tek bir yüz fotoğrafından ölüm riski tahmin edilebilir mi?</h2></summary>
+<div class="entry-body">
 <p>Bu pazar sabahı <em>Nature Communications</em>’ta karşıma çıkan bir makaleyi ilk olarak Türkiye Tıpta Yapay Zeka Platformu’nun WhatsApp grubunda paylaştım. Paylaşım alıştığımızın çok üzerinde ilgi gördü ve grup içinde uzun bir beyin fırtınasına yol açtı.</p>
 <p>Kopenhag Üniversitesi araştırmacıları, acil serviste çekilen 27.660 yüz fotoğrafını kullanarak bir yapay zeka modeli geliştirdi. Çalışmada model, 3 ve 30 gün içinde ölüm riski yüksek olan hastaları ayırt etmede triyaj düzeyinden ve erken uyarı skorundan (EWS) daha başarılıydı.</p>
 <p>Benim aklıma en çok şu soru takıldı. Deneyimli bir hekimin hastayı ilk gördüğü anda edindiği klinik izlenimde (<em>clinical gestalt</em>) payı olan görsel ipuçlarının bir kısmını yapay zekayla ölçebilir miyiz?</p>
@@ -205,6 +222,8 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 <div class="paper"><a href="https://www.nature.com/articles/s41467-026-79581-8">Facial photographs reveal mortality risk beyond triage and clinical risk scores ↗</a>
 <div class="source">Nature Communications · <time datetime="2026-11-19">19 Kasım 2026</time></div></div>
 <div class="refs"><a href="https://www.tiptayapayzeka.com.tr/#/dokuman/66">Platformdaki paylaşım ↗</a><a href="https://www.instagram.com/p/DhKfzwzClvV/">Instagram gönderisi ↗</a><a href="https://www.tiptayapayzeka.com.tr/">Tıpta Yapay Zeka Platformu ↗</a></div>
+</div>
+</details>
 </article></main><footer><div><a href="index.html?lang=tr">← Ana sayfa</a><a href="cv-atakan-ozkan.pdf">CV ↗</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn ↗</a></div></footer></div><div class="en" lang="en"><header class="sitebar"><div class="sitebar-inner">
 <a class="identity" href="index.html?lang=en"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Main navigation">
@@ -227,8 +246,11 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>Contact</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </div></header>
 <main class="news"><h1>Updates</h1>
-<article><time datetime="2026-12-20">Sunday, December 20, 2026</time>
-<h2>Can AI estimate mortality risk from a single photograph of a patient’s face?</h2>
+<article>
+<details class="entry">
+<summary><time datetime="2026-12-20">Sunday, December 20, 2026</time>
+<h2>Can AI estimate mortality risk from a single photograph of a patient’s face?</h2></summary>
+<div class="entry-body">
 <p>This Sunday morning I came across a paper in <em>Nature Communications</em> and shared it first in the Turkish AI in Medicine Platform’s WhatsApp group. It drew far more interest than usual and sparked a lively brainstorming session among our members.</p>
 <p>Researchers at the University of Copenhagen used 27,660 facial photographs taken in the emergency department to develop an AI model. In this study, the model distinguished patients at higher risk of death within 3 and 30 days better than triage level or the Early Warning Score (EWS).</p>
 <p>One question stayed with me. Could AI quantify some of the visual cues that shape an experienced physician’s first impression of a patient, a part of what we call <em>clinical gestalt</em>?</p>
@@ -236,6 +258,8 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 <div class="paper"><a href="https://www.nature.com/articles/s41467-026-79581-8">Facial photographs reveal mortality risk beyond triage and clinical risk scores ↗</a>
 <div class="source">Nature Communications · <time datetime="2026-11-19">November 19, 2026</time></div></div>
 <div class="refs"><a href="https://www.tiptayapayzeka.com.tr/#/dokuman/66">Platform post ↗</a><a href="https://www.instagram.com/p/DhKfzwzClvV/">Instagram post ↗</a><a href="https://www.tiptayapayzeka.com.tr/">Turkish AI in Medicine Platform ↗</a></div>
+</div>
+</details>
 </article></main><footer><div><a href="index.html?lang=en">← Home</a><a href="cv-atakan-ozkan.pdf">CV ↗</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn ↗</a></div></footer></div><script>
 document.querySelectorAll('.sitebar .experience-menu').forEach(menu => {
   const trigger = menu.querySelector('summary');
