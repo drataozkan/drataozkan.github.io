@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1b30">
+<title>Üretken Yapay Zeka Araçları ve Ekosistemi · Atakan Özkan</title>
+<link rel="icon" href="../favicon.ico">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--accent:#8de2dd;--line:#34506a;--muted:#bed1e1}
+body{background:#0a1b30;color:#f6f9fc;margin:0;font:1rem/1.45 system-ui,-apple-system,sans-serif}
+button,input{font:inherit;color:inherit}
+button,a,input{touch-action:manipulation}
+a,button{display:inline-flex;justify-content:center;align-items:center;gap:.55rem;text-decoration:none;min-height:44px;font-size:.94rem;font-weight:600}
+a{color:var(--accent)}
+a:hover{text-decoration:underline;text-underline-offset:.2rem}
+svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button{cursor:pointer;border:1px solid var(--line);background:#142e48;border-radius:.7rem;padding:0 .85rem}
+button:hover:enabled{background:#21435e}
+button:disabled{opacity:.38;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main{margin:auto;width:min(94%,1440px);padding:0 0 1rem}
+header{display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:64px;border-bottom:1px solid var(--line)}
+header span{color:var(--muted);font-size:.84rem;font-weight:450}
+.intro{margin:1.25rem 0}
+.intro p{color:var(--accent);font-size:.92rem;margin:0 0 .25rem}
+h1{font:400 clamp(1.45rem,3vw,2.15rem)/1.18 Georgia,serif;letter-spacing:-.025em;margin:0}
+#player{margin:auto;max-width:min(100%,max(720px,calc((100dvh - 266px)*16/9)));background:#0a1b30}
+#stage{position:relative;background:#000;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px #35506a;touch-action:pan-y pinch-zoom}
+#stage img{display:block;width:100%;height:100%;object-fit:contain}
+#stage img:not([src]){visibility:hidden}
+#notice:not([hidden]){position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:1rem;color:#fff;background:#0c2036de;font-size:1rem}
+[hidden]{display:none!important}
+.controls{display:flex;align-items:center;gap:1rem;padding:14px 0 0}
+.paging,form{display:flex;align-items:center;gap:.65rem}
+form{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+#page{font-weight:600;width:3.4rem;background:#102742;color:#fff;border:1px solid var(--line);border-radius:8px;height:42px;text-align:center;font-variant-numeric:tabular-nums}
+#track{width:100%;min-width:40px;accent-color:var(--accent);margin:0;height:40px;cursor:pointer}
+#next{background:var(--accent);color:#052c36;border-color:transparent}
+#next:hover:enabled{background:#bcf4ed}
+#full{white-space:nowrap}
+#player.expanded{position:fixed;z-index:100;inset:0;width:100%;height:100dvh;max-width:none;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+body:has(.expanded){overflow:hidden}
+.expanded #stage{flex:1;min-height:0;aspect-ratio:auto;box-shadow:none;border-radius:0}
+.expanded .controls{width:min(100%,1250px);padding:8px 12px;flex:none}
+@media(max-width:720px){
+ header{min-height:55px}header a{font-size:.875rem;gap:.35rem}header span{font-size:.78rem}
+ .controls{display:grid;grid-template-columns:1fr auto;gap:4px;padding-top:2px}
+ #track{grid-row:1;grid-column:1/-1;height:34px}
+ .paging{gap:.5rem}button{min-width:44px;padding:0 .45rem}
+ #full span{display:none}form{gap:.4rem}.intro{margin:1.1rem 0}
+ .expanded .controls{padding:0 8px 6px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .intro{margin:.5rem 0}.intro p{display:none}header{min-height:45px}
+ #player:not(.expanded){max-width:min(100%,calc((100dvh - 172px)*16/9))}
+ .controls,.expanded .controls{display:flex;gap:.7rem;padding:4px 8px}
+ #full span{display:none}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a id="back" href="../gecmis-deneyimlerim.html?lang=tr#hembilder-tr"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg><b>Deneyimler</b></a>
+<a id="pdf" href="https://github.com/drataozkan/drataozkan.github.io/releases/download/hembilder-2026/hembilder.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><b>PDF indir</b><span>1,21 GB</span></a>
+</header>
+<div class="intro"><p>HEMBİLDER · 25 Ağustos 2026 · Atakan Özkan</p><h1>Üretken Yapay Zeka Araçları ve Ekosistemi</h1></div>
+<section id="player" aria-label="Sunum">
+<div id="stage"><img id="slide" width="1920" height="1080" alt="">
+<div id="notice" hidden><span role="status"></span><button id="retry" hidden>Tekrar dene</button></div>
+</div>
+<div class="controls">
+<div class="paging">
+<button id="prev" aria-label="Önceki slayt"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+<form><input id="page" type="text" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3" autocomplete="off" aria-label="Slayt numarası" value="1"><span>/ 451</span></form>
+<button id="next" aria-label="Sonraki slayt"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+<input id="track" type="range" min="1" max="451" value="1" aria-label="Slayt seç">
+<button id="full" aria-label="Tam ekran"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg><span>Tam ekran</span></button>
+</div>
+</section>
+<noscript>Sunumu görüntülemek için JavaScript’i etkinleştirin veya yukarıdaki PDF bağlantısını kullanın.</noscript>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), en=new URLSearchParams(location.search).get('lang')==='en';
+const player=$('#player'),stage=$('#stage'),picture=$('#slide'),prev=$('#prev'),next=$('#next'),num=$('#page'),track=$('#track'),full=$('#full'),notice=$('#notice'),retry=$('#retry');
+const max=Number(track.max);
+let current=0,start=null;
+const say=(tr,eng)=>en?eng:tr;
+if(en){
+ document.documentElement.lang='en';
+ $('#back').href='../gecmis-deneyimlerim.html?lang=en#hembilder-en';
+ $('#back b').textContent='Experience';
+ $('#pdf b').textContent='Download PDF';
+ $('#pdf span').textContent='1.21 GB';
+ $('.intro p').textContent='HEMBİLDER · August 25, 2026 · Atakan Özkan';
+ $('h1').textContent='Generative AI Tools and Ecosystem';
+ document.title=$('h1').textContent+' · Atakan Özkan';
+ retry.textContent='Retry';
+ [[player,'Presentation in Turkish'],[prev,'Previous slide'],[next,'Next slide'],[num,'Slide number'],[track,'Choose slide']].forEach(([el,label])=>el.setAttribute('aria-label',label));
+}
+function readPage(){return Number(location.hash.slice(1))||1}
+function show(p,force=false){
+ const n=Number.isInteger(p)?Math.min(max,Math.max(1,p)):1;
+ num.value=track.value=String(n);
+ if(n===current&&!force)return;
+ current=n;prev.disabled=n===1;next.disabled=n===max;
+ const label=say('Slayt ','Slide ')+n+' / '+max;
+ picture.alt=label;
+ track.setAttribute('aria-valuetext',label);
+ notice.hidden=false;retry.hidden=true;
+ notice.querySelector('span').textContent=say('Yükleniyor…','Loading…');
+ picture.src=String(n).padStart(3,'0')+'.webp';
+ history.replaceState(null,'','#'+n);
+}
+picture.onload=()=>{notice.hidden=true};
+picture.onerror=()=>{notice.hidden=false;retry.hidden=false;notice.querySelector('span').textContent=say('Slayt yüklenemedi.','Could not load slide.')};
+retry.onclick=()=>show(current,true);
+prev.onclick=()=>show(current-1);
+next.onclick=()=>show(current+1);
+num.onfocus=()=>num.select();
+function jump(){const p=Number(num.value);show(Number.isInteger(p)&&p>0&&p<=max?p:current)}
+num.form.onsubmit=e=>{e.preventDefault();jump();num.blur()};
+num.onchange=jump;
+track.oninput=()=>{num.value=track.value};
+track.onchange=()=>show(Number(track.value));
+window.addEventListener('hashchange',()=>show(readPage()));
+function expanded(active){
+ player.classList.toggle('expanded',active);
+ $('header').inert=$('.intro').inert=active;
+ const label=active?say('Tam ekrandan çık','Exit full screen'):say('Tam ekran','Full screen');
+ full.querySelector('span').textContent=label;
+ full.setAttribute('aria-label',label);
+ full.setAttribute('aria-pressed',String(active));
+}
+expanded(false);
+document.onfullscreenchange=()=>expanded(document.fullscreenElement===player);
+full.onclick=async()=>{
+ if(document.fullscreenElement){await document.exitFullscreen();return}
+ if(player.classList.contains('expanded')){expanded(false);return}
+ try{await player.requestFullscreen()}catch{expanded(true)}
+};
+document.onkeydown=e=>{
+ if(e.key==='Escape'&&!document.fullscreenElement){expanded(false);return}
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='INPUT')return;
+ const actions={ArrowRight:current+1,ArrowLeft:current-1,PageDown:current+1,PageUp:current-1,Home:1,End:max};
+ if(Object.hasOwn(actions,e.key)){e.preventDefault();show(actions[e.key])}
+};
+stage.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+stage.addEventListener('touchcancel',()=>{start=null});
+stage.addEventListener('touchend',e=>{
+ if(!start)return;
+ const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+ if(Math.abs(dx)>44&&Math.abs(dx)>1.5*Math.abs(dy))show(current+(dx<0?1:-1));
+ start=null;
+},{passive:true});
+show(readPage());
+</script></body></html>
