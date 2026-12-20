@@ -101,6 +101,7 @@ html{scroll-padding-top:126px}
 </style>
 <style>
 /* Keep all four destinations visible, including on phones. */
+@media(min-width:361px) and (max-width:490px){.sitebar .links .experience-links{right:-12px;left:auto;transform:none}}
 @media(max-width:640px){
  .sitebar .links{justify-content:space-between;gap:6px}
  .sitebar .links .experience-menu>summary{width:30px}
@@ -112,7 +113,7 @@ html{scroll-padding-top:126px}
 }
 @media(max-width:360px){
  .sitebar .links{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;justify-items:center}
- .sitebar .links .experience-links{right:0;left:auto;transform:none}
+ .sitebar .links .experience-links{right:auto;left:0;transform:none}
  html{scroll-padding-top:158px}
 }
 </style>
@@ -149,12 +150,62 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-height:500px) and (max-width:680px){.photo{width:min(100%,300px)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<style>
+main{--muted:#415b6d;--rule:#24496236;--accent:#096b68;--gold:#92602a;--soft:#eaf2f5;display:flex;align-items:center;flex-direction:column;gap:clamp(24px,4vw,46px)}
+.dark main{--muted:#d1deec;--rule:#baced74a;--accent:#97f2e7;--gold:#efca90;--soft:#ffffff08}
+main>figure{grid-template-columns:min(48%,46vh) 1fr}
+.visit{margin:0;min-width:0}
+.visit-note{margin:14px 0 0;line-height:1.55;font-size:1rem;color:var(--muted);text-wrap:pretty}
+.visit-note time{font-weight:650;color:var(--gold)}
+.guide{width:min(1000px,90%);border-block:1px solid var(--rule);scroll-margin-top:15px}
+.guide summary{list-style:none;display:flex;justify-content:space-between;gap:1em;align-items:center;cursor:pointer;padding:21px 4px;font:400 clamp(1.65rem,3.3vw,2.35rem)/1.2 Georgia,serif;letter-spacing:-.025em}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary:after{content:"";display:block;width:13px;height:13px;flex:none;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-5px 12px 0 0}
+.guide[open] summary:after{transform:rotate(225deg);margin:5px 12px 0 0}
+.guide summary:hover{background:var(--soft)}
+.guide :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.guide section{border-top:1px solid var(--rule);padding:clamp(24px,4vw,40px) 4px}
+.guide h2{margin:0 0 20px;font:400 clamp(1.45rem,2.6vw,2rem)/1.25 Georgia,serif;letter-spacing:-.015em}
+.guide p,.guide dd{font-size:1.025rem;line-height:1.7;color:var(--muted);text-wrap:pretty}
+.guide strong{color:var(--accent);font-weight:600}
+.guide p{margin:0 0 20px}
+.guide p:last-child,.guide p.tr:has(+ p.en:last-child){margin-bottom:0}
+.guide dl{margin:0}
+.guide-rows>div{display:grid;grid-template-columns:minmax(172px,26%) 1fr;gap:6px 28px;padding:16px 0}
+.guide-rows>div+div{border-top:1px solid var(--rule)}
+.guide-rows>div:first-child{padding-top:0}
+.guide-rows>div:last-child{padding-bottom:0}
+.guide dt{font-weight:620;line-height:1.6;overflow-wrap:anywhere}
+.guide dd{margin:0}
+.guide .nobel-story{display:grid;grid-template-columns:45% 1fr;gap:28px;align-items:center}
+.guide .medal-photo{width:100%;max-width:none}
+.guide .credit{font-size:.9rem;margin:10px 0 0;line-height:1.45}
+.guide a:not(.photo){color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.guide a:hover{text-decoration-thickness:2px}
+.guide blockquote{font:400 clamp(1.28rem,2.2vw,1.6rem)/1.45 Georgia,serif;margin:28px 0 18px;padding:2px 0 2px 20px;border-left:3px solid var(--gold)}
+.guide cite{display:block;font:500 .95rem/1.6 system-ui,sans-serif;color:var(--muted);margin-top:10px}
+.guide .sources ul{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;padding:0;list-style:none;margin:0;font-size:.95rem}
+@media(max-width:740px){
+ .guide-rows>div,.guide .nobel-story,.guide .sources ul{grid-template-columns:1fr}
+ .guide .nobel-story{gap:18px}
+ .guide .guide-rows>div{gap:4px}
+}
+@media(max-width:680px){
+ main>figure{grid-template-columns:1fr}
+ .visit{width:min(100%,48svh);margin:auto}
+ .visit .photo{width:100%}
+ .visit-note{font-size:.95rem}
+ .guide{width:min(90%,530px)}
+}
+@media(max-height:500px) and (max-width:680px){.visit{width:min(100%,300px)}}
+</style>
 </head>
 <body>
 <header class="sitebar tr"><div class="sitebar-inner">
 <a class="identity" href="index.html?lang=tr"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Ana menü">
-<a href="index.html?lang=tr#bio-tr">Hakkımda</a>
+<a class="ataturk-link" aria-current="page" href="ataturk-kosesi.html?lang=tr">Atatürk Köşesi</a>
+<a class="about-link" href="index.html?lang=tr#bio-tr">Hakkımda</a>
 <div class="experience-nav">
 <a class="experience-top" href="gecmis-deneyimlerim.html?lang=tr#top">Deneyimler</a>
 <details class="experience-menu">
@@ -168,7 +219,6 @@ html:has(dialog[open]){overflow:hidden}
 </details>
 </div>
 <a class="agenda-link" href="gundem.html?lang=tr">Gündem</a>
-<a class="ataturk-link" aria-current="page" href="ataturk-kosesi.html?lang=tr">Atatürk Köşesi</a>
 </nav>
 <div class="tools"><button class="theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><a href="?lang=tr" aria-label="Türkçe" aria-current="page">TR</a><a href="?lang=en" aria-label="English">EN</a></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -176,7 +226,8 @@ html:has(dialog[open]){overflow:hidden}
 <header class="sitebar en"><div class="sitebar-inner">
 <a class="identity" href="index.html?lang=en"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Main navigation">
-<a href="index.html?lang=en#bio-en">About</a>
+<a class="ataturk-link" aria-current="page" href="ataturk-kosesi.html?lang=en">Atatürk Corner</a>
+<a class="about-link" href="index.html?lang=en#bio-en">About</a>
 <div class="experience-nav">
 <a class="experience-top" href="gecmis-deneyimlerim.html?lang=en#top">Experience</a>
 <details class="experience-menu">
@@ -190,16 +241,19 @@ html:has(dialog[open]){overflow:hidden}
 </details>
 </div>
 <a class="agenda-link" href="gundem.html?lang=en">Updates</a>
-<a class="ataturk-link" aria-current="page" href="ataturk-kosesi.html?lang=en">Atatürk Corner</a>
 </nav>
 <div class="tools"><button class="theme" type="button" onclick="toggleTheme()" aria-label="Switch theme"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><a href="?lang=tr" aria-label="Türkçe">TR</a><a href="?lang=en" aria-label="English" aria-current="page">EN</a></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>Contact</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </div></header>
 <main>
 <figure>
+<div class="visit">
 <a class="photo" href="gallery/3976.webp" aria-haspopup="dialog" aria-label="Anıtkabir fotoğrafını büyüt">
 <img src="gallery/3976.webp" width="1125" height="1500" fetchpriority="high" alt="Atakan Özkan, Anıtkabir Şeref Holü’nde, Atatürk’ün simgesel lahdinin önünde">
 </a>
+<p class="visit-note tr"><time datetime="2025-11-24">24 Kasım 2025</time> – Aziz Sancar’ın isteği üzerine ve TÜSEB ekibiyle beraber Anıtkabir ziyaretimiz.</p>
+<p class="visit-note en"><time datetime="2025-11-24">November 24, 2025</time> – Our visit to Anıtkabir with the TÜSEB team at Aziz Sancar’s request.</p>
+</div>
 <figcaption>
 <svg class="flag" viewBox="0 0 120 80" aria-hidden="true">
 <rect width="120" height="80" fill="#e30a17"/>
@@ -211,6 +265,85 @@ html:has(dialog[open]){overflow:hidden}
 <p class="city">Ankara, Türkiye</p>
 </figcaption>
 </figure>
+<details class="guide" id="anitkabir">
+<summary><span class="tr">Anıtkabir hakkında</span><span class="en">About Anıtkabir</span></summary>
+<div class="guide-inner">
+<section>
+<h2><span class="tr">Aslanlı Yol’dan Şeref Holü’ne</span><span class="en">From the Road of Lions to the Hall of Honor</span></h2>
+<dl class="guide-rows">
+<div><dt class="tr">Aslanlı Yol</dt><dt class="en">Road of Lions</dt>
+<dd class="tr">Girişteki <strong>26 basamak</strong> sizi <strong>262,20 metre</strong> uzunluğundaki Aslanlı Yol’a çıkarır. Tören Meydanı’na uzanan bu yol, ziyaretçileri Atatürk’ün huzuruna hazırlamak için tasarlandı.</dd>
+<dd class="en">At the entrance, <strong>26 steps</strong> lead to the <strong>262.20-metre</strong> Road of Lions. The walk to the Ceremonial Plaza was designed to prepare visitors to pay their respects to Atatürk.</dd></div>
+<div><dt class="tr">24 aslan</dt><dt class="en">The 24 lions</dt>
+<dd class="tr">Hitit sanatından esinlenen aslanlar, Oğuzların <strong>24 boyunu</strong> temsil eder. Yolun iki yanında çiftler halinde durmaları birliği, dinlenir halde betimlenmeleri ise gücü ve barışseverliği simgeler.</dd>
+<dd class="en">Inspired by Hittite art, the lions represent the <strong>24 Oghuz tribes</strong>. The pairs on either side of the path symbolise unity. Their resting posture conveys strength and a commitment to peace.</dd></div>
+<div><dt class="tr">Şeref Holü</dt><dt class="en">Hall of Honor</dt>
+<dd class="tr">Tören Meydanı’ndan Şeref Holü’nün bulunduğu mozoleye <strong>42 basamakla</strong> çıkılır. Fotoğrafımda arkamda görünen lahit simgeseldir. Atatürk’ün mezarı, lahdin tam <strong>7 metre altında</strong>, sekizgen bir odadadır.</dd>
+<dd class="en">From the Ceremonial Plaza, <strong>42 steps</strong> lead to the mausoleum and its Hall of Honor. The sarcophagus behind me in the photograph is symbolic. Atatürk’s grave lies in an octagonal chamber <strong>7 metres directly below</strong> it.</dd></div>
+</dl>
+</section>
+<section>
+<h2><span class="tr">Aziz Sancar’ın Anıtkabir’e armağanı</span><span class="en">Aziz Sancar’s gift to Anıtkabir</span></h2>
+<div class="nobel-story">
+<div class="medal">
+<a class="medal-photo photo" href="gallery/aziz-sancar-nobel-anitkabir.jpg" aria-haspopup="dialog" aria-label="Nobel madalyasının fotoğrafını büyüt">
+<img src="gallery/aziz-sancar-nobel-anitkabir.jpg" loading="lazy" width="1280" height="720" alt="Aziz Sancar’ın Anıtkabir’de cam vitrin içinde sergilenen Nobel Kimya Madalyası">
+</a>
+<p class="credit"><span class="tr">2015 Nobel Kimya Madalyası · Fotoğraf kaynağı · </span><span class="en">2015 Nobel Prize medal in Chemistry · Image source · </span><a href="https://www.elipshaber.com/aziz-sancar-nobel-odulunu-neden-anitkabire-armagan-etti">Elips Haber</a></p>
+</div>
+<div>
+<p class="tr">Prof. Dr. Aziz Sancar, hücrelerin hasarlı DNA’yı nasıl onardığını açıklayan çalışmalarıyla <strong>2015 Nobel Kimya Ödülü</strong>’nü Tomas Lindahl ve Paul Modrich ile paylaştı. Sancar, <time datetime="2016-05-19">19 Mayıs 2016</time>’da madalyasını ve Nobel diplomasını Anıtkabir Komutanlığına teslim etti.</p>
+<p class="en">Prof. Aziz Sancar shared the <strong>2015 Nobel Prize in Chemistry</strong> with Tomas Lindahl and Paul Modrich for explaining how cells repair damaged DNA. On <time datetime="2016-05-19">May 19, 2016</time>, Sancar presented his medal and Nobel diploma to Anıtkabir Command.</p>
+</div></div>
+<blockquote class="tr" cite="https://www.memurlar.net/haber/585221/turkiye-cumhuriyeti-ni-kuranlara-vefa-borcumu-odedim.html">“Bu madalyayı buraya vermekle, Atatürk’e ve Atatürk’ün silah arkadaşlarına, Türkiye Cumhuriyeti’ni kuranlara vefa borcumu ödedim…”<cite>Prof. Dr. Aziz Sancar · 19 Mayıs 2016</cite></blockquote>
+<p class="tr">Sancar, törende ülkesine bu sevinci yaşatmanın ve özellikle gençlere bilim yapmak için ilham vermenin kendisini çok mutlu ettiğini de söyledi.</p>
+<p class="en">At the ceremony, Sancar explained that the gift honoured a debt of gratitude to Atatürk and his comrades who founded the Republic of Türkiye. He spoke of his joy at making his country proud and inspiring young people to pursue science.</p>
+</section>
+<section>
+<h2><span class="tr">Anıt Blok’taki kabartmalar</span><span class="en">Reliefs in the monument complex</span></h2>
+<dl class="guide-rows"><div><dt class="tr">Sakarya Meydan Muharebesi</dt><dt class="en">Battle of Sakarya</dt><dd class="tr">Merdivenlerin sağındaki İlhan Koman imzalı kabartmada, çamura saplanan arabayı kurtarmaya çalışan insanlar savaşın yükünü anlatır. Son sahnede vatanı temsil eden anne, Türk ordusunu simgeleyen gence zaferin işareti olan meşeyi gösterir.</dd><dd class="en">On the right of the stairs, İlhan Koman depicts people struggling to free a cart from the mud. In the final scene, a mother representing the homeland points out an oak, a symbol of victory, to a young man representing the Turkish army.</dd></div>
+<div><dt class="tr">Başkomutan Meydan Muharebesi</dt><dt class="en">Battle of the Commander-in-Chief</dt><dd class="tr">Merdivenlerin solunda Zühtü Müridoğlu, halkın hazırlığından ordunun taarruzuna uzanan sahneleri işler. Atatürk ileriye işaret eder. Vurulan askerin elinden bayrağı devralan asker, mücadeleyi sürdürme kararlılığını gösterir.</dd><dd class="en">On the left, Zühtü Müridoğlu traces the battle from civilian preparations to the army’s advance. Atatürk points ahead. A soldier takes the flag from a fallen comrade, showing the resolve to carry on.</dd></div>
+<div><dt class="tr">Bayrak direği kaidesi</dt><dt class="en">Flagpole pedestal</dt><dd class="tr">Kenan Yontuç’un kabartmasında meşale uygarlığı, kılıç taarruzu, miğfer savunmayı, meşe dalı zaferi, zeytin dalı ise barışı simgeler.</dd><dd class="en">In Kenan Yontuç’s relief, the torch stands for civilisation, the sword for attack, the helmet for defence, the oak branch for victory and the olive branch for peace.</dd></div></dl>
+</section>
+<section>
+<h2><span class="tr">Anıtkabir’in 10 kulesi</span><span class="en">The ten towers of Anıtkabir</span></h2>
+<p class="tr">Sekiz kulenin kabartmalarında Milli Mücadele ve Cumhuriyet’in kuruluşu anlatılır. Zafer ve Cumhuriyet kulelerinde ise bu temaları duvar yazılarıyla takip edebilirsiniz.</p>
+<p class="en">Eight towers tell the story of the struggle for independence and the founding of the Republic through reliefs. The Victory and Republic towers use inscriptions.</p>
+<dl class="guide-rows towers"><div><dt class="tr">İstiklal Kulesi</dt><dt class="en">Independence Tower</dt><dd class="tr">Kayaya konmuş kartal bağımsızlığı ve gücü, kılıcı iki eliyle tutan genç ise bağımsızlığını savunan Türk milletini simgeler.</dd><dd class="en">An eagle perched on a rock stands for strength and independence. The young man gripping a sword with both hands represents the Turkish people defending their independence.</dd></div>
+<div><dt class="tr">Hürriyet Kulesi</dt><dt class="en">Freedom Tower</dt><dd class="tr">Meleğin elindeki belge Hürriyet Beyannamesi’ni, şaha kalkan at özgürlüğü temsil eder.</dd><dd class="en">An angel holds the Declaration of Freedom. The rearing horse embodies liberty.</dd></div>
+<div><dt class="tr">Mehmetçik Kulesi</dt><dt class="en">Turkish Soldier Tower</dt><dd class="tr">Cepheye giden oğlunun omzuna elini koyan anne, ayrılığın hüznünü ve gururunu birlikte taşır.</dd><dd class="en">A mother rests a hand on her son’s shoulder as he leaves for the front, conveying both sorrow and pride.</dd></div>
+<div><dt class="tr">Müdafaa-i Hukuk Kulesi</dt><dt class="en">Defence of Rights Tower</dt><dd class="tr">Bir eliyle kılıç tutup diğerini öne uzatan adam, yurdu savunmak için birleşen milleti simgeler. Koruduğu ağaç vatanı temsil eder.</dd><dd class="en">A man holding a sword raises his other hand to stop the invader. The tree he guards is the homeland, and he represents a people united in its defence.</dd></div>
+<div><dt class="tr">Zafer Kulesi</dt><dt class="en">Victory Tower</dt><dd class="tr">Duvarlarda Atatürk’ün kazandığı üç önemli zaferin tarihleri ve zafer üzerine sözleri yer alır.</dd><dd class="en">Wall inscriptions give the dates of three of Atatürk’s major victories alongside his reflections on victory.</dd></div>
+<div><dt class="tr">Barış Kulesi</dt><dt class="en">Peace Tower</dt><dd class="tr">Tarlada çalışan köylüleri koruyan asker, barış sayesinde insanların güven içinde çalışabildiğini anlatır.</dd><dd class="en">A soldier guards farmers as they work their fields, showing what peace means in daily life.</dd></div>
+<div><dt class="tr">23 Nisan Kulesi</dt><dt class="en">April 23 Tower</dt><dd class="tr">Kadının bir elindeki anahtar ve diğerindeki 23 Nisan 1920 tarihli belge, Türkiye Büyük Millet Meclisinin açılışını anlatır.</dd><dd class="en">A woman holds a key and a document dated April 23, 1920. They mark the opening of the Grand National Assembly of Türkiye.</dd></div>
+<div><dt class="tr">Misak-ı Millî Kulesi</dt><dt class="en">National Pact Tower</dt><dd class="tr">Bir kılıcın kabzasında birleşen dört el, vatanı kurtarmak için edilen ortak yemini simgeler.</dd><dd class="en">Four hands meet on the hilt of a sword, a shared pledge to liberate the homeland.</dd></div>
+<div><dt class="tr">İnkılap Kulesi</dt><dt class="en">Reform Tower</dt><dd class="tr">Sönmekte olan meşale Osmanlı Devleti’nin son dönemini, yukarı kaldırılan parlak meşale Cumhuriyet’i ve Atatürk’ün devrimlerini temsil eder.</dd><dd class="en">A fading torch represents the final years of the Ottoman Empire. A second, blazing torch held high represents the Republic and Atatürk’s reforms.</dd></div>
+<div><dt class="tr">Cumhuriyet Kulesi</dt><dt class="en">Republic Tower</dt><dd class="tr">Kulenin duvarında Atatürk’ün Cumhuriyet üzerine sözleri okunur.</dd><dd class="en">The inscription on the tower wall records Atatürk’s words on the Republic.</dd></div></dl>
+</section>
+<section>
+<h2><span class="tr">Barış Parkı ve mezar odasındaki topraklar</span><span class="en">Peace Park and the soil in the burial chamber</span></h2>
+<dl class="guide-rows">
+<div><dt class="tr">Barış Parkı</dt><dt class="en">Peace Park</dt>
+<dd class="tr">Anıtkabir Komutanlığının verilerine göre parkta <strong>104 farklı türden yaklaşık 50.000 süs ağacı ve çalı</strong> bulunuyor. Bunlar arasında sedir, huş, sarıçam ve porsuk da var.</dd>
+<dd class="en">Anıtkabir Command records approximately <strong>50,000 ornamental trees and shrubs across 104 species</strong> in the park, including cedars, birches, Scots pines and yews.</dd></div>
+<div><dt class="tr">83 yerden toprak</dt><dt class="en">Soil from 83 places</dt>
+<dd class="tr">Mezar odasındaki kırmızı mermer sandukanın çevresinde pirinç vazolar sıralanır. İçlerindeki toprak <strong>Türkiye’nin 81 ilinden, Kuzey Kıbrıs Türk Cumhuriyeti’nden ve Azerbaycan’dan</strong> getirildi.</dd>
+<dd class="en">Brass vases surround the red marble tomb marker. They hold soil from <strong>all 81 provinces of Türkiye, the Turkish Republic of Northern Cyprus and Azerbaijan</strong>.</dd></div>
+<div><dt class="tr">Mezar toprağı</dt><dt class="en">Soil used for burial</dt>
+<dd class="tr">Defin sırasında dönemin tüm illerinden getirilen toprağa Atatürk’ün Selanik’teki evinden, Kore’deki Türk Şehitliği’nden, Kıbrıs’tan ve Suriye’deki Süleyman Şah Türbesi’nden gelen topraklar karıştırıldı.</dd>
+<dd class="en">For the burial, soil from every Turkish province at the time was mixed with soil from Atatürk’s home in Thessaloniki, the Turkish war cemetery in Korea, Cyprus and the tomb of Süleyman Shah in Syria.</dd></div>
+</dl></section>
+<section class="sources"><h2><span class="tr">Kaynaklar</span><span class="en">Sources</span></h2>
+<ul><li><a href="https://www.anitkabir.tsk.tr/02_insaasi/anit_blok_hakkinda.html"><span class="tr">Anıtkabir Komutanlığı · Anıt Blok</span><span class="en">Anıtkabir Command · Monument complex</span></a></li>
+<li><a href="https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/prestij-ankara.pdf#page=34"><span class="tr">Kalkınma Kütüphanesi · Aslanlı Yol (PDF)</span><span class="en">Development Library · Road of Lions (PDF)</span></a></li>
+<li><a href="https://www.ktb.gov.tr/TR-96358/ankara---anitkabir.html"><span class="tr">Kültür ve Turizm Bakanlığı · Kuleler ve kabartmalar</span><span class="en">Ministry of Culture and Tourism · Towers and reliefs</span></a></li>
+<li><a href="https://www.anitkabir.tsk.tr/02_insaasi/baris_parki.html"><span class="tr">Anıtkabir Komutanlığı · Barış Parkı</span><span class="en">Anıtkabir Command · Peace Park</span></a></li>
+<li><a href="https://www.anitkabir.tsk.tr/03_muzeler/tonozlu_galeriler.html"><span class="tr">Anıtkabir Komutanlığı · Tonozlu galeriler ve mezar odası</span><span class="en">Anıtkabir Command · Vaulted galleries and burial chamber</span></a></li>
+<li><a href="https://www.nobelprize.org/uploads/2018/06/press-31.pdf"><span class="tr">İsveç Kraliyet Bilimler Akademisi · 2015 Nobel Kimya Ödülü (PDF)</span><span class="en">Royal Swedish Academy of Sciences · 2015 Nobel Prize in Chemistry (PDF)</span></a></li>
+<li><a href="https://www.memurlar.net/haber/585221/turkiye-cumhuriyeti-ni-kuranlara-vefa-borcumu-odedim.html"><span class="tr">Anadolu Ajansı · Sancar’ın teslim törenindeki konuşması</span><span class="en">Anadolu Agency · Sancar’s remarks at the ceremony</span></a></li></ul>
+</section>
+</div>
+</details>
 </main>
 <footer class="tr"><div><a href="index.html?lang=tr">Ana sayfa</a><a href="cv-atakan-ozkan.pdf">CV</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn</a></div></footer>
 <footer class="en"><div><a href="index.html?lang=en">Home</a><a href="cv-atakan-ozkan.pdf">CV</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn</a></div></footer>
@@ -237,22 +370,27 @@ document.querySelectorAll('.sitebar .experience-menu').forEach(menu => {
 });
 </script>
 <script>
-const photo = document.querySelector('.photo');
+const photo = document.querySelector('.visit .photo');
+const medal = document.querySelector('.medal-photo');
 const viewer = document.querySelector('dialog');
 const closeViewer = viewer.querySelector('button');
 if (document.documentElement.lang === 'en') {
   photo.setAttribute('aria-label', 'Enlarge photo at Anıtkabir');
   photo.querySelector('img').alt = 'Atakan Özkan in front of Atatürk’s symbolic sarcophagus in the Hall of Honor at Anıtkabir';
-  viewer.setAttribute('aria-label', 'Anıtkabir · Hall of Honor');
+  medal.setAttribute('aria-label', 'Enlarge the photograph of the Nobel medal');
+  medal.querySelector('img').alt = 'Aziz Sancar’s Nobel Prize medal in Chemistry on display at Anıtkabir';
   closeViewer.setAttribute('aria-label', 'Close');
 }
-photo.addEventListener('click', event => {
+for (const link of [photo, medal]) {
+link.addEventListener('click', event => {
   if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  viewer.querySelector('img').src = photo.href;
-  viewer.querySelector('img').alt = photo.querySelector('img').alt;
+  viewer.setAttribute('aria-label', link.querySelector('img').alt);
+  viewer.querySelector('img').src = link.href;
+  viewer.querySelector('img').alt = link.querySelector('img').alt;
   viewer.showModal();
 });
+}
 closeViewer.addEventListener('click', () => viewer.close());
 viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
 </script>

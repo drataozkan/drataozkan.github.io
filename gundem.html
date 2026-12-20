@@ -190,6 +190,7 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 .news a:hover{color:#13897e}.dark .news a:hover{color:#97f2e7}
 </style><style>
 /* Keep all four destinations visible, including on phones. */
+@media(min-width:361px) and (max-width:490px){.sitebar .links .experience-links{right:-12px;left:auto;transform:none}}
 @media(max-width:640px){
  .sitebar .links{justify-content:space-between;gap:6px}
  .sitebar .links .experience-menu>summary{width:30px}
@@ -201,14 +202,15 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 }
 @media(max-width:360px){
  .sitebar .links{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;justify-items:center}
- .sitebar .links .experience-links{right:0;left:auto;transform:none}
+ .sitebar .links .experience-links{right:auto;left:0;transform:none}
  html{scroll-padding-top:158px}
 }
 </style>
 </head><body><div class="tr" lang="tr"><header class="sitebar"><div class="sitebar-inner">
 <a class="identity" href="index.html?lang=tr"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Ana menü">
-<a href="index.html?lang=tr#bio-tr">Hakkımda</a>
+<a class="ataturk-link" href="ataturk-kosesi.html?lang=tr">Atatürk Köşesi</a>
+<a class="about-link" href="index.html?lang=tr#bio-tr">Hakkımda</a>
 <div class="experience-nav">
 <a class="experience-top" href="gecmis-deneyimlerim.html?lang=tr#top">Deneyimler</a>
 <details class="experience-menu">
@@ -222,7 +224,6 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 </details>
 </div>
 <a class="agenda-link" aria-current="page" href="gundem.html?lang=tr">Gündem</a>
-<a class="ataturk-link" href="ataturk-kosesi.html?lang=tr">Atatürk Köşesi</a>
 </nav>
 <div class="tools"><button class="theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><a href="?lang=tr" aria-label="Türkçe" aria-current="page">TR</a><a href="?lang=en" aria-label="English">EN</a></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -245,7 +246,8 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 </article></main><footer><div><a href="index.html?lang=tr">← Ana sayfa</a><a href="cv-atakan-ozkan.pdf">CV ↗</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn ↗</a></div></footer></div><div class="en" lang="en"><header class="sitebar"><div class="sitebar-inner">
 <a class="identity" href="index.html?lang=en"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Main navigation">
-<a href="index.html?lang=en#bio-en">About</a>
+<a class="ataturk-link" href="ataturk-kosesi.html?lang=en">Atatürk Corner</a>
+<a class="about-link" href="index.html?lang=en#bio-en">About</a>
 <div class="experience-nav">
 <a class="experience-top" href="gecmis-deneyimlerim.html?lang=en#top">Experience</a>
 <details class="experience-menu">
@@ -259,7 +261,6 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 </details>
 </div>
 <a class="agenda-link" aria-current="page" href="gundem.html?lang=en">Updates</a>
-<a class="ataturk-link" href="ataturk-kosesi.html?lang=en">Atatürk Corner</a>
 </nav>
 <div class="tools"><button class="theme" type="button" onclick="toggleTheme()" aria-label="Switch theme"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><a href="?lang=tr" aria-label="Türkçe">TR</a><a href="?lang=en" aria-label="English" aria-current="page">EN</a></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>Contact</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
