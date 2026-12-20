@@ -252,7 +252,24 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 #gallery-view::backdrop{background:#030f21dc}#gallery-view img{width:100%;height:68dvh;object-fit:contain}
 #gallery-view div{display:flex;align-items:center;gap:10px;justify-content:space-between}#gallery-view button{min-width:44px;min-height:44px;font-size:24px}#gallery-view p{text-align:center}
 @media(max-width:580px){.portfolio article{grid-template-columns:1fr;gap:8px}.metrics a{font-size:12px}.photos{grid-template-columns:1fr 1fr}.photos a:nth-child(n){grid-column:span 1}.photos a:first-child{grid-column:span 2}.photos a:first-child img{aspect-ratio:1.35}.profiles{gap:6px 14px}.profile-roles strong{display:block}.role-dot{display:none}}
-</style><style>@media(max-width:640px){.sitebar .links{gap:clamp(6px,calc(15vw - 41px),26px)}.sitebar .links .experience-menu>summary{width:32px}}@media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}</style></head>
+</style><style>@media(max-width:640px){.sitebar .links{gap:clamp(6px,calc(15vw - 41px),26px)}.sitebar .links .experience-menu>summary{width:32px}}@media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}</style><style>
+/* Keep all four destinations visible, including on phones. */
+@media(max-width:640px){
+ .sitebar .links{justify-content:space-between;gap:6px}
+ .sitebar .links .experience-menu>summary{width:30px}
+ .sitebar .links>a.ataturk-link{white-space:normal;text-align:center;line-height:1.14;justify-content:center}
+}
+@media(max-width:415px){
+ .sitebar .links>a,.sitebar .links .experience-top{font-size:13px}
+ .sitebar .links .experience-menu>summary{width:28px}
+}
+@media(max-width:360px){
+ .sitebar .links{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;justify-items:center}
+ .sitebar .links .experience-links{right:0;left:auto;transform:none}
+ html{scroll-padding-top:158px}
+}
+</style>
+</head>
 <body class="bg-white dark:bg-blue-950 dark:text-gray-100 text-gray-900 font-sans">
   <header class="sitebar"><div class="sitebar-inner">
 <a class="identity" href="#"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
@@ -271,6 +288,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 </details>
 </div>
 <a class="agenda-link" href="gundem.html?lang=tr">Gündem</a>
+<a class="ataturk-link" href="ataturk-kosesi.html?lang=tr">Atatürk Köşesi</a>
 </nav>
 <div class="tools"><button class="theme" id="toggle-theme" type="button" onclick="toggleTheme()" aria-label="Temayı değiştir"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><div class="langs"><button id="btn-tr" type="button" aria-label="Türkçe" aria-pressed="true" onclick="switchLang('tr',true)">TR</button><button id="btn-en" type="button" aria-label="English" aria-pressed="false" onclick="switchLang('en',true)">EN</button></div>
 <a class="reach" href="https://id.idycard.com/cVZWcVhR" target="_blank" rel="noopener noreferrer"><span>İletişim</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
@@ -513,6 +531,9 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       const agenda = document.querySelector('header nav .agenda-link');
       agenda.textContent = tr ? 'Gündem' : 'Updates';
       agenda.href = 'gundem.html?lang=' + (tr ? 'tr' : 'en');
+      const ataturk = document.querySelector('header nav .ataturk-link');
+      ataturk.textContent = tr ? 'Atatürk Köşesi' : 'Atatürk Corner';
+      ataturk.href = 'ataturk-kosesi.html?lang=' + lang;
       about.textContent = tr ? 'Hakkımda' : 'About';
 
       contact.querySelector("span").textContent = tr ? 'İletişim' : 'Contact';
