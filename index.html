@@ -303,8 +303,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 <div class="experience-links">
 <a href="gecmis-deneyimlerim.html?lang=tr">Güncel Yaşamım</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#events-tr">Kongreler ve Etkinlikler</a>
-<a href="gecmis-deneyimlerim.html?lang=tr#uyelikler">Üyelikler</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar">Sertifikalar</a>
+<a href="gecmis-deneyimlerim.html?lang=tr#uyelikler">Üyelikler</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#ogrenim-gecmisi">Öğrenim Geçmişi</a>
 </div>
 </details>
@@ -621,7 +621,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       showCardFace(lang);
       const about = document.querySelector('header nav .about-link');
       const experienceTop = document.querySelector('header nav .experience-top');
-      const [experience, eventsLink, memberships, certificates, educationLink] = document.querySelectorAll('header nav .experience-links a');
+      const [experience, eventsLink, certificates, memberships, educationLink] = document.querySelectorAll('header nav .experience-links a');
       const contact=document.querySelector('header .reach');
       document.querySelector('header nav').setAttribute('aria-label',tr?'Ana menü':'Main navigation');
       experience.href='gecmis-deneyimlerim.html?lang='+lang;
