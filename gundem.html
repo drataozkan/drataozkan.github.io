@@ -364,7 +364,9 @@ document.querySelectorAll('.sitebar .experience-menu').forEach(menu => {
 </script><script>
 (() => {
   function openLinkedArticle() {
-    const entry = document.querySelector('.news article:target > details.entry');
+    const article = document.getElementById(location.hash.slice(1));
+    if (!article || !article.matches('.news article')) return;
+    const entry = article.querySelector('details.entry');
     if (entry) entry.open = true;
   }
   openLinkedArticle();
