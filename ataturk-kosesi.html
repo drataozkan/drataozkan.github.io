@@ -158,7 +158,8 @@ main>figure{grid-template-columns:min(48%,46vh) 1fr}
 .visit{margin:0;min-width:0}
 .visit-note{margin:14px 0 0;line-height:1.55;font-size:1rem;color:var(--muted);text-wrap:pretty}
 .visit-note time{font-weight:650;color:var(--gold)}
-.guide{width:min(1000px,90%);border-block:1px solid var(--rule);scroll-margin-top:15px}
+.guides{width:min(1000px,90%)}
+.guide{border-block:1px solid var(--rule);scroll-margin-top:15px}
 .guide summary{list-style:none;display:flex;justify-content:space-between;gap:1em;align-items:center;cursor:pointer;padding:21px 4px;font:400 clamp(1.65rem,3.3vw,2.35rem)/1.2 Georgia,serif;letter-spacing:-.025em}
 .guide summary::-webkit-details-marker{display:none}
 .guide summary:after{content:"";display:block;width:13px;height:13px;flex:none;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-5px 12px 0 0}
@@ -196,9 +197,23 @@ main>figure{grid-template-columns:min(48%,46vh) 1fr}
  .visit{width:min(100%,48svh);margin:auto}
  .visit .photo{width:100%}
  .visit-note{font-size:.95rem}
- .guide{width:min(90%,530px)}
+ .guides{width:min(90%,530px)}
 }
 @media(max-height:500px) and (max-width:680px){.visit{width:min(100%,300px)}}
+.guides>.guide+.guide{border-top:0}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,46px);padding:10px 4px clamp(24px,4vw,40px)}
+.guide a.film{display:grid;grid-template-columns:38% minmax(0,1fr);gap:clamp(16px,2vw,26px);align-items:center;color:inherit;text-decoration:none;border-radius:5px}
+.film img{display:block;width:100%;height:auto;aspect-ratio:300/429;object-fit:contain;border-radius:5px;box-shadow:0 6px 20px #04152926;background:var(--soft)}
+.film time{display:block;color:var(--gold);font-size:1rem;font-weight:650;font-variant-numeric:tabular-nums}
+.guide .film h2{margin:4px 0 14px;text-wrap:balance;overflow-wrap:anywhere}
+.film-watch{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-size:.95rem;font-weight:600}
+.film-watch svg{flex:none;width:22px;height:16px;fill:currentColor}
+.film:is(:hover,:focus-visible) .film-watch{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+ .films{grid-template-columns:minmax(0,1fr)}
+ .guide a.film{grid-template-columns:min(36%,144px) minmax(0,1fr);gap:clamp(14px,5vw,28px)}
+ .film+.film{border-top:1px solid var(--rule);padding-top:24px}
+}
 </style>
 </head>
 <body>
@@ -268,6 +283,7 @@ main>figure{grid-template-columns:min(48%,46vh) 1fr}
 <p class="city">Ankara, Türkiye</p>
 </figcaption>
 </figure>
+<div class="guides">
 <details class="guide" id="anitkabir">
 <summary><span class="tr">Anıtkabir hakkında</span><span class="en">About Anıtkabir</span></summary>
 <div class="guide-inner">
@@ -344,6 +360,34 @@ main>figure{grid-template-columns:min(48%,46vh) 1fr}
 </section>
 </div>
 </details>
+<details class="guide" id="cocuklugumun-filmleri">
+<summary><span class="tr">Çocukluğumun filmleri</span><span class="en">Films from my childhood</span></summary>
+<div class="films">
+<a class="film" href="https://www.youtube.com/watch?v=bOzC3g6wamU&amp;t=2809s" target="_blank" rel="noopener noreferrer">
+  <img src="https://static.boxofficeturkiye.com/movie/poster/300x429/46/2010546-799733774.jpg" width="300" height="429" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  <div>
+    <time datetime="2010">2010</time>
+    <h2 lang="tr">Dersimiz Atatürk</h2>
+    <span class="film-watch">
+      <svg viewBox="0 0 22 16" aria-hidden="true"><path fill-rule="evenodd" d="M4 0h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Zm5 4.5v7l6-3.5Z"/></svg>
+      <span class="tr">YouTube’da izle</span><span class="en">Watch on YouTube</span>
+    </span>
+  </div>
+</a>
+<a class="film" href="https://www.youtube.com/watch?v=MkqwgnBMjjg&amp;t=5204s" target="_blank" rel="noopener noreferrer">
+  <img src="https://static.boxofficeturkiye.com/movie/poster/300x429/66/2010566-14818124.jpg" width="300" height="429" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  <div>
+    <time datetime="2010">2010</time>
+    <h2 lang="tr">Veda</h2>
+    <span class="film-watch">
+      <svg viewBox="0 0 22 16" aria-hidden="true"><path fill-rule="evenodd" d="M4 0h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Zm5 4.5v7l6-3.5Z"/></svg>
+      <span class="tr">YouTube’da izle</span><span class="en">Watch on YouTube</span>
+    </span>
+  </div>
+</a>
+</div>
+</details>
+</div>
 </main>
 <footer class="tr"><div><a href="index.html?lang=tr">Ana sayfa</a><a href="cv-atakan-ozkan.pdf">CV</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn</a></div></footer>
 <footer class="en"><div><a href="index.html?lang=en">Home</a><a href="cv-atakan-ozkan.pdf">CV</a><a href="https://www.linkedin.com/in/drataozkan/recent-activity/all/">LinkedIn</a></div></footer>
@@ -370,6 +414,16 @@ document.querySelectorAll('.sitebar .experience-menu').forEach(menu => {
 });
 </script>
 <script>
+const childhoodFilms = document.getElementById('cocuklugumun-filmleri');
+function showLinkedFilms() {
+  if (location.hash === '#' + childhoodFilms.id) {
+    childhoodFilms.open = true;
+    childhoodFilms.scrollIntoView({block: 'start'});
+  }
+}
+showLinkedFilms();
+window.addEventListener('hashchange', showLinkedFilms);
+
 const photo = document.querySelector('.visit .photo');
 const medal = document.querySelector('.medal-photo');
 const viewer = document.querySelector('dialog');
