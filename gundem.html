@@ -58,16 +58,17 @@ html{scroll-padding-top:126px}
 @media(max-width:360px){.sitebar .identity img{display:none}.sitebar .links{gap:14px}}
 </style><style>
 @media(min-width:1021px) and (max-width:1140px){.sitebar .links{gap:18px}.sitebar-inner{gap:12px}}
-@media(max-width:640px){.sitebar .links{gap:clamp(28px,10vw,48px)}.sitebar .links :is(a,summary){letter-spacing:-.015em}}
+@media(max-width:640px){.sitebar .links :is(a,summary){letter-spacing:-.015em}}
 @media(max-width:500px){.sitebar .links :is(a,summary){min-height:38px}}
 @media(max-width:350px){.sitebar .links :is(a,summary){font-size:13px}}
-.sitebar .experience-nav{display:flex;align-items:center;position:relative}
+/* Measure the gap from the chevron tip, keeping the full summary clickable. */
+.sitebar .experience-nav{display:flex;align-items:center;position:relative;--toggle-width:36px;margin-inline-end:calc(5px - var(--toggle-width) / 2)}
 .sitebar .experience-menu{position:static;padding:0;margin:0;border:0}
-.sitebar .experience-menu>summary{list-style:none;padding:0;cursor:pointer;justify-content:center;width:36px;border-radius:8px}
-@media(max-width:1020px){.sitebar .experience-menu>summary{width:42px;min-height:44px}}
+.sitebar .experience-menu>summary{list-style:none;padding:0;cursor:pointer;justify-content:center;width:var(--toggle-width);border-radius:8px}
+@media(max-width:1020px){.sitebar .experience-nav{--toggle-width:42px}.sitebar .experience-menu>summary{min-height:44px}}
 .sitebar .experience-menu>summary:hover,.sitebar .experience-menu[open]>summary{background:#ffffff10}
 .sitebar .experience-menu>summary::-webkit-details-marker{display:none}
-.sitebar .experience-menu>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 0}
+.sitebar .experience-menu>summary::after{content:"";box-sizing:border-box;width:8.5px;height:8.5px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 0}
 .sitebar .experience-menu[open]>summary::after{transform:rotate(225deg);margin-top:4px}
 .sitebar .experience-menu[open]>summary,.sitebar .experience-menu>summary:hover{color:#97f2e7}
 .sitebar .experience-links{position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);z-index:1;width:184px;padding:6px;border-radius:12px;background:#102e47;border:1px solid #b9d9ea38;box-shadow:0 12px 28px #03152840;max-height:calc(100dvh - 120px);overflow:auto}
@@ -161,7 +162,7 @@ main .leadership article .meeting-note,main .memberships .meeting-note{z-index:1
 .section-toggle>summary:hover{background:#eaf3f7}
 .dark .section-toggle>summary:hover{background:#184b63}
 .section-toggle>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-</style><style>@media(max-width:640px){.sitebar .links{gap:clamp(6px,calc(15vw - 41px),26px)}.sitebar .links .experience-menu>summary{width:32px}}@media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}</style><style>
+</style><style>@media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}</style><style>
 main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 .news h1{font-size:clamp(36px,6vw,60px);letter-spacing:-.045em;margin:0 0 30px;line-height:1.1}
 .news article{display:block;padding:0;border-top:1px solid #839eb766}
@@ -192,14 +193,13 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 /* Keep all four destinations visible, including on phones. */
 @media(min-width:361px) and (max-width:490px){.sitebar .links .experience-links{right:-12px;left:auto;transform:none}}
 @media(max-width:640px){
- .sitebar .links{justify-content:space-between;gap:6px}
- .sitebar .links>.agenda-link{margin-inline-end:clamp(0px,30vw - 108px,48px);position:relative;right:clamp(0px,20vw - 74px,36px)}
- .sitebar .links .experience-menu>summary{width:30px}
+ .sitebar .links{gap:clamp(12px,25vw - 84px,38px)}
+ .sitebar .experience-nav{--toggle-width:30px}
  .sitebar .links>a.ataturk-link{white-space:normal;text-align:center;line-height:1.14;justify-content:center}
 }
 @media(max-width:415px){
  .sitebar .links>a,.sitebar .links .experience-top{font-size:13px}
- .sitebar .links .experience-menu>summary{width:28px}
+ .sitebar .experience-nav{--toggle-width:28px}
 }
 @media(max-width:360px){
  .sitebar .links{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;justify-items:center}
