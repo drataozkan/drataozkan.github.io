@@ -230,6 +230,22 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 .portfolio a:hover,.metrics a:hover,.profiles a:hover{text-decoration:underline;text-underline-offset:4px}
 
 /* 12. Türk Tıp Dünyası Kurultayı */
+
+.portfolio.publications{scroll-margin-top:0}
+.publications article{display:block;padding-bottom:0}
+.publications .pub-type{font-size:.91rem;font-weight:650;color:var(--sea);margin:0 0 .55rem}
+.publications h3{font-size:clamp(1.25rem,3.2vw,1.55rem);text-wrap:pretty;overflow-wrap:anywhere}
+.publications .pub-authors{color:var(--ink);margin:.65rem 0 .45rem;font-weight:550}
+.publications .pub-venue{font-size:1rem;margin:0}
+.publications .pub-links{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;align-items:center;margin:1.1rem 0}
+.publications .pub-links a{min-height:44px;display:inline-flex;align-items:center;gap:.55rem}
+.publications .pub-links .pub-pdf{padding:.65rem 1rem;border-radius:9px;color:white;background:#00676a}
+.dark .publications .pub-links .pub-pdf{background:var(--sea);color:#082639}
+.publications .pub-info{border-block:1px solid var(--rule);padding:.15rem 0}
+.publications summary{cursor:pointer;color:var(--sea);font-weight:600;font-size:.95rem;padding:.72rem 0}
+.publications details p{margin:0 0 .8rem;font-size:.95rem}
+.publications details a{text-decoration:underline;text-underline-offset:3px}
+.publications :is(a,summary):focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 .portfolio.congress{margin-block:1.5rem;scroll-margin-top:7rem}
 .congress .gallery-fold{border:0}
 .congress summary{gap:1rem;padding:.5rem 0}
@@ -346,6 +362,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
         </div>
         <div class="profile-actions">
           <a class="experience-link" href="gecmis-deneyimlerim.html?lang=en">Experience<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a class="cv-link" href="#publications"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>My Publications</a>
           <a class="cv-link" href="cv-atakan-ozkan.pdf?v=20261216-2" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></svg>View CV<small>PDF</small><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
         </div>
         <details class="bio" id="bio-en">
@@ -415,6 +432,23 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 <a href="gecmis-deneyimlerim.html?lang=en#events-en"><b>69</b>Conferences and events<br>2025–2026</a>
 <a href="gecmis-deneyimlerim.html?lang=en#certificates"><b>3</b>Certificates and awards</a>
 <a href="https://www.instagram.com/reel/DfMrHHlNxes/" target="_blank" rel="noopener noreferrer"><b>8 million</b>Social media views</a></div>
+<section class="portfolio publications" id="publications" aria-labelledby="pub-title-en">
+  <h2 id="pub-title-en">My Publications</h2>
+  <article aria-labelledby="car-t-title-en">
+    <p class="pub-type">Full conference paper · <time datetime="2026-12">December 2026</time></p>
+    <h3 id="car-t-title-en">Proto-Guided CAR-T Design Based on Patient-Specific CD19/CD22 Antigen Profiling in B-Cell Acute Lymphoblastic Leukemia: A Personalized Optimization Model</h3>
+    <p class="pub-authors">Duygu Selen Yılmazcan, Atakan Özkan</p>
+    <p class="pub-venue">10th International Mediterranean Scientific Research Congress<br><em lang="en">Full Texts Book</em>, Vol. 1, pp. 251–259</p>
+    <div class="pub-links">
+      <a class="pub-pdf" href="https://2dc40e33-085f-40e0-8172-9a1f898c1942.filesusr.com/ugd/614b1f_f6af1f03b5d84f9eb0b10ba24103079e.pdf#page=322" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M14 2H5v20h14V7zM14 2v5h5M9 12h6M9 16h6"/></svg>Full text (PDF)</a>
+      <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541570969803485184/" target="_blank" rel="noopener noreferrer">LinkedIn post</a>
+    </div>
+    <details class="pub-info">
+      <summary>Conference, publisher and licence details</summary>
+      <p>4–5 December 2026 · Eastern Mediterranean University, Famagusta, TRNC<br>Chief editor · Prof. Dr. Şükrü Tüzmen<br>© 2026 Liberty Academic Publishers, New York, USA<br>ISBN 979-8-89695-679-2 · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> · Open access</p>
+    </details>
+  </article>
+</section>
 <section id="projects-en" class="portfolio"><h2>Projects and research</h2>
 <article><h3>TÜBİTAK 2209-A<small>Project lead · Ongoing</small></h3><div><p>I lead a TÜBİTAK-funded image processing project focused on the computational analysis of medical images.</p></div></article>
 <article><h3>ProtoCAR<small>Researcher · Conference presentation</small></h3><div><p>Our team developed a model that evaluates multiple targets together for personalised CAR-T cell design.</p><a href="gecmis-deneyimlerim.html?lang=en#talks-en">Presentations ↗</a></div></article>
@@ -474,6 +508,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
         </div>
         <div class="profile-actions">
           <a class="experience-link" href="gecmis-deneyimlerim.html">Deneyimler<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a class="cv-link" href="#yayinlarim"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>Yayınlarım</a>
           <a class="cv-link" href="cv-atakan-ozkan.pdf?v=20261216-2" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></svg>CV’yi Görüntüle<small>PDF</small><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
         </div>
         <details class="bio" id="bio-tr">
@@ -543,6 +578,23 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 <a href="gecmis-deneyimlerim.html?lang=tr#events-tr"><b>69</b>Kongre ve etkinlik<br>2025–2026</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar"><b>3</b>Sertifika ve belge</a>
 <a href="https://www.instagram.com/reel/DfMrHHlNxes/" target="_blank" rel="noopener noreferrer"><b>8 milyon</b>Sosyal medyada izlenme</a></div>
+<section class="portfolio publications" id="yayinlarim" aria-labelledby="pub-title-tr">
+  <h2 id="pub-title-tr">Yayınlarım</h2>
+  <article aria-labelledby="car-t-title-tr">
+    <p class="pub-type">Tam metin bildiri · <time datetime="2026-12">Aralık 2026</time></p>
+    <h3 id="car-t-title-tr">B hücreli akut lenfoblastik lösemide hasta özelinde CD19/CD22 antijen profillemesine dayalı Proto destekli CAR-T tasarımı: Hastaya özel bir optimizasyon modeli</h3>
+    <p class="pub-authors">Duygu Selen Yılmazcan, Atakan Özkan</p>
+    <p class="pub-venue">10. Uluslararası Akdeniz Bilimsel Araştırmalar Kongresi<br><em lang="en">Full Texts Book</em>, Cilt 1, s. 251–259</p>
+    <div class="pub-links">
+      <a class="pub-pdf" href="https://2dc40e33-085f-40e0-8172-9a1f898c1942.filesusr.com/ugd/614b1f_f6af1f03b5d84f9eb0b10ba24103079e.pdf#page=322" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M14 2H5v20h14V7zM14 2v5h5M9 12h6M9 16h6"/></svg>Tam metin (PDF)</a>
+      <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541570969803485184/" target="_blank" rel="noopener noreferrer">LinkedIn paylaşımım</a>
+    </div>
+    <details class="pub-info">
+      <summary>Kongre, yayınevi ve lisans bilgileri</summary>
+      <p>4–5 Aralık 2026 · Doğu Akdeniz Üniversitesi, Gazimağusa, KKTC<br>Baş editör · Prof. Dr. Şükrü Tüzmen<br>© 2026 Liberty Academic Publishers, New York, ABD<br>ISBN 979-8-89695-679-2 · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> · Açık erişim</p>
+    </details>
+  </article>
+</section>
 <section id="projects-tr" class="portfolio"><h2>Projeler ve araştırmalar</h2>
 <article><h3>TÜBİTAK 2209-A<small>Proje yürütücüsü · Devam ediyor</small></h3><div><p>TÜBİTAK desteğiyle tıbbi görüntülerin bilgisayar ortamında analizine yönelik bir görüntü işleme projesi yürütüyorum.</p></div></article>
 <article><h3>ProtoCAR<small>Araştırmacı · Kongre sunumu</small></h3><div><p>Ekibimizle, kişiselleştirilmiş CAR-T hücre tasarımında birden fazla hedefi birlikte değerlendiren bir model geliştirdik.</p><a href="gecmis-deneyimlerim.html?lang=tr#talks-tr">Sunumlar ↗</a></div></article>
@@ -615,6 +667,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
         url.searchParams.set('lang',lang);
         if(url.hash.startsWith('#kurultay-2026-')) url.hash='kurultay-2026-'+lang;
         if(url.hash.startsWith('#bio-')) url.hash='bio-'+lang;
+        if (['#yayinlarim','#publications'].includes(url.hash)) url.hash=lang==='tr'?'yayinlarim':'publications';
         history.replaceState(null,'',url);
       }
       const tr = lang === 'tr';
@@ -667,6 +720,9 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 
       }
 
+      if (userChoice && ['#yayinlarim','#publications'].includes(location.hash)) {
+        document.getElementById(location.hash.slice(1)).scrollIntoView({block:'start'});
+      }
       setTimeout(() => window.AOS?.refresh(), 50);
     }
 
