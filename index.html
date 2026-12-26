@@ -228,6 +228,20 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 .portfolio h3{font-size:1.15rem;letter-spacing:-.02em;font-weight:650;line-height:1.35}.portfolio small{display:block;color:var(--sea);font:600 .82rem/1.5 system-ui;margin-top:6px}
 .portfolio p{color:var(--soft);line-height:1.65}.portfolio a{color:var(--sea);font-weight:600;font-size:.93rem}
 .portfolio a:hover,.metrics a:hover,.profiles a:hover{text-decoration:underline;text-underline-offset:4px}
+.portfolio .project-info{padding-bottom:0;align-items:start}
+.project-info h4{margin:0;font-size:.9rem;font-weight:650;line-height:1.5;color:var(--sea)}
+.project-info h3+h4{margin-top:1.4rem}
+.project-info p{margin:.2rem 0 0;color:var(--ink);line-height:1.45;text-wrap:balance}
+.project-team dl{margin:.3rem 0 0}
+.project-team dl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:.15rem 1rem;padding:.6rem 0;line-height:1.45}
+.project-team dl>div+div{border-top:1px solid var(--rule)}
+.project-team dt{font-weight:550;overflow-wrap:anywhere}
+.project-team dd{margin:0;color:var(--soft);font-size:.93rem}
+@media(max-width:720px){
+  .portfolio .project-info{grid-template-columns:1fr;row-gap:1.3rem}
+  .project-info h3+h4{margin-top:1rem}
+}
+@media(max-width:460px){.project-team dl>div{grid-template-columns:1fr}}
 
 /* 12. Türk Tıp Dünyası Kurultayı */
 
@@ -450,7 +464,24 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
   </article>
 </section>
 <section id="projects-en" class="portfolio"><h2>Projects and research</h2>
-<article><h3>TÜBİTAK 2209-A<small>Project lead · Ongoing</small></h3><div><p>I lead a TÜBİTAK-funded image processing project focused on the computational analysis of medical images.</p></div></article></section>
+  <article class="project-info">
+    <div>
+      <h3>TÜBİTAK 2209-A<small>Project lead · Ongoing</small></h3>
+      <h4>Research area</h4>
+      <p>Radiological image processing</p>
+    </div>
+    <div class="project-team">
+      <h4>Project team</h4>
+      <dl>
+        <div><dt>Prof. N. Sinem Gezer</dt><dd>Radiologist</dd></div>
+        <div><dt>Kıvanç Çapar</dt><dd>Intern doctor</dd></div>
+        <div><dt>Assoc. Prof. Yunus Doğan</dt><dd>Computer engineer</dd></div>
+        <div><dt>Yasamin Validashpanahi</dt><dd>Computer engineer</dd></div>
+        <div><dt>İpek Dalgıç</dt><dd>Computer engineer</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
 <section id="gallery-en" class="portfolio"><details class="gallery-fold"><summary><h2>Gallery</h2></summary><div class="photos">
 <a href="hiasd-kapanis-konusmasi.svg" data-poster aria-haspopup="dialog"><img loading="lazy" src="hiasd-izmir.jpg" alt="">HİASD closing address</a>
 <a href="atakan-aziz-sancar.jpg" aria-haspopup="dialog"><img loading="lazy" src="atakan-aziz-sancar.jpg" alt="">With Prof. Aziz Sancar</a>
@@ -593,7 +624,24 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
   </article>
 </section>
 <section id="projects-tr" class="portfolio"><h2>Projeler ve araştırmalar</h2>
-<article><h3>TÜBİTAK 2209-A<small>Proje yürütücüsü · Devam ediyor</small></h3><div><p>TÜBİTAK desteğiyle tıbbi görüntülerin bilgisayar ortamında analizine yönelik bir görüntü işleme projesi yürütüyorum.</p></div></article></section>
+  <article class="project-info">
+    <div>
+      <h3>TÜBİTAK 2209-A<small>Proje yürütücüsü · Devam ediyor</small></h3>
+      <h4>Araştırma alanı</h4>
+      <p>Radyolojik görüntü işleme</p>
+    </div>
+    <div class="project-team">
+      <h4>Proje ekibi</h4>
+      <dl>
+        <div><dt>Prof. Dr. N. Sinem Gezer</dt><dd>Radyoloji uzmanı</dd></div>
+        <div><dt>Stj. Dr. Kıvanç Çapar</dt><dd>Doktor</dd></div>
+        <div><dt>Doç. Dr. Yunus Doğan</dt><dd>Bilgisayar mühendisi</dd></div>
+        <div><dt>Yasamin Validashpanahi</dt><dd>Bilgisayar mühendisi</dd></div>
+        <div><dt>İpek Dalgıç</dt><dd>Bilgisayar mühendisi</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
 <section id="gallery-tr" class="portfolio"><details class="gallery-fold"><summary><h2>Galeri</h2></summary><div class="photos">
 <a href="hiasd-kapanis-konusmasi.svg" data-poster aria-haspopup="dialog"><img loading="lazy" src="hiasd-izmir.jpg" alt="">HİASD kapanış konuşması</a>
 <a href="atakan-aziz-sancar.jpg" aria-haspopup="dialog"><img loading="lazy" src="atakan-aziz-sancar.jpg" alt="">Prof. Dr. Aziz Sancar ile</a>
