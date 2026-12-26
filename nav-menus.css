@@ -29,7 +29,10 @@
   .sitebar .nav-group{--toggle-width:28px}
 }
 @media(max-width:360px){
-  .sitebar .links{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;justify-items:center}
+  .sitebar .links{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0 8px;justify-items:center}
+  /* Anchor both menus below the second row of links. */
+  .sitebar .nav-group{position:static}
+  .sitebar .nav-options{max-height:calc(100dvh - 165px)}
   .sitebar .links .experience-links{left:0;transform:none}
   .sitebar .links .about-links{left:auto;right:0;transform:none}
   html{scroll-padding-top:158px}
