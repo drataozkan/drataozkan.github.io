@@ -320,6 +320,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 <summary aria-label="Deneyimler alt menüsü"></summary>
 <div class="experience-links nav-options">
 <a href="gecmis-deneyimlerim.html?lang=tr">Güncel Yaşamım</a>
+<a href="gecmis-deneyimlerim.html?lang=tr#talks-tr">Eğitim, konuşma ve sunumlar</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#events-tr">Kongreler ve Etkinlikler</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#sertifikalar">Sertifikalar</a>
 <a href="gecmis-deneyimlerim.html?lang=tr#uyelikler">Üyelikler</a>
@@ -836,7 +837,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       showCardFace(lang);
       const about = document.querySelector('header nav .about-link');
       const experienceTop = document.querySelector('header nav .experience-top');
-      const [experience, eventsLink, certificates, memberships, educationLink] = document.querySelectorAll('header nav .experience-links a');
+      const [experience, talksLink, eventsLink, certificates, memberships, educationLink] = document.querySelectorAll('header nav .experience-links a');
       const contact=document.querySelector('header .reach');
       document.querySelector('header nav').setAttribute('aria-label',tr?'Ana menü':'Main navigation');
       experience.href='gecmis-deneyimlerim.html?lang='+lang;
@@ -844,6 +845,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       experienceTop.textContent=tr?'Deneyimler':'Experience';
       document.querySelector('header nav .experience-menu > summary').setAttribute('aria-label',tr?'Deneyimler alt menüsü':'Experience submenu');
       experience.textContent=tr?'Güncel Yaşamım':'My Life Today';
+      talksLink.href=experience.href+'#talks-'+lang;
+      talksLink.textContent=tr?'Eğitim, konuşma ve sunumlar':'Teaching, talks and presentations';
       certificates.href=experience.href+(tr?'#sertifikalar':'#certificates');
       certificates.textContent=tr?'Sertifikalar':'Certificates';
       memberships.href=experience.href+(tr?'#uyelikler':'#memberships');
