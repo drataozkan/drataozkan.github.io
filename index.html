@@ -335,7 +335,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 
   <main class="max-w-5xl mx-auto p-6">
     <p class="text-center text-lg text-blue-800 dark:text-blue-300 font-semibold mb-6 animate-pulse slide-in" id="animated-message">
-      Beni Türk Hekimlerine Emanet Ediniz - Mustafa Kemal ATATÜRK
+      <span id="message-text">Beni Türk Hekimlerine Emanet Ediniz</span><br>
+      <span lang="tr">Mustafa Kemal ATATÜRK</span>
     </p>
 
     <!-- English Content -->
@@ -873,7 +874,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       document.getElementById('toggle-theme').ariaLabel = tr ? 'Temayı değiştir' : 'Switch theme';
       document.getElementById('en-content').classList.add('hidden');
       document.getElementById('tr-content').classList.add('hidden');
-      const animatedMessage = document.getElementById('animated-message');
+      const messageText = document.getElementById('message-text');
+      messageText.textContent = tr ? 'Beni Türk Hekimlerine Emanet Ediniz' : 'Entrust me to Turkish doctors';
       const btnTr = document.getElementById('btn-tr');
       const btnEn = document.getElementById('btn-en');
 
@@ -881,12 +883,8 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       btnEn.setAttribute('aria-pressed',String(!tr));
       if (lang === 'tr') {
         document.getElementById('tr-content').classList.remove('hidden');
-        if (animatedMessage) animatedMessage.textContent = 'Beni Türk Hekimlerine Emanet Ediniz - Mustafa Kemal ATATÜRK';
-
       } else {
         document.getElementById('en-content').classList.remove('hidden');
-        if (animatedMessage) animatedMessage.textContent = 'Entrust me to Turkish doctors - Mustafa Kemal ATATÜRK';
-
       }
 
       const destination = document.getElementById(location.hash.slice(1));
