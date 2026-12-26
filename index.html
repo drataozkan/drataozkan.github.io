@@ -297,13 +297,13 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
 @media(max-width:580px){.portfolio article{grid-template-columns:1fr;gap:8px}.metrics a{font-size:12px}.photos{grid-template-columns:1fr 1fr}.photos a:nth-child(n){grid-column:span 1}.photos a:first-child{grid-column:span 2}.photos a:first-child img{aspect-ratio:1.35}.profiles{gap:6px 14px}.profile-roles strong{display:block}.role-dot{display:none}}
 </style><style>@media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}</style><link rel="stylesheet" href="nav-menus.css?v=5b384261">
 </head>
-<body class="bg-white dark:bg-blue-950 dark:text-gray-100 text-gray-900 font-sans">
+<body id="top" class="bg-white dark:bg-blue-950 dark:text-gray-100 text-gray-900 font-sans">
   <header class="sitebar"><div class="sitebar-inner">
 <a class="identity" href="#"><img src="/apple-touch-icon.png" alt=""><span>Ata Özkan</span></a>
 <nav class="links" aria-label="Ana menü">
 <a class="ataturk-link" href="ataturk-kosesi.html?lang=tr">Atatürk Köşesi</a>
 <div class="about-nav nav-group">
-<a class="about-link" href="#bio-tr">Hakkımda</a>
+<a class="about-link" href="#top">Hakkımda</a>
 <details class="about-menu nav-dropdown">
 <summary aria-label="Hakkımda alt menüsü"></summary>
 <div class="about-links nav-options">
@@ -804,7 +804,7 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       const bio = target?.querySelector(':scope > details.bio');
       if (bio) bio.open = true;
     }
-    document.querySelectorAll('header nav .about-link, header nav .about-links a, a.bio-link').forEach(link => {
+    document.querySelectorAll('header nav .about-links a, a.bio-link').forEach(link => {
       link.addEventListener('click', function(event) {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         openBio(document.getElementById(this.hash.slice(1)));
@@ -855,11 +855,10 @@ html[lang=en] .academic-cover:after{content:"MEDICINE  •  AI  •  LEADERSHIP"
       educationLink.textContent=tr?'Öğrenim Geçmişi':'Education';
       eventsLink.href=experience.href+(tr?'#events-tr':'#events-en');
       eventsLink.textContent=tr?'Kongreler ve Etkinlikler':'Conferences and Events';
-      about.href = '#bio-' + lang;
       const aboutLinks = Array.from(document.querySelectorAll('header nav .about-links a'));
       const [bioLink, publicationsLink, projectsLink] = aboutLinks;
       document.querySelector('header nav .about-menu > summary').setAttribute('aria-label',tr?'Hakkımda alt menüsü':'About submenu');
-      bioLink.href = about.hash;
+      bioLink.href = '#bio-' + lang;
       bioLink.textContent = tr ? 'Atakan Özkan kimdir?' : 'Who is Atakan Özkan?';
       publicationsLink.href = tr ? '#yayinlarim' : '#publications';
       publicationsLink.textContent = tr ? 'Yayınlarım' : 'My Publications';
