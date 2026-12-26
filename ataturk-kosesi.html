@@ -84,7 +84,7 @@ html{scroll-padding-top:126px}
 .sitebar button{border:none;background:none;color:inherit;cursor:pointer}
 @media(max-width:370px){.sitebar .links :is(a,summary){font-size:13px}}
 </style>
-<link rel="stylesheet" href="nav-menus.css">
+<link rel="stylesheet" href="nav-menus.css?v=5b384261">
 <style>
 main{flex:1;display:grid;place-items:center;padding:clamp(30px,5vh,68px) 0}
 figure{width:min(1000px,90%);margin:0;display:grid;grid-template-columns:min(48%,54vh) 1fr;gap:clamp(36px,7vw,96px);align-items:center;justify-content:center}
@@ -410,7 +410,7 @@ document.querySelectorAll('.sitebar .nav-dropdown').forEach(menu => {
   document.addEventListener('focusin', event => {
     if (menu.open && !menu.contains(event.target)) menu.open = false;
   });
-  window.addEventListener('pageshow', () => { menu.open = false; });
+  window.addEventListener('pageshow', event => { if (event.persisted) menu.open = false; });
 });
 </script>
 <script>

@@ -175,7 +175,7 @@ main.news{display:block;width:min(90%,760px);padding:clamp(32px,6vw,78px) 0}
 .news .refs{display:flex;flex-wrap:wrap;gap:12px 24px;font-weight:600}
 .news a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#43b9af}
 .news a:hover{color:#13897e}.dark .news a:hover{color:#97f2e7}
-</style><link rel="stylesheet" href="nav-menus.css">
+</style><link rel="stylesheet" href="nav-menus.css?v=5b384261">
 <style>.news article[id]{scroll-margin-top:9rem}.news .paper time{white-space:nowrap}.news .paper .source+.source{margin-top:4px}</style><style>
 .iztu-photos{display:grid;gap:.55rem;margin:1.25rem 0}
 .iztu-photos>div{display:flex;gap:inherit;align-items:center}
@@ -731,7 +731,7 @@ document.querySelectorAll('.sitebar .nav-dropdown').forEach(menu => {
   document.addEventListener('focusin', event => {
     if (menu.open && !menu.contains(event.target)) menu.open = false;
   });
-  window.addEventListener('pageshow', () => { menu.open = false; });
+  window.addEventListener('pageshow', event => { if (event.persisted) menu.open = false; });
 });
 </script><script>
 (() => {
