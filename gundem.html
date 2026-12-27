@@ -238,7 +238,7 @@ html:has(.iztu-viewer[open]){overflow:hidden}
 <div class="about-links nav-options">
 <a href="index.html?lang=tr#bio-tr">Atakan Özkan kimdir?</a>
 <a href="index.html?lang=tr#yayinlarim">Yayınlarım</a>
-<a href="index.html?lang=tr#projects-tr">Projeler ve Araştırmalar</a>
+<a href="index.html?lang=tr#projects-tr">Aktif Projeler</a>
 <a href="index.html?lang=tr#business-card">Business Card</a>
 </div>
 </details>
@@ -270,13 +270,13 @@ html:has(.iztu-viewer[open]){overflow:hidden}
 <h2>Tıpta Yapay Zeka Platformu Yönetim Kurulu toplantımız</h2></summary>
 <div class="entry-body">
 <p>Bugün Türkiye Tıpta Yapay Zeka Platformu Yönetim Kurulu toplantımızı çevrim içi gerçekleştirdik.</p>
-<details class="meeting-note">
+<details class="meeting-note" id="webinar-2027-tr">
 <summary>2027 Webinar Serisi için hazırladığımız afişler</summary>
 <p>2027 Webinar Serimizin duyuru afişini hazırladık. Prof. Dr. Melih Bulut’un “Sağlık Girişimciliği” başlıklı konuşması için de üç farklı afiş tasarladık.</p>
 <div class="iztu-photos" role="group" aria-label="2027 Webinar Serisi afişleri">
 <div>
-<a href="webinar-2027/duyuru.jpg" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="lazy" decoding="async" width="1440" height="1800" src="webinar-2027/duyuru.jpg" alt="2027 Webinar Serisi duyurusu. Her ayın ilk ve üçüncü haftasında çarşamba günleri saat 20.00’de."></a>
-<a href="webinar-2027/saglik-girisimciligi.jpg" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="lazy" decoding="async" width="1440" height="1800" src="webinar-2027/saglik-girisimciligi.jpg" alt="Prof. Dr. Melih Bulut ile Sağlık Girişimciliği, 6 Ocak 2027 Çarşamba saat 20.00."></a>
+<a href="webinar-2027/duyuru.jpg?v=2" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="eager" decoding="async" width="1200" height="1500" src="webinar-2027/duyuru.jpg?v=2" alt="2027 Webinar Serisi duyurusu. Her ayın ilk ve üçüncü haftasında çarşamba günleri saat 20.00’de."></a>
+<a href="webinar-2027/saglik-girisimciligi.jpg?v=2" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="eager" decoding="async" width="1200" height="1500" src="webinar-2027/saglik-girisimciligi.jpg?v=2" alt="Prof. Dr. Melih Bulut ile Sağlık Girişimciliği, 6 Ocak 2027 Çarşamba saat 20.00."></a>
 </div>
 </div>
 <dialog class="iztu-viewer" aria-label="2027 Webinar Serisi afişleri">
@@ -519,7 +519,7 @@ html:has(.iztu-viewer[open]){overflow:hidden}
 <div class="about-links nav-options">
 <a href="index.html?lang=en#bio-en">Who is Atakan Özkan?</a>
 <a href="index.html?lang=en#publications">My Publications</a>
-<a href="index.html?lang=en#projects-en">Projects and Research</a>
+<a href="index.html?lang=en#projects-en">Active Projects</a>
 <a href="index.html?lang=en#business-card">Business Card</a>
 </div>
 </details>
@@ -551,13 +551,13 @@ html:has(.iztu-viewer[open]){overflow:hidden}
 <h2>Turkish AI in Medicine Platform board meeting</h2></summary>
 <div class="entry-body">
 <p>Today we held our board meeting for the Turkish AI in Medicine Platform online.</p>
-<details class="meeting-note">
+<details class="meeting-note" id="webinar-2027-en">
 <summary>Posters for our 2027 webinar series</summary>
 <p>We designed the announcement poster for our 2027 webinar series and three versions of the poster for Prof. Melih Bulut’s talk on healthcare entrepreneurship.</p>
 <div class="iztu-photos" role="group" aria-label="2027 webinar series posters">
 <div>
-<a href="webinar-2027/duyuru.jpg" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="lazy" decoding="async" width="1440" height="1800" src="webinar-2027/duyuru.jpg" alt="2027 webinar series announcement. Webinars take place at 8 pm on Wednesday in the first and third weeks of each month."></a>
-<a href="webinar-2027/saglik-girisimciligi.jpg" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="lazy" decoding="async" width="1440" height="1800" src="webinar-2027/saglik-girisimciligi.jpg" alt="Healthcare Entrepreneurship with Prof. Melih Bulut, Wednesday, 6 January 2027 at 8 pm."></a>
+<a href="webinar-2027/duyuru.jpg?v=2" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="eager" decoding="async" width="1200" height="1500" src="webinar-2027/duyuru.jpg?v=2" alt="2027 webinar series announcement. Webinars take place at 8 pm on Wednesday in the first and third weeks of each month."></a>
+<a href="webinar-2027/saglik-girisimciligi.jpg?v=2" target="_blank" rel="noopener" style="--ratio:0.8"><img loading="eager" decoding="async" width="1200" height="1500" src="webinar-2027/saglik-girisimciligi.jpg?v=2" alt="Healthcare Entrepreneurship with Prof. Melih Bulut, Wednesday, 6 January 2027 at 8 pm."></a>
 </div>
 </div>
 <dialog class="iztu-viewer" aria-label="2027 webinar series posters">
@@ -809,10 +809,16 @@ document.querySelectorAll('.sitebar .nav-dropdown').forEach(menu => {
 </script><script>
 (() => {
   function openLinkedArticle() {
-    const article = document.getElementById(location.hash.slice(1));
-    if (!article || !article.matches('.news article')) return;
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !target.matches('.news article, .news details.meeting-note')) return;
+    const article = target.closest('article');
+    if (!article) return;
     const entry = article.querySelector('details.entry');
     if (entry) entry.open = true;
+    if (target !== article) {
+      target.open = true;
+      target.scrollIntoView({block: 'start'});
+    }
   }
   openLinkedArticle();
   window.addEventListener('hashchange', openLinkedArticle);
