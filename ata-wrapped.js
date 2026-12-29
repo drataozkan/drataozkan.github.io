@@ -5,14 +5,19 @@
   const lang = en ? 'en' : 'tr';
   const t = (tr, english) => en ? english : tr;
   document.documentElement.lang=lang;
-  const {gun,nobet,etkinlik,yurtDisi,ilDisi}=window.ataWrapped;
+  const {gun,nobet,etkinlik,yurtDisi,ilDisi,yayin,sosyalMedyaIzlenme,yeniProje}=window.ataWrapped;
   const fmt = n => n.toLocaleString(lang);
   const events = n => n===1 ? 'event' : 'events';
+  const shortViews=sosyalMedyaIzlenme>=1000000 && sosyalMedyaIzlenme%1000===0;
+  const views=shortViews?fmt(sosyalMedyaIzlenme/1000000)+t(' milyon',' million'):fmt(sosyalMedyaIzlenme);
   const steps = [
     [t(fmt(gun)+' günde','In '+fmt(gun)+' days, you worked'),nobet,t('nöbet tuttunuz.','on-call '+(nobet===1?'shift.':'shifts.')),t('Nöbet','On-call shifts')],
     [t('Bu yıl','This year, you attended'),etkinlik,t('etkinliğe katıldınız.',events(etkinlik)+'.'),t('Etkinlik katılımı','Events attended')],
     [t('Yurt dışında','You attended'),yurtDisi,t('etkinliğe katıldınız.',events(yurtDisi)+' abroad.'),t('Yurt dışında etkinlik','Events abroad')],
-    [t('İl dışında','You attended'),ilDisi,t('etkinliğe katıldınız.',events(ilDisi)+' outside your province.'),t('İl dışında etkinlik','Out-of-province events')]
+    [t('İl dışında','You attended'),ilDisi,t('etkinliğe katıldınız.',events(ilDisi)+' outside your province.'),t('İl dışında etkinlik','Out-of-province events')],
+    [t('Bu yıl','This year, you had'),yayin,t('çalışmanız yayımlandı.',yayin===1?'publication.':'publications.'),t('Yayın','Publications')],
+    [t('Sosyal medyada','Your social posts got'),views,t('kez izlendiniz.','views.'),t('Sosyal medyada izlenme','Social media views')],
+    [t('Bu yıl','You started'),yeniProje,t('yeni projeye başladınız.',yeniProje===1?'new project.':'new projects.'),t('Yeni proje','New projects')]
   ];
   const rows = [[fmt(gun),t('Gün','Days')],...steps.map(([,n,,label])=>[fmt(n),label])];
   const names = [t('Kapak','Cover'),...steps.map(s=>s[3]),t('Özet','Recap')];
@@ -73,14 +78,20 @@
     const from=document.activeElement;
     page=i;elapsed=0;
     player.dataset.slide=i;
+    player.classList.toggle('final',i===end);
     cover.hidden=i!==0;summary.hidden=i!==end;stat.hidden=!cover.hidden||!summary.hidden;
     prev.disabled=i===0;next.disabled=i===end;toggle.hidden=stat.hidden;overview.hidden=!summary.hidden;
     $('#index').textContent=pad(i+1);
     let description=names[i];
     if(!stat.hidden){
       const [lead,n,after]=steps[i-1];
-      $('.before').textContent=lead;$('.number').textContent=fmt(n);$('.after').textContent=after;
-      $('.number').style.fontSize=fmt(n).length>3?'min(15vw,27vh)':'';
+      const num=$('.number'), [digits,unit]=fmt(n).split(' ');
+      $('.before').textContent=lead;num.textContent=digits;$('.after').textContent=after;
+      if(unit){
+        const suffix=document.createElement('small');suffix.textContent=' '+unit;num.append(suffix);
+      }
+      const length=digits.length+(unit?2.1:0);
+      num.style.setProperty('--fit',Math.min(1,2.85/length));
       description=[lead,fmt(n),after].join(' ');
     }else if(!summary.hidden)description=rows.map(r=>r.join(' ')).join(', ');
     tracks.forEach((b,k)=>{
@@ -88,7 +99,7 @@
       b.style.setProperty('--progress',Number(k<i||(i===k&&stat.hidden)));
     });
     $('#announce').textContent=description;
-    art?.show(i);
+    art?.show(i===end?0:i);
     enter($('.copy'),'enter');enter($('.art'),'pop');
     play(auto);
     if(from?.matches('button')&&(from.closest('[hidden]')||from.disabled)){
@@ -144,13 +155,13 @@
       ctx.fillText(str,x,y,limit);
     }
     ctx.fillStyle=black;ctx.fillRect(0,0,1080,1920);
-    text('Atakan Özkan',76,100,40,paper);text('2026',1004,100,40,acid,800,-2,'right');
-    art?.copy(ctx,165,122,750);
-    text('Ata Wrapped',540,1000,164,paper,900,-12,'center');
+    text('Atakan Özkan',76,100,40,paper);text('2026',1004,100,40,acid,800,-1,'right');
+    art?.copy(ctx,245,115,590);
+    text('Ata Wrapped',540,820,152,paper,900,-7,'center');
     rows.forEach(([value,label],i)=>{
-      const y=1160+i*140;
-      text(value,77,y,98,acid,900,-6,'left',290);text(label,1003,y,48,paper,600,-2,'right',620);
-      ctx.fillStyle='#ffffff46';ctx.fillRect(77,y+34,926,2);
+      const y=957+i*111;
+      text(value,77,y,value.length>4?63:78,acid,900,-2,'left',332);text(label,1003,y,46,paper,600,-1.2,'right',575);
+      ctx.fillStyle='#ffffff46';ctx.fillRect(77,y+27,926,2);
     });
     text('drataozkan.info',540,1854,38,paper,600,-1,'center');
     poster.toBlob(blob=>{

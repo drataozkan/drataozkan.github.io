@@ -10,7 +10,10 @@
     [[.88,.012,.22],[1,.51,.27]],
     [[.37,.76,.01],[.94,1,.17]],
     [[.01,.24,.92],[.09,1,.94]],
-    [[.98,.12,.02],[1,.85,.06]]
+    [[.98,.12,.02],[1,.85,.06]],
+    [[.87,.01,.56],[1,.39,.91]],
+    [[.01,.69,.57],[.12,1,.81]],
+    [[.61,.05,.91],[1,.48,.68]]
   ];
   function curve(mode,t){
     switch(mode){
@@ -18,11 +21,14 @@
       case 2: {const r=2.1+.57*cos(5*t);return [r*sin(t),r*cos(t),.83*sin(5*t)]}
       case 3: return [2.5*sin(2*t),2.4*cos(2*t)*cos(t)-.6*sin(t),2.1*sin(t)*cos(2*t)+.6*cos(t)];
       case 4: return [2.65*cos(t),1.43*sin(2*t),1.27*sin(t)];
+      case 5: return [2.16*cos(t)+.45*cos(2*t),2.16*sin(t)-.45*sin(2*t),1.24*sin(3*t)];
+      case 6: {const r=2.23+.51*sin(3*t);return [r*cos(2*t),r*sin(2*t),1.19*cos(3*t)]}
+      case 7: {const r=2.15+.47*cos(4*t);return [r*sin(t),r*cos(t),1.04*sin(4*t)]}
       default:return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-1.15*sin(3*t)];
     }
   }
   function path(mode){
-    const count=[192,134,166,184,154][mode], angles=[-.34,.17,-.16,.43,.57];
+    const count=[192,134,166,184,154,162,208,160][mode], angles=[-.34,.17,-.16,.43,.57,.38,-.29,.27];
     const angle=angles[mode],points=[],lengths=[0];
     for(let i=0;i<=1600;i++){
       const [x,y,z]=curve(mode,tau*i/1600);
@@ -40,7 +46,7 @@
       line.push(points[k].map((v,j)=>v*f+points[k-1][j]*(1-f)));
     }
     const center=[0,1,2].map(j=>{const vals=line.map(p=>p[j]);return (min(...vals)+max(...vals))/2});
-    const radii=[.79,.64,.62,.53,.8],radius=radii[mode];
+    const radii=[.79,.64,.62,.53,.8,.68,.49,.71],radius=radii[mode];
     const scale=.943/(max(...line.flatMap(([x,y])=>[Math.abs(x-center[0]),Math.abs(y-center[1])]))+radius);
     return {count,radius,line:line.map(p=>p.map((v,j)=>(v-center[j])*scale)),scale};
   }
@@ -195,7 +201,7 @@
     if(active && !reduced.matches && !document.hidden && view===gpu)frame=requestAnimationFrame(paint);
   }
   window.wrappedArt={
-    show(i){current=i===5?0:i;view.change(current);view.draw(clock)},
+    show(i){current=i;view.change(current);view.draw(clock)},
     motion,
     copy(ctx,x,y,w){view.draw(clock);ctx.drawImage(canvas,x,y,w,w)}
   };
