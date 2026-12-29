@@ -83,10 +83,11 @@ footer .circle{width:52px;height:52px}
  .number{font-size:calc(min(37vw,19dvh) * var(--fit,1))}
  #summary{margin:auto;width:min(100%,480px)}
  #summary h2{font-size:min(10vw,5.3dvh)}
- #player.final .art{width:min(58vw,calc(42dvh - 165px),25dvh)}
+ #player.final #stage{padding-block:5px 8px}
+ #player.final .art{width:min(58vw,calc(42dvh - 165px),23dvh)}
  .actions{justify-content:center}
  dl{margin:1.5dvh 0 2dvh}
- dl div{padding:.57dvh 0;gap:7px}
+ dl div{padding:.4dvh 0;gap:7px}
  dt{font-size:min(4.4vw,2.5dvh)}
  dd{font-size:min(7.1vw,3.85dvh)}
 }
