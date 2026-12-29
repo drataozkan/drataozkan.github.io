@@ -21,7 +21,7 @@
   ];
   const rows = [[fmt(gun),t('Gün','Days')],...steps.map(([,n,,label])=>[fmt(n),label])];
   const names = [t('Kapak','Cover'),...steps.map(s=>s[3]),t('Özet','Recap')];
-  const end=names.length-1, duration=2000;
+  const end=names.length-1, duration=1500;
   const player=$('#player'), cover=$('#cover'), overview=$('#overview'),stat=$('#stat'),summary=$('#summary');
   const prev=$('#prev'),next=$('#next'),toggle=$('#toggle'),art=window.wrappedArt;
   const pad=i=>String(i).padStart(2,'0');
