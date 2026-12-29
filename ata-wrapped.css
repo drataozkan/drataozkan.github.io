@@ -138,8 +138,8 @@ footer .circle{width:52px;height:52px}
   #summary dl div{padding:1vh 0}
 }
 @media (prefers-reduced-motion:no-preference){
- .enter{animation:up .48s cubic-bezier(.21,.72,.22,1) both}
- .pop{animation:pop .6s cubic-bezier(.21,.72,.22,1) both}
+ .enter{animation:up .24s cubic-bezier(.21,.72,.22,1) both}
+ .pop{animation:pop .3s cubic-bezier(.21,.72,.22,1) both}
  .spark{animation:glint 4s ease-in-out infinite alternate}
  .s2{animation-delay:-2s}
  @keyframes up{from{opacity:0;transform:translateY(25px)}}
